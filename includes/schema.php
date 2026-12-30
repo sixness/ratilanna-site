@@ -42,8 +42,8 @@ add_filter(
 			}
 		}
 		foreach ( array( 'rls_am1', 'rls_am2', 'rls_am3' ) as $k ) {
-			foreach ( rls_lines( rls_rv( $id, $k ) ) as $l ) {
-				$add( $l );
+			foreach ( rls_pairs( rls_rv( $id, $k ) ) as $l ) { // "Name | drawing": only the name
+				$add( $l[0] );
 			}
 		}
 		if ( $have ) {

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.4 — 2026-12-30
+
+- Fixed: an amenity written "Name | drawing" goes into the schema by its name only.
+
 ## 1.6.3 — 2026-12-30
 
 - Editing a room: Size and Number of rooms are now in the box "Room on the Home page". The plugin no longer needs the older field group "Room Info.".
