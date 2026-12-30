@@ -1,0 +1,26 @@
+<section aria-labelledby="rooms-h" class="sec rooms" data-rooms="{{_json}}" id="rooms">
+<div class="wrap">
+<div class="sec-head">
+<div class="l rv"><p class="label fl"><svg aria-hidden="true" class="flower"><use href="#mark-a"></use></svg><span>{{label}}</span></p><h2 class="display" id="rooms-h">{{title}}</h2></div>
+<div class="r rv d1"><p>{{text}}</p></div>
+</div>
+<div class="stage">
+<div class="viewer">
+<div class="frame" data-rframe=""></div>
+<div class="count"><span class="n" data-rn="">01 <small>/ {{_rtotal}}</small></span><span class="bar"><i data-rbar=""></i></span><div class="arrows"><button aria-label="Previous room" data-rprev=""><svg aria-hidden="true" class="chev"><use href="#go-prev"></use></svg></button><button aria-label="Next room" data-rnext=""><svg aria-hidden="true" class="chev"><use href="#go-next"></use></svg></button></div></div>
+<p class="rcap" data-rcap=""></p>
+</div>
+<div aria-live="polite" class="info" data-rinfo="">
+<p class="label anim" data-rkick="">{{_rk}}</p>
+<div class="anim">
+<h3 data-rname="">{{_rn}}</h3>
+<div class="facts"><div><b data-rsize="">{{_rs}}</b><span class="label">{{l1}}</span></div><div><b data-rcount="">{{_rc}}</b><span class="label">{{l2}}</span></div></div>
+<p class="desc" data-rtext="">{{_rt}}</p>
+</div>
+<div class="ctas" style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px"><a class="btn solid" data-book-link="" href="{{book.url}}">{{book}}</a><a class="tl" data-rlink="" href="{{more.url}}">{{more}}</a></div>
+<div aria-label="Choose a room type" class="thumbs" data-rthumbs="" role="group"></div>
+</div>
+</div>
+<div class="all"><a class="btn ghost" href="{{all.url}}">{{all}}</a></div>
+</div>
+</section>

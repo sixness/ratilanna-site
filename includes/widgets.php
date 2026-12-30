@@ -1,0 +1,447 @@
+<?php
+/**
+ * One generic widget: the fields come from tpl/schema.json, the markup from tpl/<name>.html.
+ */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+use Elementor\Controls_Manager;
+use Elementor\Repeater;
+
+abstract class RLS_Widget extends \Elementor\Widget_Base {
+	const SLUG = '';
+
+	private function def() {
+		$s = rls_json( 'tpl/schema.json' );
+		return $s[ static::SLUG ];
+	}
+	public function get_name() {
+		return 'rls-' . static::SLUG;
+	}
+	public function get_title() {
+		return 'RL ' . $this->def()['title'];
+	}
+	public function get_icon() {
+		return 'eicon-site-identity';
+	}
+	public function get_categories() {
+		return array( 'ratilanna' );
+	}
+	public function get_keywords() {
+		return array( 'ratilanna', 'rl' );
+	}
+	protected function is_dynamic_content(): bool {
+		return true;
+	}
+
+	private static function menus() {
+		$o = array( '' => '—' );
+		foreach ( wp_get_nav_menus() as $m ) {
+			$o[ $m->slug ] = $m->name;
+		}
+		return $o;
+	}
+
+	/** Adds one field (sometimes two controls) to the widget or to a repeater. */
+	private static function field( $to, $c, $rep ) {
+		$k = $c['k'];
+		$d = isset( $c['d'] ) ? $c['d'] : '';
+		$b = array( 'label' => $c['l'], 'label_block' => true );
+		$y = array( 'dynamic' => array( 'active' => true ) );
+		switch ( $c['t'] ) {
+			case 'img':
+				$to->add_control( $k, $b + $y + array( 'type' => Controls_Manager::MEDIA, 'default' => array( 'url' => $d ? rls_seed_url( $d ) : '' ) ) );
+				$to->add_control(
+					$k . '_style',
+					array(
+						'label'       => $c['l'] . ': part to show',
+						'type'        => Controls_Manager::TEXT,
+						'default'     => isset( $c['pos'] ) ? $c['pos'] : '',
+						'placeholder' => 'object-position:50% 50%',
+						'label_block' => true,
+					)
+				);
+				break;
+			case 'area':
+				$to->add_control( $k, $b + $y + array( 'type' => Controls_Manager::TEXTAREA, 'rows' => 5, 'default' => $d ) );
+				break;
+			case 'link':
+				$to->add_control( $k, $b + $y + array( 'type' => Controls_Manager::TEXT, 'default' => $d ) );
+				$to->add_control( $k . '_url', array( 'label' => $c['l'] . ': link', 'type' => Controls_Manager::URL, 'default' => array( 'url' => isset( $c['url'] ) ? $c['url'] : '' ), 'label_block' => true ) + $y );
+				break;
+			case 'url':
+				$to->add_control( $k . '_url', $b + $y + array( 'type' => Controls_Manager::URL, 'default' => array( 'url' => '' ) ) );
+				break;
+			case 'menu':
+				$to->add_control( $k, $b + array( 'type' => Controls_Manager::SELECT, 'options' => self::menus(), 'default' => $d ) );
+				break;
+			case 'sel':
+				$to->add_control( $k, $b + array( 'type' => Controls_Manager::SELECT, 'options' => $c['o'], 'default' => (string) key( $c['o'] ) ) );
+				break;
+			default:
+				$to->add_control( $k, $b + $y + array( 'type' => Controls_Manager::TEXT, 'default' => $d ) );
+		}
+	}
+
+	/** Repeater rows from the design, in Elementor's shape. $img turns a photo name into a media value. */
+	public static function rows( $c, $img ) {
+		$out = array();
+		foreach ( $c['d'] as $r ) {
+			foreach ( $c['f'] as $f ) {
+				$k = $f['k'];
+				if ( 'img' === $f['t'] ) {
+					$r[ $k ] = $img( $r[ $k ] );
+					unset( $r[ $k . '_alt' ] );
+				}
+				if ( isset( $r[ $k . '_url' ] ) ) {
+					$r[ $k . '_url' ] = array( 'url' => $r[ $k . '_url' ], 'is_external' => '', 'nofollow' => '' );
+				}
+			}
+			$out[] = $r;
+		}
+		return $out;
+	}
+
+	protected function register_controls() {
+		$d = $this->def();
+		$this->start_controls_section( 'sec_main', array( 'label' => $d['title'] ) );
+		foreach ( $d['c'] as $c ) {
+			if ( 'rep' !== $c['t'] ) {
+				self::field( $this, $c, false );
+			}
+		}
+		$this->end_controls_section();
+		$loop = isset( RLS_LOOPS[ static::SLUG ] );
+		if ( $loop ) {
+			$this->loop_controls( RLS_LOOPS[ static::SLUG ] );
+		}
+		foreach ( $d['c'] as $c ) {
+			if ( 'rep' !== $c['t'] ) {
+				continue;
+			}
+			$this->start_controls_section( 'sec_' . $c['k'], array( 'label' => $c['l'] . ( $loop ? ' (typed by hand)' : '' ) ) + ( $loop ? array( 'condition' => array( 'loop_source' => 'hand' ) ) : array() ) );
+			$r = new Repeater();
+			$t = '';
+			foreach ( $c['f'] as $f ) {
+				self::field( $r, $f, true );
+				if ( in_array( $f['k'], array( 'title', 'q', 'cite', 'label', 'text' ), true ) && ( '' === $t || 'title' === $f['k'] ) ) {
+					$t = $f['k'];
+				}
+			}
+			$this->add_control(
+				$c['k'],
+				array(
+					'type'        => Controls_Manager::REPEATER,
+					'fields'      => $r->get_controls(),
+					'default'     => self::rows(
+						$c,
+						function ( $n ) {
+							return array( 'id' => '', 'url' => rls_seed_url( $n ) );
+						}
+					),
+					'title_field' => '{{{ ' . $t . '.replace(/<[^>]+>/g,"") }}}',
+				)
+			);
+			$this->end_controls_section();
+		}
+	}
+
+	/** Where the cards come from: posts, or rows typed in the widget. */
+	private function loop_controls( $l ) {
+		$this->start_controls_section( 'sec_loop', array( 'label' => 'Loop: ' . $l['label'] ) );
+		$this->add_control(
+			'loop_source',
+			array(
+				'label'       => 'Source',
+				'type'        => Controls_Manager::SELECT,
+				'default'     => 'posts',
+				'options'     => array( 'posts' => 'Post type: ' . $l['label'], 'hand' => 'Typed by hand here' ),
+				'description' => 'With no published posts, the rows typed by hand are shown.',
+			)
+		);
+		$if = array( 'condition' => array( 'loop_source' => 'posts' ) );
+		$this->add_control( 'loop_count', $if + array( 'label' => 'How many (0 = all)', 'type' => Controls_Manager::NUMBER, 'min' => 0, 'default' => $l['count'] ) );
+		$this->add_control(
+			'loop_order',
+			$if + array(
+				'label'   => 'Order by',
+				'type'    => Controls_Manager::SELECT,
+				'default' => 'menu_order',
+				'options' => array( 'menu_order' => 'Order number of the post', 'date' => 'Newest first', 'title' => 'Name A to Z' ),
+			)
+		);
+		$this->add_control(
+			'loop_pages',
+			$if + array(
+				'label'       => 'Link to each page',
+				'type'        => Controls_Manager::SWITCHER,
+				'default'     => '',
+				'description' => 'Turn on once the single page template is ready. Until then a click says the page is in preparation.',
+			)
+		);
+		if ( 'offers' === static::SLUG ) {
+			$this->add_control( 'loop_btn', $if + array( 'label' => 'Button', 'type' => Controls_Manager::TEXT, 'default' => 'Book now' ) );
+			$this->add_control( 'loop_btn_url', $if + array( 'label' => 'Button: link', 'type' => Controls_Manager::URL, 'default' => array( 'url' => '#book' ), 'description' => 'Used when the offer has no booking link of its own.' ) );
+			$this->add_control( 'loop_link', $if + array( 'label' => 'Link', 'type' => Controls_Manager::TEXT, 'default' => 'View offer' ) );
+		}
+		$this->end_controls_section();
+	}
+
+	/** Swaps {{tokens}} for the fields' values. */
+	private static function fill( $html, $fields, $s ) {
+		$v = array();
+		foreach ( $fields as $c ) {
+			$k = $c['k'];
+			$x = isset( $s[ $k ] ) ? $s[ $k ] : '';
+			if ( 'img' === $c['t'] ) {
+				$id  = ! empty( $x['id'] ) ? (int) $x['id'] : 0;
+				$url = $id ? wp_get_attachment_image_url( $id, 'full' ) : '';
+				$url = $url ? $url : ( ! empty( $x['url'] ) ? $x['url'] : '' );
+				$v[ '{{' . $k . '.url}}' ]   = esc_url( $url );
+				$v[ '{{' . $k . '.alt}}' ]   = esc_attr( $id ? (string) get_post_meta( $id, '_wp_attachment_image_alt', true ) : '' );
+				$v[ '{{' . $k . '.style}}' ] = esc_attr( safecss_filter_attr( isset( $s[ $k . '_style' ] ) ? $s[ $k . '_style' ] : '' ) );
+			} elseif ( 'rep' !== $c['t'] && 'menu' !== $c['t'] ) {
+				$v[ '{{' . $k . '}}' ] = is_scalar( $x ) ? wp_kses_post( $x ) : '';
+			}
+			if ( isset( $s[ $k . '_url' ] ) ) {
+				$u = $s[ $k . '_url' ];
+				$v[ 'href="{{' . $k . '.url}}"' ] = rls_href( ! empty( $u['url'] ) ? $u['url'] : '#', isset( $s[ $k ] ) && is_scalar( $s[ $k ] ) ? $s[ $k ] : '', ! empty( $u['is_external'] ) );
+			}
+		}
+		return strtr( $html, $v );
+	}
+
+	protected function render() {
+		$s    = $this->get_settings_for_display();
+		$d    = $this->def();
+		$n    = static::SLUG;
+		$html = rls_tpl( $n );
+		$var  = array( '{{_a}}' => esc_url( RLS_URL . 'assets/' ), '{{_home}}' => esc_url( home_url( '/' ) ) );
+		$ico  = rls_json( 'tpl/icons.json' );
+
+		foreach ( $d['c'] as $c ) {
+			if ( 'rep' !== $c['t'] ) {
+				continue;
+			}
+			$items = isset( RLS_LOOPS[ $n ] ) ? rls_loop( $n, $s ) : array();
+			if ( ! $items ) {
+				$items = isset( $s[ $c['k'] ] ) && is_array( $s[ $c['k'] ] ) ? array_values( $s[ $c['k'] ] ) : array();
+			}
+			if ( 'rooms' === $n ) {
+				$j = array();
+				foreach ( $items as $r ) {
+					$id  = ! empty( $r['img']['id'] ) ? (int) $r['img']['id'] : 0;
+					$url = $id ? wp_get_attachment_image_url( $id, 'full' ) : ( isset( $r['img']['url'] ) ? $r['img']['url'] : '' );
+					$j[] = array(
+						'k'    => wp_strip_all_tags( $r['kick'] ),
+						'n'    => wp_strip_all_tags( $r['title'] ),
+						's'    => wp_strip_all_tags( $r['size'] ),
+						'c'    => wp_strip_all_tags( $r['count'] ),
+						't'    => wp_strip_all_tags( $r['text'] ),
+						'cap'  => wp_strip_all_tags( $r['cap'] ),
+						'img'  => esc_url_raw( $url ),
+						'th'   => esc_url_raw( $id ? (string) wp_get_attachment_image_url( $id, 'medium' ) : $url ),
+						'page' => ! empty( $r['link_url']['url'] ) ? esc_url_raw( $r['link_url']['url'] ) : '#',
+					);
+				}
+				$var['{{_json}}'] = esc_attr( wp_json_encode( $j ) );
+				foreach ( array( 'k', 'n', 's', 'c', 't' ) as $x ) {
+					$var[ '{{_r' . $x . '}}' ] = $j ? esc_html( $j[0][ $x ] ) : '';
+				}
+				$var['{{_rtotal}}'] = sprintf( '%02d', count( $j ) );
+				continue;
+			}
+			$a = '<!--[' . $c['k'] . ']-->';
+			$z = '<!--[/' . $c['k'] . ']-->';
+			$i = strpos( $html, $a );
+			$e = strpos( $html, $z );
+			if ( false === $i || false === $e ) {
+				continue;
+			}
+			$one = substr( $html, $i + strlen( $a ), $e - $i - strlen( $a ) );
+			$out = '';
+			foreach ( $items as $x => $r ) {
+				$w = array( '{{_c}}' => $x % 4 ? 'd' . ( $x % 4 ) : '', '{{_flow}}' => '', '{{_id}}' => '', '{{_icon}}' => '', '{{_n}}' => sprintf( '%02d', $x + 1 ) );
+				if ( 'highlights' === $n ) {
+					$w['{{_c}}'] = array( 'a', 'b', 'c' )[ $x % 3 ];
+					if ( 0 === $x ) {
+						$w['{{_flow}}'] = rls_tpl( '_flow' );
+						$w['{{_id}}']   = ' id="dining"';
+					} elseif ( 1 === $x ) {
+						$w['{{_id}}'] = ' id="spa"';
+					}
+				} elseif ( 'reviews' === $n ) {
+					$w['{{_c}}']    = $x ? '' : 'on';
+					$w['{{_icon}}'] = ! empty( $r['icon'] ) ? '<svg aria-hidden="true"><use href="#' . esc_attr( $r['icon'] ) . '"/></svg>' : '';
+				} elseif ( 'members' === $n || 'booking' === $n ) {
+					$w['{{_icon}}'] = isset( $ico[ $r['icon'] ] ) ? $ico[ $r['icon'] ] : '';
+				} elseif ( ! in_array( $n, array( 'intro', 'offers' ), true ) ) {
+					$w['{{_c}}'] = '';
+				}
+				$out .= self::fill( strtr( $one, $w ), $c['f'], $r );
+			}
+			$html = substr( $html, 0, $i ) . $out . substr( $html, $e + strlen( $z ) );
+			if ( 'reviews' === $n ) {
+				$dots = '';
+				foreach ( $items as $x => $r ) {
+					$dots .= '<button type="button"' . ( $x ? '' : ' aria-current="true"' ) . ' aria-label="Review ' . ( $x + 1 ) . '"></button>';
+				}
+				$var['{{_dots}}'] = $dots;
+			}
+		}
+		if ( 'header' === $n ) {
+			$t                = rls_menu( isset( $s['menu'] ) ? $s['menu'] : '' );
+			$var['{{_nav}}']  = rls_nav( $t );
+			$var['{{_menu}}'] = rls_fold( $t );
+		}
+		if ( 'footer' === $n ) {
+			foreach ( array( 'm1', 'm2' ) as $m ) {
+				$l = '';
+				foreach ( rls_menu( isset( $s[ $m ] ) ? $s[ $m ] : '' ) as $it ) {
+					$l .= '<li>' . rls_link( $it ) . '</li>';
+				}
+				$var[ '{{_' . $m . '}}' ] = $l;
+			}
+			$var['{{_m3}}'] = implode( '', array_map( 'rls_link', rls_menu( isset( $s['m3'] ) ? $s['m3'] : '' ) ) );
+		}
+		echo strtr( self::fill( $html, $d['c'], $s ), $var ); // phpcs:ignore WordPress.Security.EscapeOutput -- every value is escaped in fill().
+	}
+}
+
+/* Links ---------------------------------------------------------------- */
+
+/** href="…" for a link. "#" means the page is not built yet: a click says so. */
+function rls_href( $url, $name = '', $blank = false ) {
+	if ( '#' === $url || '' === $url ) {
+		return 'href="#" data-pending="' . esc_attr( wp_strip_all_tags( $name ) ) . '"';
+	}
+	if ( '#' === $url[0] && ! is_front_page() && '#book' !== $url ) {
+		$url = home_url( '/' ) . $url;
+	}
+	return 'href="' . esc_url( $url ) . '"' . ( $blank ? ' target="_blank" rel="noopener"' : '' );
+}
+/** A WordPress menu as a two-level tree. */
+function rls_menu( $slug ) {
+	$tree = array();
+	$all  = $slug ? wp_get_nav_menu_items( $slug ) : false;
+	if ( ! $all ) {
+		return $tree;
+	}
+	foreach ( $all as $m ) {
+		if ( ! (int) $m->menu_item_parent ) {
+			$tree[ $m->ID ] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => is_singular() && (int) $m->object_id === (int) get_queried_object_id() && 'custom' !== $m->type, 'sub' => array() );
+		}
+	}
+	foreach ( $all as $m ) {
+		$p = (int) $m->menu_item_parent;
+		if ( $p && isset( $tree[ $p ] ) ) {
+			$tree[ $p ]['sub'][] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => is_singular() && (int) $m->object_id === (int) get_queried_object_id() && 'custom' !== $m->type, 'sub' => array() );
+		}
+	}
+	return array_values( $tree );
+}
+function rls_link( $p, $close = false ) {
+	return '<a ' . rls_href( $p['u'], $p['n'], '_blank' === $p['t'] ) . ( $p['now'] ? ' aria-current="page"' : '' ) . ( $close ? ' data-close' : '' ) . '>' . wp_kses_post( $p['n'] ) . '</a>';
+}
+const RLS_CHEV = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg>';
+function rls_nav( $tree ) {
+	$h = '<ul>';
+	foreach ( $tree as $i => $p ) {
+		if ( ! $p['sub'] ) {
+			$h .= '<li>' . rls_link( $p ) . '</li>';
+			continue;
+		}
+		$id    = 'nav-' . $i;
+		$name  = esc_attr( wp_strip_all_tags( $p['n'] ) );
+		$group = '#' === $p['u'] || '' === $p['u'];
+		$h    .= '<li class="has">' . ( $group
+			? '<button type="button" class="rl-t" aria-expanded="false" aria-controls="' . $id . '">' . wp_kses_post( $p['n'] ) . RLS_CHEV . '</button>'
+			: rls_link( $p ) . '<button type="button" class="rl-t only" aria-expanded="false" aria-controls="' . $id . '" aria-label="Show pages in ' . $name . '">' . RLS_CHEV . '</button>' );
+		$h    .= '<div class="rl-p" id="' . $id . '"><ul>';
+		foreach ( $p['sub'] as $c ) {
+			$h .= '<li>' . rls_link( $c ) . '</li>';
+		}
+		$h .= '</ul></div></li>';
+	}
+	return $h . '</ul>';
+}
+function rls_fold( $tree ) {
+	$h    = '';
+	$chev = str_replace( '<svg', '<svg stroke-width=".75"', RLS_CHEV );
+	foreach ( $tree as $i => $p ) {
+		$id    = 'menu-' . $i;
+		$name  = esc_attr( wp_strip_all_tags( $p['n'] ) );
+		$tg    = 'aria-expanded="false" aria-controls="' . $id . '"';
+		$group = '#' === $p['u'] || '' === $p['u'];
+		$h    .= '<li style="--i:' . $i . '"><div class="rlm-row">';
+		if ( ! $p['sub'] ) {
+			$h .= rls_link( $p, true );
+		} elseif ( $group ) {
+			$h .= '<button type="button" class="w" ' . $tg . '>' . wp_kses_post( $p['n'] ) . '</button><span class="tg" aria-hidden="true">' . $chev . '</span>';
+		} else {
+			$h .= rls_link( $p, true ) . '<button type="button" class="tg" ' . $tg . ' aria-label="Show pages in ' . $name . '">' . $chev . '</button>';
+		}
+		$h .= '</div>';
+		if ( $p['sub'] ) {
+			$h .= '<div class="rlm-s" id="' . $id . '"><ul>';
+			foreach ( $p['sub'] as $c ) {
+				$h .= '<li>' . rls_link( $c, true ) . '</li>';
+			}
+			$h .= '</ul></div>';
+		}
+		$h .= '</li>';
+	}
+	return $h;
+}
+
+class RLS_W_Intro extends RLS_Widget {
+	const SLUG = 'intro';
+}
+class RLS_W_Day extends RLS_Widget {
+	const SLUG = 'day';
+}
+class RLS_W_Rooms extends RLS_Widget {
+	const SLUG = 'rooms';
+}
+class RLS_W_Highlights extends RLS_Widget {
+	const SLUG = 'highlights';
+}
+class RLS_W_Reviews extends RLS_Widget {
+	const SLUG = 'reviews';
+}
+class RLS_W_Offers extends RLS_Widget {
+	const SLUG = 'offers';
+}
+class RLS_W_Maphead extends RLS_Widget {
+	const SLUG = 'maphead';
+}
+class RLS_W_Mapfoot extends RLS_Widget {
+	const SLUG = 'mapfoot';
+}
+class RLS_W_Sechead extends RLS_Widget {
+	const SLUG = 'sechead';
+}
+class RLS_W_Faq extends RLS_Widget {
+	const SLUG = 'faq';
+}
+class RLS_W_Herotext extends RLS_Widget {
+	const SLUG = 'herotext';
+}
+class RLS_W_Closing extends RLS_Widget {
+	const SLUG = 'closing';
+}
+class RLS_W_Header extends RLS_Widget {
+	const SLUG = 'header';
+}
+class RLS_W_Footer extends RLS_Widget {
+	const SLUG = 'footer';
+}
+class RLS_W_Members extends RLS_Widget {
+	const SLUG = 'members';
+}
+class RLS_W_Booking extends RLS_Widget {
+	const SLUG = 'booking';
+}
+function rls_widget_classes() {
+	return array( 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
+}

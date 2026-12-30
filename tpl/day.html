@@ -1,0 +1,22 @@
+<section aria-labelledby="day-h" class="sec day" id="day">
+<div class="wrap">
+<div class="sec-head">
+<div class="l rv"><p class="label fl"><svg aria-hidden="true" class="flower"><use href="#mark-a"></use></svg><span>{{label}}</span></p><h2 class="display" id="day-h">{{title}}</h2></div>
+<div class="r rv d1"><p>{{text}}</p></div>
+</div>
+</div>
+<div class="day-row">
+<div class="arrows"><button aria-label="Previous moment" data-prev="day"><svg aria-hidden="true" class="chev"><use href="#go-prev"></use></svg></button><button aria-label="Next moment" data-next="day"><svg aria-hidden="true" class="chev"><use href="#go-next"></use></svg></button></div>
+<div aria-label="A day along the Ping River, use arrow keys to move" class="rail" data-rail="day" role="region" tabindex="0">
+<!--[slides]--><article class="slide {{_c}}"><div class="mask"><img alt="{{img.alt}}" style="{{img.style}}" loading="lazy" src="{{img.url}}"/></div><p class="when">{{when}}</p><h3>{{title}}</h3><p class="sub">{{sub}}</p><p>{{text}}</p></article><!--[/slides]-->
+
+
+
+</div>
+</div>
+<div class="wrap">
+<div class="day-end">
+<a class="btn ghost" href="{{btn.url}}">{{btn}}</a>
+</div>
+</div>
+</section>
