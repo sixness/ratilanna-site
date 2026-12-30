@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.3 — 2026-12-30
+
+- Editing a room: Size and Number of rooms are now in the box "Room on the Home page". The plugin no longer needs the older field group "Room Info.".
+
 ## 1.6.2 — 2026-12-30
 
 - Fixed: the room links of the closed menu took the clicks on the left half of the Rooms and room pages (the Find Your Room choices opened a room).

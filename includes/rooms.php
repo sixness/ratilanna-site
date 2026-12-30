@@ -117,19 +117,16 @@ function rls_room_kind( $id ) {
 }
 function rls_room_specs( $id ) {
 	$p = rls_pairs( rls_rv( $id, 'rls_specs' ) );
-	if ( ! $p ) { // the site's own fields, for a room added later
+	if ( ! $p ) { // a room added later: at least its size
 		$size = rls_rv( $id, 'room_size' );
-		foreach ( array( 'Size' => is_numeric( $size ) ? $size . ' m²' : $size, 'Beds' => rls_rv( $id, 'bed_type' ), 'View' => rls_rv( $id, 'view' ), 'Guests' => rls_rv( $id, 'guests' ) ) as $n => $v ) {
-			if ( is_string( $v ) && '' !== $v ) {
-				$p[] = array( $n, $v );
-			}
+		if ( is_string( $size ) && '' !== $size ) {
+			$p[] = array( 'Size', is_numeric( $size ) ? $size . ' m²' : $size );
 		}
 	}
 	return $p;
 }
 function rls_room_photos( $id ) {
 	$g = rls_ids_of( rls_rv( $id, 'rls_gallery' ) );
-	$g = $g ? $g : rls_ids_of( rls_rv( $id, 'add_photo' ) );
 	return $g ? $g : array_filter( array( (int) get_post_thumbnail_id( $id ) ) );
 }
 function rls_rooms( $kind = '' ) {

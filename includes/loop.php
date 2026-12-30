@@ -30,6 +30,8 @@ add_action(
 				'fields'   => array(
 					array( 'key' => 'field_rls_room_type', 'name' => 'rls_room_type', 'label' => 'Room type', 'type' => 'text', 'instructions' => 'Small heading above the name, e.g. Deluxe or Suite. The short text comes from the Excerpt, the photo from the Featured image.' ),
 					array( 'key' => 'field_rls_caption', 'name' => 'rls_caption', 'label' => 'Photo caption (optional)', 'type' => 'text' ),
+					array( 'key' => 'field_rls_size', 'name' => 'room_size', 'label' => 'Size (m²)', 'type' => 'text', 'instructions' => 'Number only, e.g. 40. Also told to Google.' ),
+					array( 'key' => 'field_rls_count', 'name' => 'number__room', 'label' => 'Number of rooms', 'type' => 'text', 'instructions' => 'How many rooms of this kind the hotel has.' ),
 				),
 			)
 		);
@@ -92,7 +94,7 @@ function rls_loop( $n, $s ) {
 				'cap'   => $m( 'rls_caption' ),
 			);
 			if ( '' === $r['text'] ) {
-				$r['text'] = wp_trim_words( rls_plain( $m( 'room_description' ) ), 22 );
+				$r['text'] = wp_trim_words( rls_plain( $m( 'rls_intro' ) ), 22 );
 			}
 		} else {
 			$own = $m( 'rls_book_url' );
@@ -115,7 +117,6 @@ function rls_loop( $n, $s ) {
 /** Makes the design's six rooms and three offers as posts, once. A post that already has the same name is left alone. */
 function rls_seed_posts() {
 	$sch  = rls_json( 'tpl/schema.json' );
-	$old  = array( 'Deluxe Room' => 'Deluxe Garden Room', 'Deluxe Balcony' => 'Deluxe Balcony Room' );
 	$made = array();
 	$kept = array();
 	foreach ( RLS_LOOPS as $n => $l ) {
@@ -147,19 +148,11 @@ function rls_seed_posts() {
 				}
 				if ( 'rooms' === $n ) {
 					$f = array(
-						'room_title'       => array( $r['title'], 'field_6a0dacc75e5f7' ),
-						'room_description' => array( '<p>' . $r['text'] . '</p>', 'field_681dd6e0851e4' ),
-						'room_size'        => array( (string) (int) $r['size'], 'field_681dd876e2d32' ),
-						'number__room'     => array( $r['count'], 'field_6a6e668e26414' ),
+						'room_size'        => array( (string) (int) $r['size'], 'field_rls_size' ),
+						'number__room'     => array( $r['count'], 'field_rls_count' ),
 						'rls_room_type'    => array( $r['kick'], 'field_rls_room_type' ),
 						'rls_caption'      => array( $r['cap'], 'field_rls_caption' ),
 					);
-					// The photos of the same room in the earlier build (now in the trash).
-					$was = $find( isset( $old[ $r['title'] ] ) ? $old[ $r['title'] ] : $r['title'], 'trash' );
-					$pic = $was ? get_post_meta( $was, 'add_photo', true ) : '';
-					if ( $pic && is_array( $pic ) ) {
-						$f['add_photo'] = array( $pic, 'field_681dd75a851e5' );
-					}
 					foreach ( $f as $k => $v ) {
 						update_post_meta( $id, $k, $v[0] );
 						update_post_meta( $id, '_' . $k, $v[1] );
