@@ -1444,3 +1444,12 @@ html:not(:has(.elementor-editor-active)) .rl-bkform:not(#bk *){display:none}
 /* Book Now is always in capitals, spaced like Member Privileges beside it */
 html body :is(.hd,.rlm-top) .btn.solid[data-book-link]{text-transform:uppercase!important;font-size:12px!important;letter-spacing:.14em!important}
 @media(max-width:1100px){html body :is(.hd,.rlm-top) .btn.solid[data-book-link]{letter-spacing:.08em!important}}
+/* Button effect: gold sweeps in from the left, leaves to the right */
+@media(hover:hover){
+html body :is(.btn.solid,.btn.ghost,button.rl-mp,.submit-button,.rl-mpform button[type=submit]):not(:disabled):not(#x){background-image:linear-gradient(#B09A6E,#B09A6E)!important;background-repeat:no-repeat!important;background-origin:border-box!important;background-size:0 100%!important;background-position:100% 0!important;transition:background-size .6s cubic-bezier(.4,0,.2,1),color .45s ease .06s,border-color .45s ease!important}
+html body :is(.btn.solid,.btn.ghost,button.rl-mp,.submit-button,.rl-mpform button[type=submit]):not(:disabled):not(#x):is(:hover,:focus-visible){background-size:100% 100%!important;background-position:0 0!important;color:#2A2A29!important}
+html body :is(.btn.solid,.submit-button):not(:disabled):not(#x):is(:hover,:focus-visible){background-color:#7E2A22!important}
+html body :is(.btn.ghost,button.rl-mp):not(#x):is(:hover,:focus-visible){background-color:transparent!important}
+html body .rl-mpform button[type=submit]:not(#x):is(:hover,:focus-visible){background-color:#363635!important}
+}
+@media(prefers-reduced-motion:reduce){html body :is(.btn,button.rl-mp,.submit-button,.rl-mpform button[type=submit]):not(#x):not(#y){transition:none!important}}

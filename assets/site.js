@@ -193,6 +193,65 @@ const solo=me=>{closeAll();$$('dialog[open]').forEach(d=>{if(d!==me)d.close()});
 document.addEventListener('click',e=>{if(e.target.closest('[data-open]'))solo(null)},true);
 if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl-mp')$$('dialog#mp[open],dialog#bk[open]').forEach(d=>d.close())});
 /* Book Now: the Travelanium form (class rl-bkform) kept beside this widget in the footer template, shown inside the panel */
+/* ---------- rooms page: photographs of each room ---------- */
+$$('[data-gal]').forEach(el=>{
+  if(el.dataset.rlOn)return;el.dataset.rlOn=1;
+  const f=$('[data-frame]',el),imgs=$$('img',f),n=imgs.length;let i=0;if(!n)return;
+  const cnt=$('[data-count]',el),cap=$('[data-cap]',el),load=m=>{if(m.dataset.src){if(m.dataset.srcset)m.srcset=m.dataset.srcset;m.src=m.dataset.src;delete m.dataset.src}};
+  const go=k=>{i=(k+n)%n;imgs.forEach((m,j)=>m.classList.toggle('on',j===i));load(imgs[i]);load(imgs[(i+1)%n]);cnt.textContent=String(i+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');cap.textContent=imgs[i].alt};
+  $('[data-gprev]',el).onclick=()=>go(i-1);$('[data-gnext]',el).onclick=()=>go(i+1);
+  el.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+  /* a swipe or drag turns the picture, a click opens the room */
+  let sx=null;f.addEventListener('pointerdown',e=>sx=e.clientX);
+  f.addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40)go(i+(d<0?1:-1));else if(Math.abs(d)<8&&!e.button){const a=$('.info h3 a',el.closest('.row'));if(a)a.click()}});
+  f.addEventListener('dragstart',e=>e.preventDefault());go(0);
+});
+/* ---------- rooms page: find your room ---------- */
+part('[data-finder]',sec=>{
+  const chips=$$('[data-want]',sec),li=$$('[data-res]>li',sec),sum=$('[data-sum]',sec),B='<svg aria-hidden="true"><use href="#bul-a"/></svg>',want=new Set();
+  const rooms=li.map(e=>({e,w:JSON.parse(e.dataset.w||'[]')}));
+  const guide=()=>{
+    chips.forEach(b=>b.setAttribute('aria-pressed',want.has(b.dataset.want)));
+    const sel=chips.map(b=>b.dataset.want).filter(w=>want.has(w)),hits=r=>sel.filter(w=>r.w.includes(w));
+    /* rooms that offer every selected preference; if none does, the closest matches */
+    const none=sel.length&&!rooms.some(r=>hits(r).length===sel.length),top=Math.max(...rooms.map(r=>hits(r).length));
+    rooms.forEach(r=>{const h=hits(r);r.e.hidden=h.length!==(none?top:sel.length);
+      let y=$('.why',r.e);if(!y){y=document.createElement('p');y.className='why';$('.m',r.e).after(y)}y.style.display=h.length?'':'none';y.textContent='';h.forEach(w=>{const s=document.createElement('span');s.innerHTML=B;s.append(w);y.append(s)})});
+    sum.textContent=!sel.length?sum.dataset.a:none?sum.dataset.c:sum.dataset.b};
+  chips.forEach(b=>b.onclick=()=>{const w=b.dataset.want;want.has(w)?want.delete(w):want.add(w);guide()});
+  $('[data-clear]',sec).onclick=()=>{want.clear();guide()};guide();
+});
+/* ---------- room page: the photographs, an endless strip ---------- */
+part('.gal .track',tr=>{if(tr.children.length<2)return;
+const g=tr.closest('.gal'),real=$$('figure',tr),n=real.length,cap=$('[data-cap]',g),bar=$('.pr i',g),pv=$('[data-gprev]',g),nx=$('[data-gnext]',g);
+const copy=f=>{const c=f.cloneNode(true);c.setAttribute('aria-hidden','true');c.firstElementChild.alt='';return c};
+tr.prepend(...real.map(copy));tr.append(...real.map(copy));
+const fig=$$('figure',tr);bar.style.transition='transform .6s';
+const lead=()=>parseFloat(getComputedStyle(tr).paddingLeft);
+const pos=i=>fig[i].getBoundingClientRect().left-tr.getBoundingClientRect().left+tr.scrollLeft-lead();
+const at=()=>{const x=tr.getBoundingClientRect().left+lead();let b=0,m=1e9;fig.forEach((f,i)=>{const d=Math.abs(f.getBoundingClientRect().left-x);if(d<m){m=d;b=i}});return b};
+/* back into the middle set; returns how many photographs the strip moved by */
+const wrap=()=>{const s=pos(n),w=pos(2*n)-s,x=tr.scrollLeft;if(x<s-2){tr.scrollLeft=x+w;return n}if(x>=s+w-2){tr.scrollLeft=x-w;return -n}return 0};
+let now=0,aim=null,touch=false,rest,sx=null,sl=0,vx=0,lx=0;
+const sync=()=>{now=at()%n;const c=real[now].dataset.c;if(cap.textContent!==c)cap.textContent=c;bar.style.setProperty('--p',(now+1)/n)};
+const settle=()=>{if(touch||sx!==null||tr.classList.contains('drag'))return;aim=null;wrap();sync()};
+const go=d=>{const from=aim??at(),to=from+wrap()+d;if(to<1||to>2*n+3)return;aim=to;tr.scrollTo({left:pos(to),behavior:still.matches?'auto':'smooth'})};
+pv.onclick=()=>go(-1);nx.onclick=()=>go(1);
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+tr.addEventListener('scroll',()=>{sync();clearTimeout(rest);rest=setTimeout(settle,140)},{passive:true});
+tr.addEventListener('touchstart',()=>{touch=true;aim=null},{passive:true});
+for(const k of['touchend','touchcancel'])tr.addEventListener(k,()=>{touch=false;clearTimeout(rest);rest=setTimeout(settle,140)},{passive:true});
+const home=()=>{tr.scrollLeft=pos(n+now)};
+let tw=0;addEventListener('resize',()=>{if(tr.clientWidth!==tw){tw=tr.clientWidth;aim=null;home();sync()}});
+/* load the whole strip once it is near, so no photograph is blank as it comes round */
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){$$('img',tr).forEach(i=>i.loading='eager');o.disconnect()}},{rootMargin:'600px 0px'}).observe(tr);
+tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;aim=null;sx=lx=e.clientX;sl=tr.scrollLeft;vx=0;tr.classList.add('drag');tr.setPointerCapture(e.pointerId)});
+tr.addEventListener('pointermove',e=>{if(sx===null)return;vx=e.clientX-lx;lx=e.clientX;tr.scrollLeft=sl-(e.clientX-sx);const x=tr.scrollLeft;if(wrap())sl+=tr.scrollLeft-x});
+const up=()=>{if(sx===null)return;sx=null;let v=vx;const done=()=>{tr.classList.remove('drag');clearTimeout(rest);rest=setTimeout(settle,140)};const roll=()=>{tr.scrollLeft-=v;wrap();v*=.93;if(Math.abs(v)>.6&&sx===null)requestAnimationFrame(roll);else if(sx===null)done()};still.matches?done():roll()};
+tr.addEventListener('pointerup',up);tr.addEventListener('pointercancel',up);
+tw=tr.clientWidth;home();sync();
+addEventListener('load',()=>{home();sync()});
+});
 part('#bk',bk=>{
   const slot=$('[data-bkslot]',bk),box=$('.rl-bkform');let from=null;
   /* the Why Book Direct block is the Member Privileges panel's own, so it is edited in one place */const why=$('#mp .mp-d');if(why)bk.append(why.cloneNode(true));
@@ -251,7 +310,7 @@ part('[data-citymap]',map=>{
 });
 }
 parts();
-const hero=$('.hero'),hd=$('.hd');
+const hero=$('.hero,.h2s'),hd=$('.hd');
 
 /* ---------- reveal ---------- */
 if(reduce.matches||!('IntersectionObserver' in window)) $$('.rv,.mask').forEach(e=>e.classList.add('in'));
@@ -275,7 +334,7 @@ function tick(){
   draws.forEach(el=>{const r=el.getBoundingClientRect();const p=still?1:clamp((vh*.95-r.top)/(vh*.6*parseFloat(el.dataset.range||1)));el.style.setProperty('--d',p.toFixed(4))});
   const hb=hero?hero.getBoundingClientRect().bottom:0,hd=$('[data-hd]'),mb=$('[data-mbook]');
   if(hd)hd.classList.toggle('solid',hb<90);
-  if(mb)mb.classList.toggle('on',!!hero&&hb<0&&!!$('#book'));
+  if(mb)mb.classList.toggle('on',!!hero&&hb<0&&!!$('#book,.rl-bkform'));
 }
 let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})},{passive:true});
 addEventListener('resize',tick);reduce.addEventListener('change',tick);
@@ -340,7 +399,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 $$('.track').forEach(t=>{[...t.children].forEach((f,i)=>f.style.setProperty('--n',Math.min(i,3)));t.classList.add('seq');io.observe(t)});
 
 /* opening picture: moves a little slower than the page (wide screens) */
-const hero=document.querySelector('.hero,.h2s'),pics=hero?[...hero.querySelectorAll('.wppmw-gc__slide img')]:[],wide=matchMedia('(min-width: 768px)');
+const hero=document.querySelector('.hero,.h2s'),pics=hero?[...hero.querySelectorAll('.wppmw-gc__slide img,:scope>img')]:[],wide=matchMedia('(min-width: 768px)');
 let raf=0,was='';
 const drift=()=>{raf=0;const h=hero.offsetHeight,y=Math.min(Math.max(scrollY-hero.offsetTop,0),h),v=wide.matches?(y*.2).toFixed(1)+'px':'0px';if(v===was)return;was=v;pics.forEach(p=>p.style.translate='0 '+v)};
 if(pics.length){addEventListener('scroll',()=>{raf=raf||requestAnimationFrame(drift)},{passive:true});addEventListener('resize',drift);drift()}

@@ -1,0 +1,1089 @@
+{
+ "archive": {
+  "t": "Luxury Rooms & Suites in Chiang Mai | RatiLanna Riverside",
+  "d": "Discover luxury rooms and suites in Chiang Mai at RatiLanna Riverside, with Lanna interiors, garden terraces, spacious suites and Ping River views."
+ },
+ "rooms": {
+  "deluxe-room": {
+   "rls_kind": "Room",
+   "rls_hero": "rooms/detail/dr-king.jpg",
+   "rls_hero_pos": "50% 62%",
+   "rls_h1": "Lanna-Style Deluxe Room<br><em>in Chiang Mai</em>",
+   "rls_intro": "Inspired by Tai Lue aesthetics, our 40 m² Lanna-style <br class=\"lb\">Deluxe Room in Chiang Mai brings together warm <br class=\"lb\">timber, traditional woven textiles and furnishings rooted <br class=\"lb\">in the decorative traditions of Northern Thailand. <br class=\"lb\">A bathtub and separate rain shower complete <br class=\"lb\">this inviting retreat.",
+   "rls_specs": "Size | 40 m²\nBeds | King or Twin Beds\nGuests | 2+ Guests",
+   "rls_points": "Tai Lue-inspired interiors and traditional woven textiles\nBathtub and separate rain shower\nAromatherapy bathroom amenities",
+   "rls_gallery": [
+    "rooms/gallery/dr-1-3.jpg",
+    "rooms/gallery/dr-2.jpg",
+    "rooms/gallery/dr-3.jpg",
+    "rooms/gallery/dr-4-2.jpg",
+    "rooms/gallery/dr-5.jpg",
+    "rooms/gallery/dr-6-3.jpg",
+    "rooms/gallery/dr-7-2.jpg",
+    "rooms/gallery/dr-8-3.jpg",
+    "rooms/gallery/dr-9-3.jpg"
+   ],
+   "rls_det_title": "In-Room<br><em>Comforts</em>",
+   "rls_det_text": "Contemporary comforts complement the traditional character of the room.",
+   "rls_det_img": "rooms/detail/dr-p-fruit.jpg",
+   "rls_det_pos": "56% 50%",
+   "rls_am1_title": "Bath & Body",
+   "rls_am1": "Bathtub\nSeparate rain shower\nAromatherapy amenities\nBathrobe\nHair dryer",
+   "rls_am2_title": "Room Comforts",
+   "rls_am2": "Writing desk\nMini bar\nIn-room safe\nAir-conditioning",
+   "rls_am3_title": "Technology",
+   "rls_am3": "LCD television\nComplimentary Wi-Fi\nTelephone",
+   "rls_h1_img": "rooms/detail/dr-desk-window.jpg",
+   "rls_h1_pos": "100% 50%",
+   "rls_h1_label": "Personal Moments",
+   "rls_h1_title": "A Desk by the Window",
+   "rls_h1_text": "A wooden writing desk and woven chair offer a place to record the day’s discoveries or leaf through a book by the window.",
+   "rls_h2_img": "rooms/detail/dr-p-chair.jpg",
+   "rls_h2_pos": "",
+   "rls_h2_label": "Art & Craftsmanship",
+   "rls_h2_title": "The Decorative Arts of Lanna",
+   "rls_h2_text": "The room’s Tai Lue-inspired palette is enriched by textiles from several Lanna communities, wooden chairs inspired by temple furnishings and lamps modelled on traditional Lanna lanterns.",
+   "rls_h3_img": "rooms/detail/dr-bath-2.jpg",
+   "rls_h3_pos": "50% 50%",
+   "rls_h3_label": "Evenings In",
+   "rls_h3_title": "The Evening Bath",
+   "rls_h3_text": "A warm bath after a day spent exploring Chiang Mai, accompanied by aromatic bath amenities and a view through the timber-framed interior window.",
+   "rls_hil_shape": "",
+   "rls_list_text": "Traditional woven textiles and lantern-inspired lighting give this 40 m² room its distinctive Lanna character. A bathtub and separate rain shower complete the residential setting.",
+   "rls_list_specs": "",
+   "rls_list_points": "Lanna-inspired interiors\nBathtub and separate rain shower\nAromatherapy bathroom amenities",
+   "rls_list_photos": [
+    "rooms/dr-1.jpg",
+    "rooms/dr-2.jpg",
+    "rooms/dr-3.jpg",
+    "rooms/dr-4.jpg"
+   ],
+   "rls_want": [
+    "Twin beds"
+   ],
+   "rls_also_text": "Explore other room categories within our Lanna-inspired collection.",
+   "rls_also": [
+    "deluxe-terrace",
+    "deluxe-balcony",
+    "executive-suite"
+   ],
+   "_t": "Lanna-Style Deluxe Room in Chiang Mai | RatiLanna Riverside",
+   "_d": "Handcrafted Lanna interiors meet warm timber in our 40 m² Deluxe Room in Chiang Mai, with Tai Lue woven textiles, a bathtub and rain shower.",
+   "rls_card_img": "rooms/detail/dr-king.jpg",
+   "rls_card_pos": "70% 50%",
+   "rls_card_line": "Lanna-inspired interiors"
+  },
+  "deluxe-terrace": {
+   "rls_kind": "Room",
+   "rls_hero": "rooms/detail/dt-room.jpg",
+   "rls_hero_pos": "50% 62%",
+   "rls_h1": "Garden Terrace Room<br><em>in Chiang&nbsp;Mai</em>",
+   "rls_intro": "Opening onto a private garden terrace, this 48 m² <br class=\"lb\">garden terrace hotel room in Chiang Mai offers a quieter <br class=\"lb\">side of the city. An outdoor daybed extends the intimacy <br class=\"lb\">of its Lanna-inspired interiors into lush garden views.",
+   "rls_specs": "Size | 48 m²\nBeds | King or Twin Beds\nView | Garden View\nGuests | 2+ Guests",
+   "rls_points": "Private garden-facing terrace\nOutdoor daybed\nBathtub and separate rain shower",
+   "rls_gallery": [
+    "rooms/gallery/dt-1.jpg",
+    "rooms/gallery/dt-2.jpg",
+    "rooms/gallery/dt-3.jpg",
+    "rooms/gallery/dt-4.jpg",
+    "rooms/gallery/dt-5-3.jpg",
+    "rooms/gallery/dt-6-3.jpg",
+    "rooms/gallery/dt-7.jpg",
+    "rooms/gallery/dt-8-3.jpg",
+    "rooms/gallery/dt-9.jpg"
+   ],
+   "rls_det_title": "In-Room<br><em>Comforts</em>",
+   "rls_det_text": "A considered collection of comforts for life indoors and on the terrace.",
+   "rls_det_img": "rooms/detail/dt-p-seat.jpg",
+   "rls_det_pos": "",
+   "rls_am1_title": "Outdoor Living",
+   "rls_am1": "Private garden-facing terrace\nOutdoor daybed",
+   "rls_am2_title": "Bath & Body",
+   "rls_am2": "Bathtub\nSeparate rain shower\nAromatherapy amenities\nBathrobe\nHair dryer",
+   "rls_am3_title": "Room Comforts",
+   "rls_am3": "Mini bar\nIn-room safe\nComplimentary Wi-Fi\nIndividual air-conditioning\nLCD television\nTelephone",
+   "rls_h1_img": "rooms/detail/dt-seat.jpg",
+   "rls_h1_pos": "",
+   "rls_h1_label": "Outdoor Living",
+   "rls_h1_title": "Mornings on the Terrace",
+   "rls_h1_text": "Beyond the glass doors, a cushioned daybed rests against a backdrop of greenery. A place for morning coffee, a few pages of a book, or an afternoon beneath the shade.",
+   "rls_h2_img": "rooms/detail/dt-p-lamp.jpg",
+   "rls_h2_pos": "",
+   "rls_h2_label": "Art & Craftsmanship",
+   "rls_h2_title": "By the Light of a Lantern",
+   "rls_h2_text": "Inspired by traditional Lanna lanterns, the tasselled bedside lamps cast a warm glow across the carved timber panels, revealing the finer details of Northern Thai craftsmanship.",
+   "rls_h3_img": "rooms/detail/dt-bath.jpg",
+   "rls_h3_pos": "30% 50%",
+   "rls_h3_label": "Evenings In",
+   "rls_h3_title": "A Moment of Repose",
+   "rls_h3_text": "A timber-framed opening connects the bathroom to the bedroom. End the day with a long bath and the gentle fragrance of aromatherapy amenities.",
+   "rls_hil_shape": "",
+   "rls_list_text": "A private garden-facing terrace with an outdoor daybed extends the room into the greenery beyond. Inside, warm timber and woven fabrics lend character to the 48 m² interior.",
+   "rls_list_specs": "",
+   "rls_list_points": "",
+   "rls_list_photos": [
+    "rooms/dt-1.jpg",
+    "rooms/dt-2.jpg",
+    "rooms/dt-3.jpg",
+    "rooms/dt-4.jpg"
+   ],
+   "rls_want": [
+    "An outdoor daybed",
+    "Garden views",
+    "Twin beds"
+   ],
+   "rls_also_text": "",
+   "rls_also": [
+    "deluxe-balcony",
+    "deluxe-room",
+    "riverside-garden-suite"
+   ],
+   "_t": "Garden Terrace Hotel Room in Chiang Mai | RatiLanna",
+   "_d": "Step onto a private garden terrace in Chiang Mai. Relax on an outdoor daybed in our 48 m² Deluxe Terrace hotel room at RatiLanna Riverside.",
+   "rls_card_img": "rooms/detail/dt-seat.jpg",
+   "rls_card_pos": "60% 50%",
+   "rls_card_line": "Private garden-facing terrace"
+  },
+  "deluxe-balcony": {
+   "rls_kind": "Room",
+   "rls_hero": "rooms/detail/db-hero.jpg",
+   "rls_hero_pos": "62% 72%",
+   "rls_h1": "Chiang&nbsp;Mai Room<br><em>with Balcony &amp; Daybed</em>",
+   "rls_intro": "At 60 m², the Deluxe Balcony is a spacious Chiang Mai hotel room with a private balcony and daybed, where Lanna-inspired interiors open onto an outdoor seating area overlooking the resort gardens or swimming pool.",
+   "rls_specs": "Size | 60 m²\nBeds | King or Twin Beds\nView | Pool or Garden View\nGuests | 2+ Guests",
+   "rls_points": "Private balcony with outdoor daybed\nHome theatre system and bathroom LCD TV\nBathtub and separate rain shower",
+   "rls_gallery": [
+    "rooms/gallery/db-1.jpg",
+    "rooms/gallery/db-2.jpg",
+    "rooms/gallery/db-3.jpg",
+    "rooms/gallery/db-4.jpg",
+    "rooms/gallery/db-5-3.jpg",
+    "rooms/gallery/db-6-3.jpg",
+    "rooms/gallery/db-7.jpg",
+    "rooms/gallery/db-8.jpg",
+    "rooms/gallery/db-9-3.jpg"
+   ],
+   "rls_det_title": "In-Room<br><em>Comforts</em>",
+   "rls_det_text": "Settle in with thoughtful comforts and room to unwind, from the outdoor daybed to the home theatre system.",
+   "rls_det_img": "rooms/detail/db-p-seat-2.jpg",
+   "rls_det_pos": "",
+   "rls_am1_title": "Outdoor Living",
+   "rls_am1": "Private balcony\nOutdoor daybed",
+   "rls_am2_title": "Bath & Body",
+   "rls_am2": "Bathtub\nSeparate rain shower\nAromatherapy amenities\nBathrobe\nHair dryer",
+   "rls_am3_title": "Entertainment & Comfort",
+   "rls_am3": "Home theatre system\nLCD televisions in bedroom and bathroom\nTwo telephones\nMini bar\nIn-room safe\nComplimentary Wi-Fi\nIndividual air-conditioning",
+   "rls_h1_img": "rooms/detail/db-daybed-3.jpg",
+   "rls_h1_pos": "0 50%",
+   "rls_h1_label": "Outdoor Living",
+   "rls_h1_title": "A Room Beyond the Doors",
+   "rls_h1_text": "Just beyond the bedroom’s sliding doors, a timber daybed creates an inviting extension of the room. Settle in with a book or a cup of coffee, enjoying the open air without leaving the comfort of your own space.",
+   "rls_h2_img": "rooms/detail/db-p-art-4.jpg",
+   "rls_h2_pos": "",
+   "rls_h2_label": "Art & Craftsmanship",
+   "rls_h2_title": "Patterns of Lanna",
+   "rls_h2_text": "Above the bed, a painted panel recalls the intricate patterns of traditional Lanna weaving. Warm timber and the glow of lantern-inspired lamps carry the region’s decorative traditions into the room.",
+   "rls_h3_img": "rooms/gallery/db-6-3.jpg",
+   "rls_h3_pos": "90% 50%",
+   "rls_h3_label": "Evenings In",
+   "rls_h3_title": "An Evening to Yourself",
+   "rls_h3_text": "Draw a warm bath, choose something to watch on the bathroom television, and sink into the comfort of your own space. Timber-framed windows and aromatherapy amenities make the evening feel personal.",
+   "rls_hil_shape": "tall",
+   "rls_list_text": "At 60 m², the Deluxe Balcony offers more generous living space and a private balcony furnished with an outdoor daybed, overlooking either the resort gardens or swimming pool.",
+   "rls_list_specs": "",
+   "rls_list_points": "Private balcony with outdoor daybed\nHome theatre system & bathroom LCD TV\nBathtub and separate rain shower",
+   "rls_list_photos": [
+    "rooms/db-1.jpg",
+    "rooms/db-2.jpg",
+    "rooms/db-3.jpg",
+    "rooms/db-4.jpg",
+    "rooms/db-5.jpg"
+   ],
+   "rls_want": [
+    "An outdoor daybed",
+    "Garden views",
+    "Twin beds"
+   ],
+   "rls_also_text": "",
+   "rls_also": [
+    "deluxe-terrace",
+    "executive-suite",
+    "riverside-pool-suite"
+   ],
+   "_t": "Chiang Mai Hotel Room with Balcony & Daybed | RatiLanna",
+   "_d": "Lounge on an outdoor daybed overlooking lush gardens or the pool in our 60 m² Chiang Mai hotel room with a private balcony at RatiLanna.",
+   "rls_card_img": "rooms/detail/db-king.jpg",
+   "rls_card_pos": "30% 50%",
+   "rls_card_line": "Private balcony with outdoor daybed"
+  },
+  "executive-suite": {
+   "rls_kind": "Suite",
+   "rls_hero": "rooms/detail/es-living-2.jpg",
+   "rls_hero_pos": "36% 40%",
+   "rls_h1": "Executive Suite with Jacuzzi<br><em>in Chiang Mai</em>",
+   "rls_intro": "Set in the Riverside Wing of RatiLanna Riverside, <br class=\"lb\">this spacious 120 m² one-bedroom Executive Suite <br class=\"lb\">with Jacuzzi in Chiang Mai offers separate living <br class=\"lb\">and dining areas. Its private balcony overlooks the resort <br class=\"lb\">pool, while an in-room Jacuzzi and dressing area make it <br class=\"lb\">a comfortable sanctuary after a day in the city.",
+   "rls_specs": "Size | 120 m²\nView | Pool View\nLocation | Riverside Wing\nGuests | 2+ Guests",
+   "rls_points": "Separate living and dining areas\nPrivate balcony with daybed and rocking bench\nIndoor Jacuzzi and separate rain shower\nDressing area",
+   "rls_gallery": [
+    "rooms/gallery/es-1-3.jpg",
+    "rooms/gallery/es-2.jpg",
+    "rooms/gallery/es-3-3.jpg",
+    "rooms/gallery/es-4-3.jpg",
+    "rooms/gallery/es-5-3.jpg",
+    "rooms/gallery/es-6.jpg",
+    "rooms/gallery/es-7.jpg",
+    "rooms/gallery/es-8.jpg",
+    "rooms/gallery/es-9-3.jpg"
+   ],
+   "rls_det_title": "Thoughtful<br><em>Details</em>",
+   "rls_det_text": "From the separate living room to the balcony, each space offers the freedom to spend time together or enjoy a moment of your own.",
+   "rls_det_img": "rooms/detail/executive-suite-four-post-bed.jpg",
+   "rls_det_pos": "68% 50%",
+   "rls_am1_title": "Living & Outdoors",
+   "rls_am1": "Separate living room\nSeparate dining area\nPrivate balcony\nOutdoor daybed\nRocking bench",
+   "rls_am2_title": "Bath & Dressing",
+   "rls_am2": "Jacuzzi\nSeparate rain shower\nDressing area\nAromatherapy amenities\nBathrobe\nHair dryer",
+   "rls_am3_title": "Entertainment & Comfort",
+   "rls_am3": "Home theatre system\nThree LCD televisions\nWriting desk\nTwo telephones\nMini bar\nIn-room safe\nComplimentary Wi-Fi\nIndividual air-conditioning",
+   "rls_h1_img": "rooms/detail/ratilanna-chiang-mai-lanna-style-bedroom.jpg",
+   "rls_h1_pos": "50% 6%",
+   "rls_h1_label": "Art & Craftsmanship",
+   "rls_h1_title": "Sleep Beneath the Loom",
+   "rls_h1_text": "Inspired by a traditional weaving loom, the bed is draped in rich fabric against the deep red tones of Tai Yai and Tai Khoen decorative traditions. A finely carved headboard adorned with silver foil brings the artistry of Northern Thailand into the bedroom.",
+   "rls_h2_img": "rooms/detail/es-hl-bench-2.jpg",
+   "rls_h2_pos": "",
+   "rls_h2_label": "Outdoor Living",
+   "rls_h2_title": "The Rocking Bench",
+   "rls_h2_text": "Suspended above terracotta tiles, the rocking bench lends the private balcony its own character. Spend an afternoon swaying gently beneath the trees, or stretch out on the daybed with a view towards the resort pool.",
+   "rls_h3_img": "rooms/detail/es-card-desk.jpg",
+   "rls_h3_pos": "5% 50%",
+   "rls_h3_label": "Quiet Hours",
+   "rls_h3_title": "A Desk by the Window",
+   "rls_h3_text": "A timber writing desk faces the balcony, with greenery beyond the glass. Open the curtains to the morning light, write down the day’s discoveries, or turn on the lamp and settle in with a book.",
+   "rls_hil_shape": "",
+   "rls_list_text": "Situated in the Riverside Wing, the Executive Suite features a spacious bedroom, separate living and dining areas, and a private balcony with a daybed and rocking bench overlooking the resort pool.",
+   "rls_list_specs": "Size | 120 m²\nBeds | King Bed\nView | Pool View\nLocation | Riverside Wing",
+   "rls_list_points": "Separate living and dining areas\nPrivate balcony with daybed and rocking bench\nJacuzzi and separate rain shower\nDressing area",
+   "rls_list_photos": [
+    "rooms/es-1.jpg",
+    "rooms/es-2.jpg",
+    "rooms/es-3.jpg",
+    "rooms/es-4.jpg",
+    "rooms/es-5.jpg"
+   ],
+   "rls_want": [
+    "An outdoor daybed",
+    "A separate living room",
+    "A Jacuzzi"
+   ],
+   "rls_also_text": "Explore more ways to stay at RatiLanna Riverside, from a secluded private plunge pool suite to spacious rooms with a balcony.",
+   "rls_also": [
+    "riverside-pool-suite",
+    "riverside-garden-suite",
+    "deluxe-balcony"
+   ],
+   "_t": "Executive Suite with Jacuzzi in Chiang Mai | RatiLanna",
+   "_d": "Spread out across 120 m² in our Executive Suite with Jacuzzi in Chiang Mai, featuring separate living areas, a rocking bench and pool views.",
+   "rls_card_img": "rooms/detail/es-bedroom.jpg",
+   "rls_card_pos": "72% 50%",
+   "rls_card_line": "Separate living and dining areas"
+  },
+  "riverside-garden-suite": {
+   "rls_kind": "Suite",
+   "rls_hero": "rooms/detail/gs-plunge.jpg",
+   "rls_hero_pos": "50% 70%",
+   "rls_h1": "Riverside Garden Suite<br><em>with Private Plunge Pool in Chiang Mai</em>",
+   "rls_intro": "Set on the ground floor (Level 1) beside the Ping River, <br class=\"lb\">the 320 m² Riverside Garden Suite is the only suite <br class=\"lb\">at RatiLanna with a private plunge pool. A secluded garden, <br class=\"lb\">shaded gazebo and outdoor dining area extend the living <br class=\"lb\">space into the greenery, while separate living and dining <br class=\"lb\">rooms and a whirlpool Jacuzzi offer comfort indoors.",
+   "rls_specs": "Size | 320 m²\nBeds | King Bed\nView | River and Garden View\nFloor | Ground Floor (Level 1)\nGuests | 2+ Guests",
+   "rls_points": "Private plunge pool\nGazebo and outdoor dining area\nSeparate living and dining areas\nWhirlpool Jacuzzi\nPrivate fitness treadmill",
+   "rls_gallery": [
+    "rooms/gallery/gs-1.jpg",
+    "rooms/gallery/gs-2.jpg",
+    "rooms/gallery/gs-3.jpg",
+    "rooms/gallery/gs-4.jpg",
+    "rooms/gallery/gs-5.jpg",
+    "rooms/gallery/gs-6.jpg",
+    "rooms/gallery/gs-7.jpg",
+    "rooms/gallery/gs-8.jpg",
+    "rooms/gallery/gs-9.jpg"
+   ],
+   "rls_det_title": "Thoughtful<br><em>Details</em>",
+   "rls_det_text": "Generous indoor and outdoor spaces offer the privacy to shape your stay at your own pace, from a morning dip in the plunge pool to an evening in the suite.",
+   "rls_det_img": "rooms/detail/gs-p-lounge.jpg",
+   "rls_det_pos": "",
+   "rls_am1_title": "Outdoor Living",
+   "rls_am1": "Private plunge pool\nGazebo\nOutdoor dining area\nPrivate balcony\nRocking bench",
+   "rls_am2_title": "Living & Leisure",
+   "rls_am2": "Separate living and dining areas\nCounter bar\nPrivate treadmill\nHome theatre system\nThree LCD televisions\nWriting desk",
+   "rls_am3_title": "Bath & Comfort",
+   "rls_am3": "Whirlpool Jacuzzi\nSeparate rain shower\nDressing area\nBathrobe\nHair dryer\nMini bar\nIn-room safe\nComplimentary Wi-Fi\nIndividual air-conditioning\nTwo telephones",
+   "rls_h1_img": "rooms/detail/gs-gazebo.jpg",
+   "rls_h1_pos": "",
+   "rls_h1_label": "Outdoor Living",
+   "rls_h1_title": "A Garden of Your Own",
+   "rls_h1_text": "Step from the suite into a secluded garden, where a private plunge pool and shaded gazebo create a space for unhurried afternoons together. A serene setting for a Chiang Mai honeymoon or an intimate riverside escape beside the Ping River.",
+   "rls_h2_img": "rooms/detail/gs-dining.jpg",
+   "rls_h2_pos": "75% 50%",
+   "rls_h2_label": "Riverside Living",
+   "rls_h2_title": "Gather Around the Table",
+   "rls_h2_text": "A separate dining room opens into the living area, framed by warm timber and Lanna-inspired furnishings. Enjoy a leisurely meal indoors or take your time over a private moment at the outdoor dining table surrounded by greenery.",
+   "rls_h3_img": "rooms/detail/gs-bedterr.jpg",
+   "rls_h3_pos": "82% 50%",
+   "rls_h3_label": "Rest",
+   "rls_h3_title": "Wake to the Garden",
+   "rls_h3_text": "Glass doors connect the bedroom to the garden terrace, bringing the greenery into view from the moment you wake. Woven textiles, rich red tones and a coffered timber ceiling lend the bedroom the warmth of traditional Lanna living.",
+   "rls_hil_shape": "",
+   "rls_list_text": "Opening onto a private garden beside the Ping River, this ground-floor suite features a secluded plunge pool, garden pavilion and outdoor dining area, complementing its expansive interiors.",
+   "rls_list_specs": "Size | 320 m²\nBeds | King Bed\nView | River and Garden View\nFloor | Ground Floor (Level 1)\nPool | Private Plunge Pool",
+   "rls_list_points": "",
+   "rls_list_photos": [
+    "rooms/gs-1.jpg",
+    "rooms/gs-2.jpg",
+    "rooms/gs-3.jpg",
+    "rooms/gs-4.jpg",
+    "rooms/gs-5.jpg",
+    "rooms/gs-6.jpg",
+    "rooms/gs-7.jpg",
+    "rooms/gs-8.jpg"
+   ],
+   "rls_want": [
+    "River views",
+    "Garden views",
+    "A separate living room",
+    "A private plunge pool",
+    "A Jacuzzi"
+   ],
+   "rls_also_text": "Discover more ways to experience life beside the Ping River, with a collection of suites and garden-facing rooms.",
+   "rls_also": [
+    "riverside-pool-suite",
+    "executive-suite",
+    "deluxe-terrace"
+   ],
+   "_t": "Chiang Mai Hotel with Private Plunge Pool | RatiLanna",
+   "_d": "Wake beside the Ping River in Chiang Mai's private plunge pool suite, offering 320 m² of seclusion, a shaded garden gazebo and indoor Jacuzzi.",
+   "rls_card_img": "rooms/detail/gs-gazebo.jpg",
+   "rls_card_pos": "40% 50%",
+   "rls_card_line": "Private plunge pool"
+  },
+  "riverside-pool-suite": {
+   "rls_kind": "Suite",
+   "rls_hero": "rooms/detail/ps-bed.jpg",
+   "rls_hero_pos": "50% 45%",
+   "rls_h1": "River View Suite<br><em>in Chiang&nbsp;Mai</em>",
+   "rls_intro": "On the second floor of RatiLanna Riverside, this 240 m² <br class=\"lb\">riverside suite in Chiang Mai looks across the resort’s <br class=\"lb\">swimming pool towards the Ping River. Generous <br class=\"lb\">Lanna-inspired living and dining areas open onto a private <br class=\"lb\">balcony with a rocking bench, while an in-room whirlpool <br class=\"lb\">Jacuzzi, walk-in wardrobe and private treadmill offer <br class=\"lb\">the comforts of a residence.",
+   "rls_specs": "Size | 240 m²\nBeds | King Bed\nView | River and Pool View\nFloor | Second Floor\nGuests | 2+ Guests",
+   "rls_points": "Private balcony with rocking bench\nSeparate living and dining areas\nIndoor whirlpool Jacuzzi\nWalk-in wardrobe\nPrivate fitness treadmill",
+   "rls_gallery": [
+    "rooms/gallery/ps-1.jpg",
+    "rooms/gallery/ps-2.jpg",
+    "rooms/gallery/ps-3.jpg",
+    "rooms/gallery/ps-4.jpg",
+    "rooms/gallery/ps-5-3.jpg",
+    "rooms/gallery/ps-6-3.jpg",
+    "rooms/gallery/ps-7.jpg",
+    "rooms/gallery/ps-8.jpg",
+    "rooms/gallery/ps-9-3.jpg"
+   ],
+   "rls_det_title": "Thoughtful<br><em>Details</em>",
+   "rls_det_text": "With room to entertain, exercise or retreat into your own space, the suite makes longer stays beside the Ping River feel effortless.",
+   "rls_det_img": "rooms/detail/ps-p-orchid.jpg",
+   "rls_det_pos": "60% 50%",
+   "rls_am1_title": "Living & Outdoors",
+   "rls_am1": "Private balcony\nRocking bench\nSeparate living and dining areas\nCounter bar\nWriting desk",
+   "rls_am2_title": "Bath & Dressing",
+   "rls_am2": "Indoor whirlpool Jacuzzi\nSeparate rain shower\nWalk-in wardrobe\nDressing area\nAromatherapy amenities\nBathrobe\nHair dryer",
+   "rls_am3_title": "Leisure & Comfort",
+   "rls_am3": "Private treadmill\nHome theatre system\nThree LCD televisions\nTwo telephones\nMini bar\nIn-room safe\nComplimentary Wi-Fi\nIndividual air-conditioning",
+   "rls_h1_img": "rooms/detail/ps-balcony.jpg",
+   "rls_h1_pos": "",
+   "rls_h1_label": "Outdoor Living",
+   "rls_h1_title": "Above the Pool",
+   "rls_h1_text": "From the private balcony on the second floor, the view stretches across the resort pool towards the Ping River. Settle into the rocking bench with a morning coffee or linger as the light softens over the water.",
+   "rls_h2_img": "rooms/detail/ps-living.jpg",
+   "rls_h2_pos": "88% 50%",
+   "rls_h2_label": "Riverside Living",
+   "rls_h2_title": "Space to Be Together",
+   "rls_h2_text": "A generous dining table, living room and counter bar sit beneath carved timber ceilings. Whether sharing a meal or spending an evening in, there is plenty of room to enjoy the suite together.",
+   "rls_h3_img": "rooms/detail/ps-jacuzzi.jpg",
+   "rls_h3_pos": "30% 50%",
+   "rls_h3_label": "Evenings In",
+   "rls_h3_title": "Restore and Unwind",
+   "rls_h3_text": "After exploring Chiang Mai, return to the privacy of an indoor whirlpool Jacuzzi framed by warm timber. A private treadmill nearby offers the freedom to keep up your own routine before settling into a long, restorative soak.",
+   "rls_hil_shape": "",
+   "rls_list_text": "An elevated outlook across the swimming pool towards the Ping River distinguishes this second-floor suite. A private balcony, separate living and dining rooms, and an indoor whirlpool Jacuzzi complete the accommodation.",
+   "rls_list_specs": "",
+   "rls_list_points": "",
+   "rls_list_photos": [
+    "rooms/ps-1.jpg",
+    "rooms/ps-2.jpg",
+    "rooms/ps-3.jpg",
+    "rooms/ps-4.jpg",
+    "rooms/ps-5.jpg"
+   ],
+   "rls_want": [
+    "River views",
+    "A separate living room",
+    "A Jacuzzi"
+   ],
+   "rls_also_text": "Discover other ways to stay at RatiLanna Riverside, from garden suites to rooms that open onto private balconies.",
+   "rls_also": [
+    "riverside-garden-suite",
+    "executive-suite",
+    "deluxe-balcony"
+   ],
+   "_t": "Riverside Suite in Chiang Mai | RatiLanna Riverside",
+   "_d": "Look out over the Ping River from a 240 m² riverside suite in Chiang Mai, with a private balcony, rocking bench and indoor whirlpool Jacuzzi.",
+   "rls_card_img": "rooms/detail/ps-living.jpg",
+   "rls_card_pos": "72% 50%",
+   "rls_card_line": "Private balcony with rocking bench"
+  }
+ },
+ "files": {
+  "rooms/detail/dr-king.jpg": {
+   "f": "ratilanna-detail-dr-king.webp",
+   "alt": "King bed below a textured headboard wall, with a writing desk at the window",
+   "cap": ""
+  },
+  "rooms/gallery/dr-1-3.jpg": {
+   "f": "ratilanna-gallery-dr-1-3.webp",
+   "alt": "King bed before a textured stone wall",
+   "cap": "King bed before a textured stone wall"
+  },
+  "rooms/gallery/dr-2.jpg": {
+   "f": "ratilanna-gallery-dr-2.webp",
+   "alt": "Seating and writing desk by the curtained window",
+   "cap": "Seating and writing desk by the curtained window"
+  },
+  "rooms/gallery/dr-3.jpg": {
+   "f": "ratilanna-gallery-dr-3.webp",
+   "alt": "King bed with a timber bench and woven rug",
+   "cap": "King bed with a timber bench and woven rug"
+  },
+  "rooms/gallery/dr-4-2.jpg": {
+   "f": "ratilanna-gallery-dr-4-2.webp",
+   "alt": "Woven armchair with a Lanna textile cushion by the window",
+   "cap": "Woven armchair with a Lanna textile cushion by the window"
+  },
+  "rooms/gallery/dr-5.jpg": {
+   "f": "ratilanna-gallery-dr-5.webp",
+   "alt": "Bathtub and rain shower, with the bedroom beyond",
+   "cap": "Bathtub and rain shower, with the bedroom beyond"
+  },
+  "rooms/gallery/dr-6-3.jpg": {
+   "f": "ratilanna-gallery-dr-6-3.webp",
+   "alt": "Bathtub looking into the bedroom, beside the wardrobe and minibar",
+   "cap": "Bathtub looking into the bedroom, beside the wardrobe and minibar"
+  },
+  "rooms/gallery/dr-7-2.jpg": {
+   "f": "ratilanna-gallery-dr-7-2.webp",
+   "alt": "Woven armchair at the writing desk",
+   "cap": "Woven armchair at the writing desk"
+  },
+  "rooms/gallery/dr-8-3.jpg": {
+   "f": "ratilanna-gallery-dr-8-3.webp",
+   "alt": "King bed, with a window through to the bathroom",
+   "cap": "King bed, with a window through to the bathroom"
+  },
+  "rooms/gallery/dr-9-3.jpg": {
+   "f": "ratilanna-gallery-dr-9-3.webp",
+   "alt": "Pendant lamp beside the stone wall",
+   "cap": "A pendant lamp in the spirit of the Lanna lantern"
+  },
+  "rooms/detail/dr-p-fruit.jpg": {
+   "f": "ratilanna-detail-dr-p-fruit.webp",
+   "alt": "Welcome fruit in a glazed bowl beside an orchid arrangement and folded napkins",
+   "cap": ""
+  },
+  "rooms/detail/dr-desk-window.jpg": {
+   "f": "ratilanna-detail-dr-desk-window.webp",
+   "alt": "Timber writing desk, tall mirror and woven chairs by the curtained window",
+   "cap": ""
+  },
+  "rooms/detail/dr-p-chair.jpg": {
+   "f": "ratilanna-detail-dr-p-chair.webp",
+   "alt": "Woven chair and lacquered vessel in window light",
+   "cap": ""
+  },
+  "rooms/detail/dr-bath-2.jpg": {
+   "f": "ratilanna-detail-dr-bath-2.webp",
+   "alt": "Bathtub beneath a timber-framed window to the bedroom",
+   "cap": ""
+  },
+  "rooms/dr-1.jpg": {
+   "f": "ratilanna-dr-1.webp",
+   "alt": "Deluxe Room with a king bed below a textured headboard wall",
+   "cap": ""
+  },
+  "rooms/dr-2.jpg": {
+   "f": "ratilanna-dr-2.webp",
+   "alt": "Deluxe Room seating and writing desk by the window",
+   "cap": ""
+  },
+  "rooms/dr-3.jpg": {
+   "f": "ratilanna-dr-3.webp",
+   "alt": "Timber writing desk and woven chair beside the curtains",
+   "cap": ""
+  },
+  "rooms/dr-4.jpg": {
+   "f": "ratilanna-dr-4.webp",
+   "alt": "Bathtub and glass rain shower beside a framed view of the bedroom",
+   "cap": ""
+  },
+  "rooms/detail/dt-seat.jpg": {
+   "f": "ratilanna-detail-dt-seat.webp",
+   "alt": "Cushioned outdoor daybed and table beside a green garden wall",
+   "cap": ""
+  },
+  "rooms/detail/db-king.jpg": {
+   "f": "ratilanna-detail-db-king.webp",
+   "alt": "",
+   "cap": ""
+  },
+  "rooms/detail/es-bedroom.jpg": {
+   "f": "ratilanna-detail-es-bedroom.webp",
+   "alt": "",
+   "cap": ""
+  },
+  "rooms/detail/dt-room.jpg": {
+   "f": "ratilanna-detail-dt-room.webp",
+   "alt": "Twin beds before a lit, carved timber wall, with the garden beyond",
+   "cap": ""
+  },
+  "rooms/gallery/dt-1.jpg": {
+   "f": "ratilanna-gallery-dt-1.webp",
+   "alt": "Twin beds before two timber panels",
+   "cap": "Twin beds before two timber panels"
+  },
+  "rooms/gallery/dt-2.jpg": {
+   "f": "ratilanna-gallery-dt-2.webp",
+   "alt": "Twin beds opening to the garden",
+   "cap": "Twin beds opening to the garden"
+  },
+  "rooms/gallery/dt-3.jpg": {
+   "f": "ratilanna-gallery-dt-3.webp",
+   "alt": "Bathtub and rain shower, with the bedroom beyond",
+   "cap": "Bathtub and rain shower, with the bedroom beyond"
+  },
+  "rooms/gallery/dt-4.jpg": {
+   "f": "ratilanna-gallery-dt-4.webp",
+   "alt": "Bedside lamp beside the timber wall",
+   "cap": "A bedside lamp inspired by the Lanna lantern"
+  },
+  "rooms/gallery/dt-5-3.jpg": {
+   "f": "ratilanna-gallery-dt-5-3.webp",
+   "alt": "Washbasin and carved mirror beneath a timber lattice",
+   "cap": "Washbasin and carved mirror beneath a timber lattice"
+  },
+  "rooms/gallery/dt-6-3.jpg": {
+   "f": "ratilanna-gallery-dt-6-3.webp",
+   "alt": "Bed and writing desk beside the terrace doors",
+   "cap": "Bed and writing desk beside the terrace doors"
+  },
+  "rooms/gallery/dt-7.jpg": {
+   "f": "ratilanna-gallery-dt-7.webp",
+   "alt": "Cushioned daybed against a green garden wall",
+   "cap": "Cushioned daybed against a green garden wall"
+  },
+  "rooms/gallery/dt-8-3.jpg": {
+   "f": "ratilanna-gallery-dt-8-3.webp",
+   "alt": "Bathtub beside the open wardrobe",
+   "cap": "Bathtub beside the open wardrobe"
+  },
+  "rooms/gallery/dt-9.jpg": {
+   "f": "ratilanna-gallery-dt-9.webp",
+   "alt": "Carved timber panel beside the door",
+   "cap": "Carved timber panel beside the door"
+  },
+  "rooms/detail/dt-p-seat.jpg": {
+   "f": "ratilanna-detail-dt-p-seat.webp",
+   "alt": "Woven armchair and side table beside the doors to a green garden wall",
+   "cap": ""
+  },
+  "rooms/detail/dt-p-lamp.jpg": {
+   "f": "ratilanna-detail-dt-p-lamp.webp",
+   "alt": "Tasselled pendant lamp beside the carved timber wall",
+   "cap": ""
+  },
+  "rooms/detail/dt-bath.jpg": {
+   "f": "ratilanna-detail-dt-bath.webp",
+   "alt": "Bathtub below a deep window looking through to the twin beds",
+   "cap": ""
+  },
+  "rooms/dt-1.jpg": {
+   "f": "ratilanna-dt-1.webp",
+   "alt": "Twin beds before a lit, carved timber wall, with the garden beyond",
+   "cap": ""
+  },
+  "rooms/dt-2.jpg": {
+   "f": "ratilanna-dt-2.webp",
+   "alt": "Cushioned outdoor daybed and table beside a green garden wall",
+   "cap": ""
+  },
+  "rooms/dt-3.jpg": {
+   "f": "ratilanna-dt-3.webp",
+   "alt": "Twin beds with timber benches and carved wall panels",
+   "cap": ""
+  },
+  "rooms/dt-4.jpg": {
+   "f": "ratilanna-dt-4.webp",
+   "alt": "Bathtub and glass rain shower looking through to the twin beds",
+   "cap": ""
+  },
+  "rooms/detail/gs-gazebo.jpg": {
+   "f": "ratilanna-detail-gs-gazebo.webp",
+   "alt": "Garden gazebo with loungers beside the private plunge pool",
+   "cap": ""
+  },
+  "rooms/detail/db-hero.jpg": {
+   "f": "ratilanna-detail-db-hero.webp",
+   "alt": "King bedroom beneath a timber coffered ceiling, with glass doors to the balcony and garden",
+   "cap": ""
+  },
+  "rooms/gallery/db-1.jpg": {
+   "f": "ratilanna-gallery-db-1.webp",
+   "alt": "King bed beneath a painted panel, with the balcony beyond",
+   "cap": "A painted panel recalls the patterns of Lanna weaving"
+  },
+  "rooms/gallery/db-2.jpg": {
+   "f": "ratilanna-gallery-db-2.webp",
+   "alt": "Balcony seating in the open air",
+   "cap": "Balcony seating in the open air"
+  },
+  "rooms/gallery/db-3.jpg": {
+   "f": "ratilanna-gallery-db-3.webp",
+   "alt": "Bedroom beneath a timber ceiling, opening to the balcony",
+   "cap": "Bedroom beneath a timber ceiling, opening to the balcony"
+  },
+  "rooms/gallery/db-4.jpg": {
+   "f": "ratilanna-gallery-db-4.webp",
+   "alt": "Daybed with a silk cushion against timber panels",
+   "cap": "Daybed with a silk cushion against timber panels"
+  },
+  "rooms/gallery/db-5-3.jpg": {
+   "f": "ratilanna-gallery-db-5-3.webp",
+   "alt": "White pillows and a red silk cushion",
+   "cap": "White pillows and a red silk cushion"
+  },
+  "rooms/gallery/db-6-3.jpg": {
+   "f": "ratilanna-gallery-db-6-3.webp",
+   "alt": "Bathtub beside a timber window, with the washbasin beyond",
+   "cap": "Bathtub beside a timber window, with the washbasin beyond"
+  },
+  "rooms/gallery/db-7.jpg": {
+   "f": "ratilanna-gallery-db-7.webp",
+   "alt": "Rolled white towels on a timber tray",
+   "cap": "Rolled white towels on a timber tray"
+  },
+  "rooms/gallery/db-8.jpg": {
+   "f": "ratilanna-gallery-db-8.webp",
+   "alt": "Bathtub beneath a timber window, with a television",
+   "cap": "Bathtub beneath a timber window, with a television"
+  },
+  "rooms/gallery/db-9-3.jpg": {
+   "f": "ratilanna-gallery-db-9-3.webp",
+   "alt": "Bathtub scattered with red petals",
+   "cap": "Bathtub scattered with red petals"
+  },
+  "rooms/detail/db-p-seat-2.jpg": {
+   "f": "ratilanna-detail-db-p-seat-2.webp",
+   "alt": "Armchair and side table beside the balcony doors",
+   "cap": ""
+  },
+  "rooms/detail/db-daybed-3.jpg": {
+   "f": "ratilanna-detail-db-daybed-3.webp",
+   "alt": "Guest resting on the timber daybed of a private balcony",
+   "cap": ""
+  },
+  "rooms/detail/db-p-art-4.jpg": {
+   "f": "ratilanna-detail-db-p-art-4.webp",
+   "alt": "Painted panel with Lanna weaving motifs above the bed",
+   "cap": ""
+  },
+  "rooms/db-1.jpg": {
+   "f": "ratilanna-db-1.webp",
+   "alt": "Private balcony with timber seating overlooking the Ping River",
+   "cap": ""
+  },
+  "rooms/db-2.jpg": {
+   "f": "ratilanna-db-2.webp",
+   "alt": "King bed beneath a painted Lanna textile panel, with the balcony doors open",
+   "cap": ""
+  },
+  "rooms/db-3.jpg": {
+   "f": "ratilanna-db-3.webp",
+   "alt": "Bedroom with a timber writing desk, king bed and balcony doors",
+   "cap": ""
+  },
+  "rooms/db-4.jpg": {
+   "f": "ratilanna-db-4.webp",
+   "alt": "Bathtub beside a carved timber window and television",
+   "cap": ""
+  },
+  "rooms/db-5.jpg": {
+   "f": "ratilanna-db-5.webp",
+   "alt": "Bathroom with a timber vanity, lantern and bathtub",
+   "cap": ""
+  },
+  "rooms/detail/ps-living.jpg": {
+   "f": "ratilanna-detail-ps-living.webp",
+   "alt": "Dining table set before tall windows and green trees",
+   "cap": ""
+  },
+  "rooms/detail/es-living-2.jpg": {
+   "f": "ratilanna-detail-es-living-2.webp",
+   "alt": "Living room with a long sofa and patterned rug under a timber coffered ceiling, opening to the balcony",
+   "cap": ""
+  },
+  "rooms/gallery/es-1-3.jpg": {
+   "f": "ratilanna-gallery-es-1-3.webp",
+   "alt": "Bed with silk cushions beneath a carved silver-foil panel",
+   "cap": "Bed with silk cushions beneath a carved silver-foil panel"
+  },
+  "rooms/gallery/es-2.jpg": {
+   "f": "ratilanna-gallery-es-2.webp",
+   "alt": "Living room seen past a carved lattice screen",
+   "cap": "Living room seen past a carved lattice screen"
+  },
+  "rooms/gallery/es-3-3.jpg": {
+   "f": "ratilanna-gallery-es-3-3.webp",
+   "alt": "Dressing area with bathrobe and mirror",
+   "cap": "Dressing area with bathrobe and mirror"
+  },
+  "rooms/gallery/es-4-3.jpg": {
+   "f": "ratilanna-gallery-es-4-3.webp",
+   "alt": "Writing desk and armchair in lamplight",
+   "cap": "Writing desk and armchair in lamplight"
+  },
+  "rooms/gallery/es-5-3.jpg": {
+   "f": "ratilanna-gallery-es-5-3.webp",
+   "alt": "Writing desk by the window, looking out to the trees",
+   "cap": "Writing desk by the window, looking out to the trees"
+  },
+  "rooms/gallery/es-6.jpg": {
+   "f": "ratilanna-gallery-es-6.webp",
+   "alt": "Lit timber shelf and a white finial in the living room",
+   "cap": "Lit timber shelf and a white finial in the living room"
+  },
+  "rooms/gallery/es-7.jpg": {
+   "f": "ratilanna-gallery-es-7.webp",
+   "alt": "Towels on a timber ladder",
+   "cap": "Towels on a timber ladder"
+  },
+  "rooms/gallery/es-8.jpg": {
+   "f": "ratilanna-gallery-es-8.webp",
+   "alt": "Daybed on the balcony, opening to the garden",
+   "cap": "Daybed on the balcony, opening to the garden"
+  },
+  "rooms/gallery/es-9-3.jpg": {
+   "f": "ratilanna-gallery-es-9-3.webp",
+   "alt": "Timber shelves beside the Jacuzzi",
+   "cap": "Timber shelves beside the Jacuzzi"
+  },
+  "rooms/detail/executive-suite-four-post-bed.jpg": {
+   "f": "ratilanna-detail-executive-suite-four-post-bed.webp",
+   "alt": "Four-post bed draped in grey fabric, with a cushioned bench and woven rug against a deep red wall",
+   "cap": ""
+  },
+  "rooms/detail/ratilanna-chiang-mai-lanna-style-bedroom.jpg": {
+   "f": "ratilanna-detail-ratilanna-chiang-mai-lanna-style-bedroom.webp",
+   "alt": "A bed with fabric draped above, beneath a carved silver-toned panel on a deep red wall",
+   "cap": ""
+  },
+  "rooms/detail/es-hl-bench-2.jpg": {
+   "f": "ratilanna-detail-es-hl-bench-2.webp",
+   "alt": "Rocking bench with soft cushions, hung on wrought-iron chains on the balcony, trees behind",
+   "cap": ""
+  },
+  "rooms/detail/es-card-desk.jpg": {
+   "f": "ratilanna-detail-es-card-desk.webp",
+   "alt": "Timber writing desk with a lamp and carved finials, facing the balcony and the trees",
+   "cap": ""
+  },
+  "rooms/es-1.jpg": {
+   "f": "ratilanna-es-1.webp",
+   "alt": "Four-post bed draped in fabric, with timber walls and the balcony beyond",
+   "cap": ""
+  },
+  "rooms/es-2.jpg": {
+   "f": "ratilanna-es-2.webp",
+   "alt": "Private balcony with a hanging daybed and rattan chairs",
+   "cap": ""
+  },
+  "rooms/es-3.jpg": {
+   "f": "ratilanna-es-3.webp",
+   "alt": "Living room with a corner sofa, woven cushions and carved panels",
+   "cap": ""
+  },
+  "rooms/es-4.jpg": {
+   "f": "ratilanna-es-4.webp",
+   "alt": "Living room with a timber-panelled wall, television and orchids",
+   "cap": ""
+  },
+  "rooms/es-5.jpg": {
+   "f": "ratilanna-es-5.webp",
+   "alt": "Bathroom with Jacuzzi, rain shower and terracotta floor",
+   "cap": ""
+  },
+  "rooms/detail/gs-plunge.jpg": {
+   "f": "ratilanna-detail-gs-plunge.webp",
+   "alt": "Terrace with a private plunge pool, gazebo and outdoor dining table",
+   "cap": ""
+  },
+  "rooms/gallery/gs-1.jpg": {
+   "f": "ratilanna-gallery-gs-1.webp",
+   "alt": "King bed beneath a painted mural of Lanna gardens",
+   "cap": "King bed beneath a painted mural of Lanna gardens"
+  },
+  "rooms/gallery/gs-2.jpg": {
+   "f": "ratilanna-gallery-gs-2.webp",
+   "alt": "Dining table opening to the living room and garden",
+   "cap": "Dining table opening to the living room and garden"
+  },
+  "rooms/gallery/gs-3.jpg": {
+   "f": "ratilanna-gallery-gs-3.webp",
+   "alt": "Bedroom opening to the terrace",
+   "cap": "Bedroom opening to the terrace"
+  },
+  "rooms/gallery/gs-4.jpg": {
+   "f": "ratilanna-gallery-gs-4.webp",
+   "alt": "Lanna painting above a carved timber chest",
+   "cap": "Lanna painting above a carved timber chest"
+  },
+  "rooms/gallery/gs-5.jpg": {
+   "f": "ratilanna-gallery-gs-5.webp",
+   "alt": "Gazebo and sun loungers on the garden terrace",
+   "cap": "Gazebo and sun loungers on the garden terrace"
+  },
+  "rooms/gallery/gs-6.jpg": {
+   "f": "ratilanna-gallery-gs-6.webp",
+   "alt": "Rocking bench in a walled garden",
+   "cap": "Rocking bench in a walled garden"
+  },
+  "rooms/gallery/gs-7.jpg": {
+   "f": "ratilanna-gallery-gs-7.webp",
+   "alt": "Carved timber brackets framing the bathroom mirror",
+   "cap": "Carved timber brackets framing the bathroom mirror"
+  },
+  "rooms/gallery/gs-8.jpg": {
+   "f": "ratilanna-gallery-gs-8.webp",
+   "alt": "Jacuzzi scattered with red petals",
+   "cap": "Jacuzzi scattered with red petals"
+  },
+  "rooms/gallery/gs-9.jpg": {
+   "f": "ratilanna-gallery-gs-9.webp",
+   "alt": "Lanna artwork above a carved timber console",
+   "cap": "Lanna artwork above a carved timber console"
+  },
+  "rooms/detail/gs-p-lounge.jpg": {
+   "f": "ratilanna-detail-gs-p-lounge.webp",
+   "alt": "Woven armchair with a red cushion beside a floor lamp, a canopied daybed and the garden beyond",
+   "cap": ""
+  },
+  "rooms/detail/gs-dining.jpg": {
+   "f": "ratilanna-detail-gs-dining.webp",
+   "alt": "Dining table opening to the living room and garden",
+   "cap": ""
+  },
+  "rooms/detail/gs-bedterr.jpg": {
+   "f": "ratilanna-detail-gs-bedterr.webp",
+   "alt": "Bedroom with armchairs beside doors opening to the garden",
+   "cap": ""
+  },
+  "rooms/gs-1.jpg": {
+   "f": "ratilanna-gs-1.webp",
+   "alt": "Bedroom with an armchair and doors opening to the garden",
+   "cap": ""
+  },
+  "rooms/gs-2.jpg": {
+   "f": "ratilanna-gs-2.webp",
+   "alt": "Terrace with a private plunge pool, gazebo and outdoor dining table",
+   "cap": ""
+  },
+  "rooms/gs-3.jpg": {
+   "f": "ratilanna-gs-3.webp",
+   "alt": "Garden gazebo with loungers beside the private plunge pool",
+   "cap": ""
+  },
+  "rooms/gs-4.jpg": {
+   "f": "ratilanna-gs-4.webp",
+   "alt": "King bed beneath a painted Lanna mural, with timber and red panelled walls",
+   "cap": ""
+  },
+  "rooms/gs-5.jpg": {
+   "f": "ratilanna-gs-5.webp",
+   "alt": "Living room with a woven arched seat, red cushions and a chandelier",
+   "cap": ""
+  },
+  "rooms/gs-6.jpg": {
+   "f": "ratilanna-gs-6.webp",
+   "alt": "Dining table for six opening to the living room and garden",
+   "cap": ""
+  },
+  "rooms/gs-7.jpg": {
+   "f": "ratilanna-gs-7.webp",
+   "alt": "Bathroom with twin basins, carved mirrors and a Jacuzzi",
+   "cap": ""
+  },
+  "rooms/gs-8.jpg": {
+   "f": "ratilanna-gs-8.webp",
+   "alt": "Jacuzzi scattered with rose petals beside a carved silver panel",
+   "cap": ""
+  },
+  "rooms/detail/ps-bed.jpg": {
+   "f": "ratilanna-detail-ps-bed.webp",
+   "alt": "Bedroom beneath a carved timber ceiling, with a writing desk and armchair",
+   "cap": ""
+  },
+  "rooms/gallery/ps-1.jpg": {
+   "f": "ratilanna-gallery-ps-1.webp",
+   "alt": "King bed beneath a painted Lanna panel, with the balcony beyond",
+   "cap": "King bed beneath a painted Lanna panel, with the balcony beyond"
+  },
+  "rooms/gallery/ps-2.jpg": {
+   "f": "ratilanna-gallery-ps-2.webp",
+   "alt": "Private balcony with cushioned seating",
+   "cap": "Private balcony with cushioned seating"
+  },
+  "rooms/gallery/ps-3.jpg": {
+   "f": "ratilanna-gallery-ps-3.webp",
+   "alt": "Dining and living area seen from the counter bar",
+   "cap": "Dining and living area seen from the counter bar"
+  },
+  "rooms/gallery/ps-4.jpg": {
+   "f": "ratilanna-gallery-ps-4.webp",
+   "alt": "Rocking bench on the balcony among the trees",
+   "cap": "Rocking bench on the balcony among the trees"
+  },
+  "rooms/gallery/ps-5-3.jpg": {
+   "f": "ratilanna-gallery-ps-5-3.webp",
+   "alt": "Living room under a timber ceiling and chandelier",
+   "cap": "Living room under a timber ceiling and chandelier"
+  },
+  "rooms/gallery/ps-6-3.jpg": {
+   "f": "ratilanna-gallery-ps-6-3.webp",
+   "alt": "Counter bar with timber stools beneath woven lamps",
+   "cap": "Counter bar with timber stools beneath woven lamps"
+  },
+  "rooms/gallery/ps-7.jpg": {
+   "f": "ratilanna-gallery-ps-7.webp",
+   "alt": "Writing desk in lamplight",
+   "cap": "Writing desk in lamplight"
+  },
+  "rooms/gallery/ps-8.jpg": {
+   "f": "ratilanna-gallery-ps-8.webp",
+   "alt": "Indoor Jacuzzi and private treadmill",
+   "cap": "Indoor Jacuzzi and private treadmill"
+  },
+  "rooms/gallery/ps-9-3.jpg": {
+   "f": "ratilanna-gallery-ps-9-3.webp",
+   "alt": "Timber ladder rail beside the bathroom doorway",
+   "cap": "Timber ladder rail beside the bathroom doorway"
+  },
+  "rooms/detail/ps-p-orchid.jpg": {
+   "f": "ratilanna-detail-ps-p-orchid.webp",
+   "alt": "Woven armchair and footstool by a window onto the trees, with golden cones and purple orchids on the table in front",
+   "cap": ""
+  },
+  "rooms/detail/ps-balcony.jpg": {
+   "f": "ratilanna-detail-ps-balcony.webp",
+   "alt": "Private balcony with a timber bench and yellow cushions above the pool",
+   "cap": ""
+  },
+  "rooms/detail/ps-jacuzzi.jpg": {
+   "f": "ratilanna-detail-ps-jacuzzi.webp",
+   "alt": "Indoor whirlpool Jacuzzi scattered with rose petals",
+   "cap": ""
+  },
+  "rooms/ps-1.jpg": {
+   "f": "ratilanna-ps-1.webp",
+   "alt": "Bedroom beneath a carved timber ceiling, with a writing desk and armchair",
+   "cap": ""
+  },
+  "rooms/ps-2.jpg": {
+   "f": "ratilanna-ps-2.webp",
+   "alt": "Private balcony with a timber bench and yellow cushions above the pool",
+   "cap": ""
+  },
+  "rooms/ps-3.jpg": {
+   "f": "ratilanna-ps-3.webp",
+   "alt": "King bed beneath a painted Lanna panel, with the balcony beyond",
+   "cap": ""
+  },
+  "rooms/ps-4.jpg": {
+   "f": "ratilanna-ps-4.webp",
+   "alt": "Living and dining room with a long table and garden views",
+   "cap": ""
+  },
+  "rooms/ps-5.jpg": {
+   "f": "ratilanna-ps-5.webp",
+   "alt": "Indoor whirlpool Jacuzzi beside a private treadmill",
+   "cap": ""
+  },
+  "rooms/hero.jpg": {
+   "f": "ratilanna-hero.webp",
+   "alt": "Deluxe Balcony bedroom with a painted Lanna textile panel above the bed and the balcony doors open",
+   "cap": ""
+  },
+  "rooms/heritage-1.jpg": {
+   "f": "ratilanna-heritage-1.webp",
+   "alt": "A cup of tea served on a wooden tray with white flowers",
+   "cap": ""
+  },
+  "rooms/ratilanna-lanna-architecture-malin-pavilion-walkway.jpg": {
+   "f": "ratilanna-lanna-architecture-malin-pavilion-walkway.webp",
+   "alt": "A covered walkway of white pillars and red clay tiles beneath a pitched timber roof hung with lanterns",
+   "cap": ""
+  },
+  "rooms/heritage-3.jpg": {
+   "f": "ratilanna-heritage-3.webp",
+   "alt": "Carved timber desk with a lantern-style lamp and lacquered finial",
+   "cap": ""
+  }
+ },
+ "faq": {
+  "label": "Before Your Stay",
+  "title": "Frequently <em>Asked<br> Questions</em>",
+  "items": [
+   {
+    "q": "What is the difference between the Deluxe Terrace and Deluxe Balcony?",
+    "a": "The 48 m² Deluxe Terrace features a private garden-facing terrace, while the larger 60 m² Deluxe Balcony has a private balcony with views of the swimming pool or garden. Both have outdoor daybeds, bathtubs and separate rain showers."
+   },
+   {
+    "q": "Which suite at RatiLanna Riverside has a private pool?",
+    "a": "The Riverside Garden Suite is the only suite with a private plunge pool. The Riverside Pool Suite overlooks the resort swimming pool and the Ping River but does not have a private pool."
+   },
+   {
+    "q": "Which rooms and suites have an outdoor daybed?",
+    "a": "Outdoor daybeds are available on the Deluxe Terrace’s garden-facing terrace and the private balconies of the Deluxe Balcony and Executive Suite."
+   },
+   {
+    "q": "Which rooms offer twin beds?",
+    "a": "The Deluxe Room, Deluxe Terrace and Deluxe Balcony offer a choice of king or twin beds, subject to availability."
+   },
+   {
+    "q": "Are extra beds, baby cots or connecting rooms available?",
+    "a": "Please contact the resort directly to confirm extra-bed arrangements, baby cot availability, connecting rooms and applicable child policies for your chosen accommodation."
+   },
+   {
+    "q": "Do all rooms and suites have a bathtub and separate rain shower?",
+    "a": "All three Deluxe Room categories feature a bathtub and separate rain shower. The Executive Suite, Riverside Garden Suite and Riverside Pool Suite feature a Jacuzzi and separate rain shower."
+   }
+  ]
+ },
+ "suites": {
+  "kind": "Suite",
+  "label": "Spacious Lanna Residences",
+  "title": "Suites",
+  "text": "Influenced by Tai Yai and Tai Khoen decorative traditions, our suites are distinguished by rich red interiors and beds modelled on traditional weaving looms, their finely carved headboards adorned with silver foil. Separate living and dining quarters offer the privacy of a grand residence.",
+  "meta": [
+   {
+    "num": "3",
+    "label": "Suite Categories"
+   },
+   {
+    "num": "120–320 m²",
+    "label": "Living Spaces"
+   }
+  ]
+ }
+}

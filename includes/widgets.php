@@ -211,12 +211,17 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 		return strtr( $html, $v );
 	}
 
+	/** Parts of the rooms pages that come from the room posts. */
+	protected function extra( $s ) {
+		return preg_match( '/^r[md]/', static::SLUG ) ? rls_room_tokens( static::SLUG, $s ) : array();
+	}
+
 	protected function render() {
 		$s    = $this->get_settings_for_display();
 		$d    = $this->def();
 		$n    = static::SLUG;
 		$html = rls_tpl( $n );
-		$var  = array( '{{_a}}' => esc_url( RLS_URL . 'assets/' ), '{{_home}}' => esc_url( home_url( '/' ) ) );
+		$var  = array( '{{_a}}' => esc_url( RLS_URL . 'assets/' ), '{{_home}}' => esc_url( home_url( '/' ) ) ) + $this->extra( $s );
 		$ico  = rls_json( 'tpl/icons.json' );
 
 		foreach ( $d['c'] as $c ) {
@@ -275,7 +280,7 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 					$w['{{_icon}}'] = ! empty( $r['icon'] ) ? '<svg aria-hidden="true"><use href="#' . esc_attr( $r['icon'] ) . '"/></svg>' : '';
 				} elseif ( 'members' === $n || 'booking' === $n ) {
 					$w['{{_icon}}'] = isset( $ico[ $r['icon'] ] ) ? $ico[ $r['icon'] ] : '';
-				} elseif ( ! in_array( $n, array( 'intro', 'offers' ), true ) ) {
+				} elseif ( ! in_array( $n, array( 'intro', 'offers', 'rmheritage' ), true ) ) {
 					$w['{{_c}}'] = '';
 				}
 				$out .= self::fill( strtr( $one, $w ), $c['f'], $r );
@@ -315,10 +320,14 @@ function rls_href( $url, $name = '', $blank = false ) {
 	if ( '#' === $url || '' === $url ) {
 		return 'href="#" data-pending="' . esc_attr( wp_strip_all_tags( $name ) ) . '"';
 	}
-	if ( '#' === $url[0] && ! is_front_page() && '#book' !== $url ) {
+	if ( '#' === $url[0] && ! is_front_page() && '#book' !== $url && 0 !== strpos( $url, '#cg-' ) ) {
 		$url = home_url( '/' ) . $url;
 	}
 	return 'href="' . esc_url( $url ) . '"' . ( $blank ? ' target="_blank" rel="noopener"' : '' );
+}
+/** Is this menu item the page being looked at? */
+function rls_menu_now( $m ) {
+	return 'post_type_archive' === $m->type ? ( is_post_type_archive( $m->object ) || is_singular( $m->object ) ) : ( is_singular() && 'custom' !== $m->type && (int) $m->object_id === (int) get_queried_object_id() );
 }
 /** A WordPress menu as a two-level tree. */
 function rls_menu( $slug ) {
@@ -329,13 +338,13 @@ function rls_menu( $slug ) {
 	}
 	foreach ( $all as $m ) {
 		if ( ! (int) $m->menu_item_parent ) {
-			$tree[ $m->ID ] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => is_singular() && (int) $m->object_id === (int) get_queried_object_id() && 'custom' !== $m->type, 'sub' => array() );
+			$tree[ $m->ID ] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => rls_menu_now( $m ), 'sub' => array() );
 		}
 	}
 	foreach ( $all as $m ) {
 		$p = (int) $m->menu_item_parent;
 		if ( $p && isset( $tree[ $p ] ) ) {
-			$tree[ $p ]['sub'][] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => is_singular() && (int) $m->object_id === (int) get_queried_object_id() && 'custom' !== $m->type, 'sub' => array() );
+			$tree[ $p ]['sub'][] = array( 'n' => $m->title, 'u' => $m->url, 't' => $m->target, 'now' => rls_menu_now( $m ), 'sub' => array() );
 		}
 	}
 	return array_values( $tree );
@@ -442,6 +451,39 @@ class RLS_W_Members extends RLS_Widget {
 class RLS_W_Booking extends RLS_Widget {
 	const SLUG = 'booking';
 }
+class RLS_W_Rmhero extends RLS_Widget {
+	const SLUG = 'rmhero';
+}
+class RLS_W_Rmintro extends RLS_Widget {
+	const SLUG = 'rmintro';
+}
+class RLS_W_Rmlist extends RLS_Widget {
+	const SLUG = 'rmlist';
+}
+class RLS_W_Rmheritage extends RLS_Widget {
+	const SLUG = 'rmheritage';
+}
+class RLS_W_Rmfinder extends RLS_Widget {
+	const SLUG = 'rmfinder';
+}
+class RLS_W_Rdhero extends RLS_Widget {
+	const SLUG = 'rdhero';
+}
+class RLS_W_Rdover extends RLS_Widget {
+	const SLUG = 'rdover';
+}
+class RLS_W_Rdgal extends RLS_Widget {
+	const SLUG = 'rdgal';
+}
+class RLS_W_Rddet extends RLS_Widget {
+	const SLUG = 'rddet';
+}
+class RLS_W_Rdhil extends RLS_Widget {
+	const SLUG = 'rdhil';
+}
+class RLS_W_Rdalso extends RLS_Widget {
+	const SLUG = 'rdalso';
+}
 function rls_widget_classes() {
-	return array( 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
+	return array( 'RLS_W_Rmhero', 'RLS_W_Rmintro', 'RLS_W_Rmlist', 'RLS_W_Rmheritage', 'RLS_W_Rmfinder', 'RLS_W_Rdhero', 'RLS_W_Rdover', 'RLS_W_Rdgal', 'RLS_W_Rddet', 'RLS_W_Rdhil', 'RLS_W_Rdalso', 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
 }

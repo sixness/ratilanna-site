@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RatiLanna Site
  * Description: The RatiLanna Riverside design for Elementor: page sections as editable widgets, plus skins for WP Pro Media Widgets and the Travelanium booking form. Tools > RatiLanna Setup puts the Home page together.
- * Version: 1.5.3
+ * Version: 1.6.0
  * Author: WP Pro Design
  * Plugin URI: https://github.com/sixness/ratilanna-site
  * Update URI: https://github.com/sixness/ratilanna-site
@@ -12,7 +12,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'RLS_V', '1.5.3' );
+define( 'RLS_V', '1.6.0' );
 define( 'RLS_FILE', __FILE__ );
 define( 'RLS_REPO', 'sixness/ratilanna-site' );
 define( 'RLS_DIR', plugin_dir_path( __FILE__ ) );
@@ -35,11 +35,12 @@ function rls_tpl( $f ) {
 /** The address of a design photo that came with the plugin. */
 function rls_seed_url( $src ) {
 	$m = rls_json( 'seed/files.json' );
-	return isset( $m[ $src ] ) ? RLS_URL . 'seed/img/' . $m[ $src ] : '';
+	return isset( $m[ $src ] ) ? RLS_URL . 'seed/img/' . $m[ $src ] : rls_room_seed( $src );
 }
 
 require RLS_DIR . 'includes/updater.php';
 require RLS_DIR . 'includes/loop.php';
+require RLS_DIR . 'includes/rooms.php';
 require RLS_DIR . 'includes/skins.php';
 require RLS_DIR . 'includes/setup.php';
 
@@ -51,7 +52,7 @@ add_action(
 	'wp_enqueue_scripts',
 	function () {
 		$dep = wp_style_is( 'elementor-frontend', 'registered' ) ? array( 'elementor-frontend' ) : array();
-		wp_enqueue_style( 'rls', RLS_URL . 'assets/site.css', $dep, RLS_V );
+		wp_enqueue_style( 'rls', RLS_URL . 'assets/' . rls_page_css() . '.css', $dep, RLS_V );
 		wp_enqueue_script( 'rls-lenis', RLS_URL . 'assets/lenis.min.js', array(), '1.3.32', true );
 		wp_enqueue_script( 'rls', RLS_URL . 'assets/site.js', array( 'rls-lenis' ), RLS_V, true );
 		wp_localize_script( 'rls', 'RLS', array( 'city' => RLS_URL . 'assets/city.svg?v=' . RLS_V ) );
@@ -77,7 +78,7 @@ add_action(
 add_action(
 	'wp_footer',
 	function () {
-		echo rls_tpl( '_viewer' ) . '<div class="mbook" data-mbook><a class="btn solid" href="#book" data-book-link>' . esc_html__( 'Book your stay', 'ratilanna-site' ) . '</a></div>'; // phpcs:ignore WordPress.Security.EscapeOutput
+		echo ( 'site' === rls_page_css() ? rls_tpl( '_viewer' ) : '<div class="toast" role="status"></div>' ) . '<div class="mbook" data-mbook>' . ( is_singular( RLS_ROOM ) ? '<span>' . esc_html( rls_plain( get_the_title() ) ) . '</span>' : '' ) . '<a class="btn solid" href="#book" data-book-link>' . ( is_singular( RLS_ROOM ) ? 'Book' : esc_html__( 'Book your stay', 'ratilanna-site' ) ) . '</a></div>'; // phpcs:ignore WordPress.Security.EscapeOutput
 	}
 );
 

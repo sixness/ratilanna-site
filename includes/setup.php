@@ -76,6 +76,9 @@ function rls_setup_step( $step, $force ) {
 	if ( 'booking' === $step ) {
 		return rls_booking_setup();
 	}
+	if ( 'rooms' === $step ) {
+		return rls_rooms_setup();
+	}
 	if ( 'posts' === $step ) {
 		return rls_seed_posts();
 	}
@@ -355,7 +358,7 @@ function rls_save_doc( $id, $data, $settings = array() ) {
 	$ok = $doc->save( array( 'elements' => $data, 'settings' => $settings ) );
 	return $ok ? true : new WP_Error( 'rls_save', 'Elementor did not save post ' . $id, array( 'status' => 500 ) );
 }
-function rls_template( $key, $type, $title, $data ) {
+function rls_template( $key, $type, $title, $data, $where = array( 'include', 'general' ) ) {
 	$ids = (array) get_option( 'rls_ids', array() );
 	$id  = ! empty( $ids[ $key ] ) && 'publish' === get_post_status( $ids[ $key ] ) ? (int) $ids[ $key ] : 0;
 	if ( ! $id ) {
@@ -374,7 +377,7 @@ function rls_template( $key, $type, $title, $data ) {
 		return $r;
 	}
 	if ( class_exists( '\ElementorPro\Modules\ThemeBuilder\Module' ) ) {
-		\ElementorPro\Modules\ThemeBuilder\Module::instance()->get_conditions_manager()->save_conditions( $id, array( array( 'include', 'general' ) ) );
+		\ElementorPro\Modules\ThemeBuilder\Module::instance()->get_conditions_manager()->save_conditions( $id, array( $where ) );
 	}
 	return $id;
 }

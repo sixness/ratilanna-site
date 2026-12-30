@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 — 2026-12-30
+
+- Rooms & Suites page (archive of the post type Accommodation) and the single room page, from the approved design. Both are Theme Builder templates; what a room shows is edited in the room itself, box "Room page (RatiLanna)".
+- Find Your Room, room photographs, amenities with line drawings, You May Also Like.
+- Setup step "rooms": photos, empty fields, both templates, links from the menus and Home. Nothing already typed is replaced.
+- Buttons: gold sweeps in on hover.
+
 ## 1.5.3 — 2026-12-30
 - Book Now is in capitals everywhere (header and menu too).
 
