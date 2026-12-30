@@ -232,6 +232,9 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 			if ( ! $items ) {
 				$items = isset( $s[ $c['k'] ] ) && is_array( $s[ $c['k'] ] ) ? array_values( $s[ $c['k'] ] ) : array();
 			}
+			if ( 'faq' === $n ) {
+				rls_faq_schema( $items );
+			}
 			if ( 'rooms' === $n ) {
 				$j = array();
 				foreach ( $items as $r ) {

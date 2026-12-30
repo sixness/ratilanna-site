@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 — 2026-12-30
+
+- With WP Pro Hotel Schema: the room's beds, view and comforts, and the questions shown in the FAQ section, go into the page's schema.
+
 ## 1.6.0 — 2026-12-30
 
 - Rooms & Suites page (archive of the post type Accommodation) and the single room page, from the approved design. Both are Theme Builder templates; what a room shows is edited in the room itself, box "Room page (RatiLanna)".
