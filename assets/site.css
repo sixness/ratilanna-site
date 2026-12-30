@@ -1441,3 +1441,6 @@ html:not(:has(.elementor-editor-active)) .rl-bkform:not(#bk *){display:none}
 #bk .mp-d .mp-t{margin-top:10px;font-family:var(--f-display);font-weight:400;font-size:24px;line-height:1.25;letter-spacing:0;text-transform:none;color:var(--ink);text-wrap:balance}#bk .mp-t em{font-style:italic;color:#8A7447}
 #bk .mp-g{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;margin-top:24px}
 @media(max-width:420px){#bk .mp-g{grid-template-columns:1fr;gap:16px}#bk .label{letter-spacing:.14em}}
+/* Book Now is always in capitals, spaced like Member Privileges beside it */
+html body :is(.hd,.rlm-top) .btn.solid[data-book-link]{text-transform:uppercase!important;font-size:12px!important;letter-spacing:.14em!important}
+@media(max-width:1100px){html body :is(.hd,.rlm-top) .btn.solid[data-book-link]{letter-spacing:.08em!important}}
