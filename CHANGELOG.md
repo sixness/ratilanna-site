@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.5.2 — 2026-12-30
+- The booking panel shows the same Why Book Direct block as Member Privileges; edit it once in the Member Privileges widget.
+
 ## 1.5.1 — 2026-12-30
 - Updates now come from GitHub Releases, so WordPress can update the plugin by itself.
 

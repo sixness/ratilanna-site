@@ -195,6 +195,7 @@ if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl
 /* Book Now: the Travelanium form (class rl-bkform) kept beside this widget in the footer template, shown inside the panel */
 part('#bk',bk=>{
   const slot=$('[data-bkslot]',bk),box=$('.rl-bkform');let from=null;
+  /* the Why Book Direct block is the Member Privileges panel's own, so it is edited in one place */const why=$('#mp .mp-d');if(why)bk.append(why.cloneNode(true));
   document.body.append(bk);if(!box||document.body.classList.contains('elementor-editor-active'))return;
   api.book=(b,key)=>{if(bk.open)return;const m=b.closest('#menu');solo(bk);from=m?$$('.hd [data-open=menu]').find(x=>x.offsetWidth):b;
     /* moved on first use, once Elementor has set the form up */if(!slot.contains(box))slot.append(box);bk.showModal();bk.scrollTop=0;$('[data-bkx]',bk).focus({preventScroll:true,focusVisible:key})};

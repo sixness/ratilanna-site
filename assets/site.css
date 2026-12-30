@@ -1399,16 +1399,11 @@ dialog#bk::backdrop{background:rgba(40,40,39,.5);opacity:0;transition:opacity .7
 dialog#bk[open]::backdrop{opacity:1}@starting-style{dialog#bk[open]::backdrop{opacity:0}}
 @media(prefers-reduced-motion:reduce){dialog#bk,dialog#bk[open],dialog#bk::backdrop{transition:none}}
 #bk{--mx:clamp(22px,6vw,44px)}
-#bk *{box-sizing:border-box}#bk :is(h2,h3,ul){margin:0;padding:0}#bk ul{list-style:none}
+#bk *{box-sizing:border-box}#bk :is(h2,h3,p,ul){margin:0;padding:0}#bk ul{list-style:none}
 .bk-top{position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px calc(var(--mx) - 8px) 12px var(--mx);background:#fff}
 #bk .bk-logo{display:block;width:auto;height:64px;max-width:none}
 .bk-a{padding:16px var(--mx) 34px}
 #bk h2{font:400 clamp(27px,7.4vw,34px)/1.18 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink)}#bk h2 em{font-style:italic;color:#8A7447}
-.bk-d{margin:0 var(--mx);padding:30px 0 44px;border-top:1px solid var(--line)}
-#bk h3{font:400 clamp(22px,6vw,25px)/1.25 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink)}
-#bk .bk-d ul{display:grid;gap:14px;margin-top:20px}
-.bk-d li{display:flex;align-items:center;gap:15px;font-size:16px;line-height:1.35}
-.bk-d svg{flex:none;width:27px;height:27px;fill:none;stroke:#8A7447;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
 html:not(:has(.elementor-editor-active)) .rl-bkform:not(#bk *){display:none}
 #bk .rl-bkform{width:100%;margin:26px 0 0}
 #bk .rl-bkform .new-reservation-form{color:var(--ink);font:300 17px/1.4 var(--f-body)}
@@ -1442,3 +1437,7 @@ html:not(:has(.elementor-editor-active)) .rl-bkform:not(#bk *){display:none}
 #bk .rl-bkform .capacity-panel .hint{display:block;margin:0;font-size:13px;line-height:1.2;color:var(--grey-2);opacity:1}
 #bk .rl-bkform .capacity-input{flex:none}
 #bk .rl-bkform tl-counter{width:150px;border:1px solid var(--grey-1);--tl-counter-border-color:transparent;--tl-counter-button-border-color:transparent;--tl-counter-input-border-color:transparent;--tl-counter-button-bg-color:transparent;--tl-counter-button-color:#363635;--tl-counter-input-color:#363635}
+#bk .label{font-family:var(--f-body);font-size:12px;line-height:1.5;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--grey-2)}
+#bk .mp-d .mp-t{margin-top:10px;font-family:var(--f-display);font-weight:400;font-size:24px;line-height:1.25;letter-spacing:0;text-transform:none;color:var(--ink);text-wrap:balance}#bk .mp-t em{font-style:italic;color:#8A7447}
+#bk .mp-g{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;margin-top:24px}
+@media(max-width:420px){#bk .mp-g{grid-template-columns:1fr;gap:16px}#bk .label{letter-spacing:.14em}}
