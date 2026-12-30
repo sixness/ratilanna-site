@@ -514,7 +514,7 @@ dialog#menu[open]{opacity:1}@starting-style{dialog#menu[open]{opacity:0}}
 .rlm-row .tg svg{width:18px;height:18px;transition:transform .5s var(--ease)}
 .rlm-l li.open .tg svg{transform:rotate(180deg)}
 .rlm-s{display:grid;grid-template-rows:0fr;visibility:hidden;opacity:0;transition:grid-template-rows .6s var(--ease),opacity .4s var(--ease),visibility 0s .6s}
-.rlm-l li.open>.rlm-s{grid-template-rows:1fr;visibility:visible;opacity:1;transition:grid-template-rows .6s var(--ease),opacity .6s var(--ease) .1s}
+.rlm-l li.open>.rlm-s{grid-template-rows:1fr;visibility:inherit;opacity:1;transition:grid-template-rows .6s var(--ease),opacity .6s var(--ease) .1s}
 .rlm-s ul{list-style:none;margin:0;padding:0 0 0 22px;overflow:hidden}.rlm-s li:last-child{padding-bottom:16px}
 .rlm-s a{display:flex;align-items:center;min-height:42px;font-size:17px;line-height:1.35;color:var(--ink-2);transition:color .4s var(--ease)}
 .rlm-s a span{padding:9px 0}.rlm-s a:hover{color:var(--red)}.rlm-s a[aria-current]{color:#8A7447}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2 — 2026-12-30
+
+- Fixed: the room links of the closed menu took the clicks on the left half of the Rooms and room pages (the Find Your Room choices opened a room).
+
 ## 1.6.1 — 2026-12-30
 
 - With WP Pro Hotel Schema: the room's beds, view and comforts, and the questions shown in the FAQ section, go into the page's schema.
