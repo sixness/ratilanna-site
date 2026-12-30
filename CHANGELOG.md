@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.8.0 — 2026-12-30
+
+- New: the Experiences page (archive of the post type Experiences), as the approved design: opening picture, introduction with lanterns, links that stay in view, At RatiLanna, the boat, the guide to Chiang Mai in chapters, the seasons and the closing.
+- Every experience is a post (box "Experience (RatiLanna)"), ticked in a group; chapters and seasons are groups (menu Experiences > Groups) with their own texts.
+- The address of one experience opens it on the page. Lists for search engines: the hotel's experiences and the places in the city.
+- Setup step "experiences" brings in the photos and texts and links the menus, Home and the Rooms page.
+
 ## 1.7.1 — 2026-12-30
 
 - You May Also Like is a row that slides and shows every other room; the small text links under it are gone.

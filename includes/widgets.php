@@ -213,6 +213,9 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 
 	/** Parts of the rooms pages that come from the room posts. */
 	protected function extra( $s ) {
+		if ( 0 === strpos( static::SLUG, 'xp' ) ) {
+			return rls_xp_tokens( static::SLUG, $s );
+		}
 		return preg_match( '/^r[md]/', static::SLUG ) ? rls_room_tokens( static::SLUG, $s ) : array();
 	}
 
@@ -487,6 +490,30 @@ class RLS_W_Rdhil extends RLS_Widget {
 class RLS_W_Rdalso extends RLS_Widget {
 	const SLUG = 'rdalso';
 }
+class RLS_W_Xphero extends RLS_Widget {
+	const SLUG = 'xphero';
+}
+class RLS_W_Xpintro extends RLS_Widget {
+	const SLUG = 'xpintro';
+}
+class RLS_W_Xptabs extends RLS_Widget {
+	const SLUG = 'xptabs';
+}
+class RLS_W_Xphotel extends RLS_Widget {
+	const SLUG = 'xphotel';
+}
+class RLS_W_Xpboat extends RLS_Widget {
+	const SLUG = 'xpboat';
+}
+class RLS_W_Xpcity extends RLS_Widget {
+	const SLUG = 'xpcity';
+}
+class RLS_W_Xpseason extends RLS_Widget {
+	const SLUG = 'xpseason';
+}
+class RLS_W_Xpplan extends RLS_Widget {
+	const SLUG = 'xpplan';
+}
 function rls_widget_classes() {
-	return array( 'RLS_W_Rmhero', 'RLS_W_Rmintro', 'RLS_W_Rmlist', 'RLS_W_Rmheritage', 'RLS_W_Rmfinder', 'RLS_W_Rdhero', 'RLS_W_Rdover', 'RLS_W_Rdgal', 'RLS_W_Rddet', 'RLS_W_Rdhil', 'RLS_W_Rdalso', 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
+	return array( 'RLS_W_Xphero', 'RLS_W_Xpintro', 'RLS_W_Xptabs', 'RLS_W_Xphotel', 'RLS_W_Xpboat', 'RLS_W_Xpcity', 'RLS_W_Xpseason', 'RLS_W_Xpplan', 'RLS_W_Rmhero', 'RLS_W_Rmintro', 'RLS_W_Rmlist', 'RLS_W_Rmheritage', 'RLS_W_Rmfinder', 'RLS_W_Rdhero', 'RLS_W_Rdover', 'RLS_W_Rdgal', 'RLS_W_Rddet', 'RLS_W_Rdhil', 'RLS_W_Rdalso', 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
 }

@@ -79,6 +79,9 @@ function rls_setup_step( $step, $force ) {
 	if ( 'rooms' === $step ) {
 		return rls_rooms_setup();
 	}
+	if ( 'experiences' === $step ) {
+		return rls_xp_setup();
+	}
 	if ( 'posts' === $step ) {
 		return rls_seed_posts();
 	}

@@ -1,0 +1,769 @@
+{
+ "archive": {
+  "t": "Lanna Cultural Experiences in Chiang Mai | RatiLanna",
+  "d": "Discover Lanna cultural experiences in Chiang Mai, from Ping River boat cruises and Northern Thai cooking to local craft, temples and the Yi Peng Festival."
+ },
+ "files": {
+  "exp/hero-crafts.jpg": {
+   "f": "ratilanna-hero-crafts.webp",
+   "alt": "Guests in woven hats making Lanna crafts together beneath hanging lanterns",
+   "cap": ""
+  },
+  "dining/ratilanna-chiang-mai-romantic-sunset-candlelight-dinner.jpg": {
+   "f": "ratilanna-romantic-sunset-candlelight-dinner.webp",
+   "alt": "A dinner table for two with pink flowers and candles on the garden lawn at sunset, lined with lanterns",
+   "cap": ""
+  },
+  "spa/tok-sen-2.jpg": {
+   "f": "ratilanna-tok-sen-2.webp",
+   "alt": "A therapist taps a wooden wedge with a mallet along a guest’s back during a Tok Sen massage",
+   "cap": ""
+  },
+  "exp/cooking-class.jpg": {
+   "f": "ratilanna-cooking-class.webp",
+   "alt": "A young guest in a RatiLanna apron slicing vegetables with a chef",
+   "cap": ""
+  },
+  "dining/ratilanna-poolside-afternoon-tea-service-chiang-mai.jpg": {
+   "f": "ratilanna-poolside-afternoon-tea-service-chiang-mai.webp",
+   "alt": "A host in a magenta jacket setting out a tiered afternoon tea stand on a table beside the pool",
+   "cap": ""
+  },
+  "exp/almsgiving.jpg": {
+   "f": "ratilanna-almsgiving.webp",
+   "alt": "Guests aboard the boat as a monk arrives for the morning almsgiving",
+   "cap": ""
+  },
+  "exp/lanna-traditional-house-museum.jpg": {
+   "f": "ratilanna-lanna-traditional-house-museum.webp",
+   "alt": "Traditional Lanna teak houses on stilts beneath large shade trees",
+   "cap": ""
+  },
+  "exp/wua-lai-silverwork.jpg": {
+   "f": "ratilanna-wua-lai-silverwork.webp",
+   "alt": "A silversmith’s hands working on a fine silver necklace",
+   "cap": ""
+  },
+  "exp/handloom-weaving-v2.jpg": {
+   "f": "ratilanna-handloom-weaving.webp",
+   "alt": "An artisan’s hands weaving red patterned cloth on a wooden handloom",
+   "cap": ""
+  },
+  "exp/baan-tawai-wood-carving.jpg": {
+   "f": "ratilanna-baan-tawai-wood-carving.webp",
+   "alt": "A carver’s hands shaping a floral pattern in wood with a chisel",
+   "cap": ""
+  },
+  "exp/handmade-umbrella-bamboo-frame.jpg": {
+   "f": "ratilanna-handmade-umbrella-bamboo-frame.webp",
+   "alt": "Hands threading the bamboo frame of a handmade umbrella",
+   "cap": ""
+  },
+  "exp/wat-chedi-luang.jpg": {
+   "f": "ratilanna-wat-chedi-luang.webp",
+   "alt": "The great ruined brick chedi of Wat Chedi Luang at golden hour",
+   "cap": ""
+  },
+  "exp/warorot-market.jpg": {
+   "f": "ratilanna-warorot-market.webp",
+   "alt": "Stalls of dried goods and snacks seen from the upper floor of Warorot Market",
+   "cap": ""
+  },
+  "exp/khao-soi.jpg": {
+   "f": "ratilanna-khao-soi.webp",
+   "alt": "A bowl of khao soi topped with crispy noodles, shallots and lime",
+   "cap": ""
+  },
+  "exp/jing-jai-market.jpg": {
+   "f": "ratilanna-jing-jai-market.webp",
+   "alt": "Craft stalls with woven bags and hats beneath shady trees at Jing Jai Market",
+   "cap": ""
+  },
+  "exp/baan-kang-wat.jpg": {
+   "f": "ratilanna-baan-kang-wat.webp",
+   "alt": "A plant-filled artist’s studio with watercolour paintings at Baan Kang Wat",
+   "cap": ""
+  },
+  "exp/maiiam-museum-v3.jpg": {
+   "f": "ratilanna-maiiam-museum.webp",
+   "alt": "The mirrored façade of the MAIIAM Contemporary Art Museum glowing at sunset",
+   "cap": ""
+  },
+  "exp/yi-peng-lanterns.jpg": {
+   "f": "ratilanna-yi-peng-lanterns.webp",
+   "alt": "Yi Peng lanterns rising into the night sky",
+   "cap": ""
+  },
+  "exp/loy-krathong-ratilanna.jpg": {
+   "f": "ratilanna-loy-krathong-ratilanna.webp",
+   "alt": "Nang Noppamas on a lotus float for Loy Krathong",
+   "cap": ""
+  },
+  "exp/bo-sang-festival-v2.jpg": {
+   "f": "ratilanna-bo-sang-festival.webp",
+   "alt": "The bicycle parade at the Bo Sang Umbrella Festival",
+   "cap": ""
+  },
+  "exp/flower-festival.jpg": {
+   "f": "ratilanna-flower-festival.webp",
+   "alt": "Floral displays at the Chiang Mai Flower Festival",
+   "cap": ""
+  },
+  "exp/doi-inthanon-sea-of-mist-v2.jpg": {
+   "f": "ratilanna-doi-inthanon-sea-of-mist.webp",
+   "alt": "The sea of mist at Doi Inthanon",
+   "cap": ""
+  },
+  "exp/wild-himalayan-cherry-v2.jpg": {
+   "f": "ratilanna-wild-himalayan-cherry.webp",
+   "alt": "Wild Himalayan cherry blossom at Khun Chang Khian, Chiang Mai",
+   "cap": ""
+  },
+  "exp/new-year-lights.jpg": {
+   "f": "ratilanna-new-year-lights.webp",
+   "alt": "New Year illuminations in central Chiang Mai",
+   "cap": ""
+  },
+  "exp/songkran.jpg": {
+   "f": "ratilanna-songkran.webp",
+   "alt": "Songkran water blessings in traditional Lanna dress",
+   "cap": ""
+  },
+  "exp/phra-buddha-sihing.jpg": {
+   "f": "ratilanna-phra-buddha-sihing.webp",
+   "alt": "The Phra Buddha Sihing procession during Songkran",
+   "cap": ""
+  },
+  "exp/sand-pagodas.jpg": {
+   "f": "ratilanna-sand-pagodas.webp",
+   "alt": "Sand pagodas decorated with tung flags at a Chiang Mai temple",
+   "cap": ""
+  },
+  "exp/inthakhin-v2.jpg": {
+   "f": "ratilanna-inthakhin.webp",
+   "alt": "Flower offerings for the Inthakhin Festival",
+   "cap": ""
+  },
+  "exp/tea-plantation.jpg": {
+   "f": "ratilanna-tea-plantation.webp",
+   "alt": "Tea plantation on the hills in the mist",
+   "cap": ""
+  },
+  "exp/rice-terraces.jpg": {
+   "f": "ratilanna-rice-terraces.webp",
+   "alt": "Rice terraces at Ban Mae Klang Luang, Doi Inthanon",
+   "cap": ""
+  },
+  "exp/buddhist-lent-novices.jpg": {
+   "f": "ratilanna-buddhist-lent-novices.webp",
+   "alt": "Novice monks by candlelight during Buddhist Lent",
+   "cap": ""
+  },
+  "exp/coffee-harvest-v2.jpg": {
+   "f": "ratilanna-coffee-harvest.webp",
+   "alt": "Coffee harvest in the northern highlands",
+   "cap": ""
+  },
+  "exp/wachirathan-waterfall.jpg": {
+   "f": "ratilanna-wachirathan-waterfall.webp",
+   "alt": "Wachirathan Waterfall, Doi Inthanon National Park",
+   "cap": ""
+  }
+ },
+ "groups": [
+  {
+   "k": "hotel",
+   "role": "hotel",
+   "name": "At RatiLanna"
+  },
+  {
+   "k": "city",
+   "role": "city",
+   "name": "Discover Chiang Mai"
+  },
+  {
+   "k": "season",
+   "role": "season",
+   "name": "Lanna Through the Seasons"
+  },
+  {
+   "k": "c1",
+   "in": "city",
+   "name": "Heritage & Architecture",
+   "rls_g_line": "Where the Past Shapes the Present",
+   "rls_g_text": "From the elegant lines of timber houses to the elaborate roofs of sacred halls, Chiang Mai’s architecture reveals a heritage shaped by ingenuity, faith and cultural exchange. Begin beside the Ping, then discover the distinctive forms and details that have come to define the visual identity of Lanna.",
+   "rls_g_order": 1
+  },
+  {
+   "k": "c2",
+   "in": "city",
+   "name": "Local Craftsmanship",
+   "rls_g_line": "Generations of Artistry, Still Alive Today",
+   "rls_g_text": "The artistry of Northern Thailand reveals itself in the patient work of its makers. In Chiang Mai’s craft communities, silver catches the light, brightly coloured threads cross the loom, and wood and mulberry paper become objects of remarkable beauty. Discover the skills that have travelled through generations and remain an enduring part of Lanna identity.",
+   "rls_g_order": 2
+  },
+  {
+   "k": "c3",
+   "in": "city",
+   "name": "Cultural Discovery",
+   "rls_g_line": "Journey Into the Ancient Kingdom of Lanna",
+   "rls_g_text": "Chiang Mai’s story reaches back through centuries of dynasties, faith and life along the Ping. Discover the archaeological remains of an earlier kingdom, the monumental chedis of the old city and the golden sanctuaries that continue to hold a special place in the lives of northern communities.",
+   "rls_g_order": 3
+  },
+  {
+   "k": "c4",
+   "in": "city",
+   "name": "Local Markets & Street Food",
+   "rls_g_line": "A Journey Through the Flavours of the North",
+   "rls_g_text": "Discover Chiang Mai through the colours, fragrances and lively conversations of its markets. The richness of Northern Thai cuisine is revealed in baskets of fresh herbs, charcoal-grilled sausages and bowls of fragrant curry noodles, while the city’s evening streets offer their own colourful celebration of local life.",
+   "rls_g_order": 4
+  },
+  {
+   "k": "c5",
+   "in": "city",
+   "name": "Creative Chiang Mai",
+   "rls_g_line": "A New Chapter of Lanna Creativity",
+   "rls_g_text": "Chiang Mai is as much a city of imagination as it is of heritage. In its artists’ studios, design shops and contemporary galleries, familiar northern materials and techniques take on fresh forms. Discover the creative energy of a city that honours its past while continually finding new ways to express itself.",
+   "rls_g_order": 5
+  },
+  {
+   "k": "cool",
+   "in": "season",
+   "name": "Cool Season",
+   "rls_g_period": "November – February (approx.)",
+   "rls_g_line": "Lantern Light & Mountain Mists",
+   "rls_g_text": "When the mountain air turns cool, Chiang Mai enters a season of radiant colour and celebration. Lanterns illuminate sacred places, brilliant blooms transform city streets, and the highlands offer mornings when mist gathers between mountain ridges. Discover the north at a time of celebration and natural beauty.",
+   "rls_g_at": "Experience the magic of the festive season beside the Ping. Explore our Offers page for confirmed Yi Peng, Christmas and New Year experiences at RatiLanna.",
+   "rls_g_order": 1
+  },
+  {
+   "k": "summer",
+   "in": "season",
+   "name": "Summer Season",
+   "rls_g_period": "March – May (approx.)",
+   "rls_g_line": "Water Blessings & A New Year",
+   "rls_g_text": "In April, the spirit of Pi Mai Mueang, the Lanna New Year, sweeps through Chiang Mai in a celebration of water, renewal and respect. While the streets brim with joyful festivities, temples and homes carry the quieter beauty of traditions that bring generations together.",
+   "rls_g_at": "Continue the spirit of the Lanna New Year by the Ping. Discover confirmed Songkran and seasonal experiences at RatiLanna on our Offers page.",
+   "rls_g_order": 2
+  },
+  {
+   "k": "green",
+   "in": "season",
+   "name": "Green Season",
+   "rls_g_period": "June – October (approx.)",
+   "rls_g_line": "When the Valley Turns Green",
+   "rls_g_text": "With the return of the rains, Chiang Mai’s valley and mountains take on rich shades of green. Terraced rice fields come to life, mist moves through highland plantations, and forest waterfalls swell with the season. Amid these landscapes, Buddhist traditions mark a quieter period of reflection and renewal.",
+   "rls_g_at": "After a day amidst the green highlands, return to the shelter of Malin Pavilion for riverside afternoon tea, or discover a Lanna-inspired spa journey. Explore available seasonal offers at RatiLanna.",
+   "rls_g_order": 3,
+   "rls_g_img": "exp/tea-plantation.jpg",
+   "rls_g_pos": "50% 60%"
+  }
+ ],
+ "posts": [
+  {
+   "g": "hotel",
+   "title": "Evening Romance",
+   "slug": "evening-romance",
+   "excerpt": "An Evening Reserved for Two",
+   "content": "Begin with an aperitif aboard our traditional scorpion-tailed boat as the last light of day falls across the Ping. On returning to shore, a private table awaits, glowing in candlelight beside the river. Savour dinner together as the evening unfolds at its own pace, with the water and the night sky as your backdrop.",
+   "img": "dining/ratilanna-chiang-mai-romantic-sunset-candlelight-dinner.jpg",
+   "f": {
+    "rls_x_title": "Evening <em>Romance</em>",
+    "rls_x_big": "1",
+    "rls_x_pos": "",
+    "rls_x_btn": "Explore Dining",
+    "rls_x_url": "#dining",
+    "rls_x_look": "btn"
+   }
+  },
+  {
+   "g": "hotel",
+   "title": "The Wisdom of Traditional Therapies",
+   "slug": "the-wisdom-of-traditional-therapies",
+   "excerpt": "The Art of Tok Sen",
+   "content": "The sound of a wooden mallet tapping against a small wedge marks the distinctive rhythm of Tok Sen. Rooted in the healing traditions of Northern Thailand, this technique offers a fascinating encounter with the region’s therapeutic wisdom. At RatiLanna Spa, it forms part of the Lanna Exotic Massage, paired with herbal oil in a treatment that engages both touch and sound.",
+   "img": "spa/tok-sen-2.jpg",
+   "f": {
+    "rls_x_title": "The Wisdom<br>of <em>Traditional Therapies</em>",
+    "rls_x_big": "1",
+    "rls_x_pos": "75% 50%",
+    "rls_x_btn": "Explore Spa",
+    "rls_x_url": "#spa",
+    "rls_x_look": "btn"
+   }
+  },
+  {
+   "g": "hotel",
+   "title": "Northern Thai Cooking Class",
+   "slug": "northern-thai-cooking-class",
+   "excerpt": "",
+   "content": "Discover the aromas and distinctive flavours of the north in a Northern Thai cooking class with our chefs. Working with local ingredients, learn the techniques behind regional dishes and experience the pleasures of creating a meal by hand.",
+   "img": "exp/cooking-class.jpg",
+   "f": {
+    "rls_x_title": "",
+    "rls_x_big": "0",
+    "rls_x_pos": "",
+    "rls_x_btn": "Explore Dining",
+    "rls_x_url": "#dining",
+    "rls_x_look": "btn"
+   }
+  },
+  {
+   "g": "hotel",
+   "title": "Afternoon Tea at Malin Pavilion",
+   "slug": "afternoon-tea-at-malin-pavilion",
+   "excerpt": "",
+   "content": "Retreat to the shade of our open-air pavilion for an afternoon of homemade pastries, tea or coffee. Watch the changing light on the Ping River as you savour each moment at Malin Pavilion.",
+   "img": "dining/ratilanna-poolside-afternoon-tea-service-chiang-mai.jpg",
+   "f": {
+    "rls_x_title": "",
+    "rls_x_big": "0",
+    "rls_x_pos": "50% 85%",
+    "rls_x_btn": "Explore Malin Pavilion",
+    "rls_x_url": "#",
+    "rls_x_look": "link"
+   }
+  },
+  {
+   "g": "hotel",
+   "title": "Morning Almsgiving",
+   "slug": "morning-almsgiving",
+   "excerpt": "",
+   "content": "At seven in the morning, the Ping River becomes the setting for a cherished act of devotion. A monk arrives by rowboat at RatiLanna’s private pier to receive alms from guests. For those who wish to take part, food offerings can be prepared by the resort, allowing a respectful encounter with this living Buddhist tradition.",
+   "img": "exp/almsgiving.jpg",
+   "f": {
+    "rls_x_title": "",
+    "rls_x_big": "0",
+    "rls_x_pos": "",
+    "rls_x_btn": "Enquire About Almsgiving",
+    "rls_x_url": "mailto:info@ratilannachiangmai.com?subject=Morning%20Almsgiving",
+    "rls_x_look": "link"
+   }
+  },
+  {
+   "g": "c1",
+   "title": "Wat Ket Historic Quarter",
+   "slug": "wat-ket-historic-quarter",
+   "excerpt": "Echoes of Chiang Mai’s Riverside Trading Past",
+   "content": "On the eastern bank of the Ping, the historic Wat Ket quarter carries memories of a time when the river linked Chiang Mai to distant trading centres. Along its streets, local, Chinese and Western influences meet in heritage buildings and traditional shophouses – the neighbourhood that helped inspire the architecture of RatiLanna.",
+   "img": "place-1.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "Wat Ket Karam, Chiang Mai.",
+    "rls_x_place": "East bank of the Ping River",
+    "rls_x_more": "Begin at Wat Ket Karam, then wander past timber-fronted buildings to the community museum, where photographs and objects preserve the story of river commerce and the families who made this neighbourhood their home.",
+    "rls_x_facts": "Look for | Wat Ket Karam, heritage shophouses and the community museum.\nBest time | Morning or late afternoon; check museum opening hours.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c1",
+   "title": "Lanna Traditional House Museum",
+   "slug": "lanna-traditional-house-museum",
+   "excerpt": "The Enduring Elegance of Lanna Homes",
+   "content": "Set among mature trees at Chiang Mai University, traditional wooden houses and raised rice granaries reveal the resourcefulness of northern architecture. Open verandas, elevated floors and distinctive kalae gables bring you closer to the way generations of Lanna families lived.",
+   "img": "exp/lanna-traditional-house-museum.jpg",
+   "f": {
+    "rls_x_pos": "40% 50%",
+    "rls_x_cap": "Traditional teak houses at the Lanna Traditional House Museum, Chiang Mai University.",
+    "rls_x_place": "Chiang Mai University, near Canal Road",
+    "rls_x_more": "Look closely at the timber joinery and discover how the houses invited light and air into their interiors. These forms and materials offer a wonderful point of reference for the architectural details found throughout RatiLanna.",
+    "rls_x_facts": "Look for | Traditional kalae houses, wooden joinery and elevated rice granaries.\nGood to know | Check museum opening days before visiting.\nSuggested Duration | 1–1.5 hours"
+   }
+  },
+  {
+   "g": "c1",
+   "title": "Lanna Temple Architecture",
+   "slug": "lanna-temple-architecture",
+   "excerpt": "The Sacred Silhouette of Lanna",
+   "content": "Within the grounds of Wat Phra Singh, the Wihan Lai Kham chapel embodies the grace of traditional Lanna architecture. Layered roofs, intricate carvings and gilded ornament draw the eye towards one of the region’s most distinctive expressions of devotion and artistry.",
+   "img": "exp/wihan-lai-kham-wat-phra-singh.jpg",
+   "f": {
+    "rls_x_pos": "20% 50%",
+    "rls_x_cap": "Wihan Lai Kham, Wat Phra Singh, Chiang Mai.",
+    "rls_x_place": "Wat Phra Singh, Chiang Mai Old City",
+    "rls_x_more": "Step inside to appreciate the murals, then observe the carved doors, gables and naga stairways. Continue through the old city to discover how this rich architectural language takes on different forms in Chiang Mai’s many temples.",
+    "rls_x_facts": "Look for | Tiered roofs, naga stairways, gilded decoration and murals.\nGood to know | Cover shoulders and knees when visiting temples.\nSuggested Duration | 30–60 minutes"
+   }
+  },
+  {
+   "g": "c2",
+   "title": "Wua Lai Silverwork",
+   "slug": "wua-lai-silverwork",
+   "excerpt": "Where Silver Becomes Art",
+   "content": "In Wua Lai, generations of silversmiths have made intricate metalwork a hallmark of the neighbourhood. At Wat Sri Suphan, the Silver Temple, elaborate metal-clad surfaces glimmer with extraordinary detail, bringing the artistry of the local workshops into sacred architecture.",
+   "img": "exp/wua-lai-silverwork.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "The traditional art of silverwork.",
+    "rls_x_place": "Wua Lai Road, south of the Old City",
+    "rls_x_more": "Explore the silver shops and, where demonstrations are available, watch patterns emerge through patient hammering and engraving. Return on Saturday evening, when the district comes alive with the walking street.",
+    "rls_x_facts": "Look for | Embossed silverware, jewellery and Wat Sri Suphan.\nBest time | Daytime for craft shops; Saturday evening for the market.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c2",
+   "title": "Traditional Weaving",
+   "slug": "traditional-weaving",
+   "excerpt": "A Heritage Woven by Hand",
+   "content": "Follow the thread of Northern Thailand’s textile heritage to Ban Rai Phai Ngam, a riverside village known for handwoven cotton and naturally dyed cloth. The intricate patterns of northern textiles reveal stories of community, heritage and skill, carried forward by generations of weavers.",
+   "img": "exp/handloom-weaving-v2.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "The art of traditional handloom weaving.",
+    "rls_x_place": "Ban Rai Phai Ngam and weaving communities beyond the city",
+    "rls_x_more": "Explore the weaving collection and pause over the colours, textures and motifs of each piece. The wooden handloom offers an especially meaningful connection to RatiLanna, where it has inspired distinctive elements of our interiors.",
+    "rls_x_facts": "Look for | Handwoven cotton, natural dyes and traditional wooden looms.\nGood to know | Arrange visits to small weaving studios in advance.\nSuggested Duration | 1–2 hours per weaving community"
+   }
+  },
+  {
+   "g": "c2",
+   "title": "Wood Carving at Baan Tawai",
+   "slug": "wood-carving-at-baan-tawai",
+   "excerpt": "The Art Hidden Within Timber",
+   "content": "In Baan Tawai, the familiar warmth of timber takes on remarkably intricate forms. This woodcraft village in Hang Dong is known for carved floral motifs, ornamental panels, furniture and sculptures, each revealing the precision of Chiang Mai’s traditional carving skills.",
+   "img": "exp/baan-tawai-wood-carving.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "The art of traditional wood carving.",
+    "rls_x_place": "Hang Dong, south of Chiang Mai",
+    "rls_x_more": "Discover the variety of craftsmanship and finishes as you browse the studios and shops. Where demonstrations are available, watch how a carver gradually brings a design to life, one measured cut at a time.",
+    "rls_x_facts": "Look for | Carved panels, furniture and wooden ornaments.\nGood to know | Allow time to browse several workshops.\nSuggested Duration | 1.5–2 hours"
+   }
+  },
+  {
+   "g": "c2",
+   "title": "Bo Sang Umbrella Village",
+   "slug": "bo-sang-umbrella-village",
+   "excerpt": "A Village Painted in Colour",
+   "content": "Few crafts capture the colour of Chiang Mai quite like the hand-painted parasols of Bo Sang. Here, bamboo frames are covered with mulberry paper or fabric, then transformed with delicate flowers and vibrant patterns that express the creativity of local artisans.",
+   "img": "exp/handmade-umbrella-bamboo-frame.jpg",
+   "f": {
+    "rls_x_pos": "35% 50%",
+    "rls_x_cap": "The craftsmanship behind traditional handmade umbrellas.",
+    "rls_x_place": "Bo Sang, San Kamphaeng",
+    "rls_x_more": "Visit an umbrella-making centre to see the stages of production, from the construction of the frame to the painter’s final brushstrokes. Browse the village’s handmade pieces and appreciate the individuality behind each design.",
+    "rls_x_facts": "Look for | Hand-painted parasols, sa paper and bamboo frames.\nGood to know | Check demonstration availability before visiting.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c3",
+   "title": "Wiang Kum Kam",
+   "slug": "wiang-kum-kam",
+   "excerpt": "An Ancient Capital Rediscovered",
+   "content": "Before Chiang Mai rose as a centre of the Lanna Kingdom, King Mangrai established Wiang Kum Kam in the Ping River valley. Today, brick stupas and excavated temple foundations appear amid inhabited villages, offering fascinating glimpses of the early settlement.",
+   "img": "place-3.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "The ancient ruins of Wiang Kum Kam, Chiang Mai.",
+    "rls_x_place": "Saraphi, south of Chiang Mai",
+    "rls_x_more": "Follow the scattered ruins at Wat E Kang, Wat Pu Pia and Wat Chang Kham. Together, these sites evoke the scale of the ancient city and invite you to imagine a very different chapter of life beside the Ping.",
+    "rls_x_facts": "Look for | Ancient brick chedis and excavated temple foundations.\nGood to know | Ask about available local transport or guided visits.\nSuggested Duration | 2–3 hours"
+   }
+  },
+  {
+   "g": "c3",
+   "title": "Wat Chedi Liam",
+   "slug": "wat-chedi-liam",
+   "excerpt": "A Landmark of Ancient Lanna",
+   "content": "The square, five-tiered chedi of Wat Chedi Liam rises with an unmistakable silhouette above Wiang Kum Kam. Rows of Buddha figures set into its niches lend the monument a remarkable sense of rhythm and symmetry, distinguishing it from many of Chiang Mai’s later temple spires.",
+   "img": "place-2.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "Wat Chedi Liam, Wiang Kum Kam.",
+    "rls_x_place": "Wiang Kum Kam, Saraphi",
+    "rls_x_more": "Take time to walk around the chedi and appreciate the geometry of its design. Here, within an active place of worship, the architectural heritage of the ancient settlement is still part of everyday spiritual life.",
+    "rls_x_facts": "Look for | The five-tiered chedi and its Buddha niches.\nGood to know | Dress respectfully at this active temple.\nSuggested Duration | 30–45 minutes"
+   }
+  },
+  {
+   "g": "c3",
+   "title": "Historic Temples of Chiang Mai",
+   "slug": "historic-temples-of-chiang-mai",
+   "excerpt": "From the Old City to the Sacred Mountain",
+   "content": "The monumental brick chedi of Wat Chedi Luang and the elegant halls of Wat Phra Singh speak of centuries of devotion and artistic achievement. At the heart of Chiang Mai’s old city, these sacred sites reveal the enduring significance of Buddhist culture in Lanna.",
+   "img": "exp/wat-chedi-luang.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "Wat Chedi Luang, Chiang Mai Old City.",
+    "rls_x_place": "Chiang Mai Old City and Doi Suthep",
+    "rls_x_more": "Explore Wat Lok Moli beyond the north moat, or follow the road into the hills to Wat Phra That Doi Suthep, where a golden chedi crowns the mountain above Chiang Mai. From the ancient streets to the sweeping valley views, each temple offers another perspective on the city’s spiritual heritage.",
+    "rls_x_facts": "Look for | Wat Chedi Luang, Wat Phra Singh, Wat Lok Moli and Wat Phra That Doi Suthep.\nBest time | Morning; allow extra travel time for Doi Suthep.\nSuggested Duration | 2–3 hours for the Old City temples; 1–1.5 hours at Doi Suthep"
+   }
+  },
+  {
+   "g": "c4",
+   "title": "Warorot & Ton Lamyai Markets",
+   "slug": "warorot-ton-lamyai-markets",
+   "excerpt": "The Colours and Flavours of Chiang Mai’s Riverside Markets",
+   "content": "Step into Kad Luang, the local name for Warorot Market, and discover the ingredients at the heart of northern cooking. Fragrant chilli pastes, local spices, northern sausages and shelves of regional delicacies offer a vibrant introduction to the flavours of Chiang Mai.",
+   "img": "exp/warorot-market.jpg",
+   "f": {
+    "rls_x_pos": "50% 50%",
+    "rls_x_cap": "Warorot Market (Kad Luang), Chiang Mai.",
+    "rls_x_place": "Chang Moi, beside the Ping River",
+    "rls_x_more": "Continue into neighbouring Ton Lamyai Market and the flower stalls along the Ping, where fresh blossoms and carefully arranged garlands bring bursts of colour to the riverside. Morning is a particularly rewarding time to experience this rhythm of local life.",
+    "rls_x_facts": "Look for | Sai ua, nam prik noom, textiles and fresh flowers.\nBest time | Morning.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c4",
+   "title": "Chiang Mai Night Bazaar",
+   "slug": "chiang-mai-night-bazaar",
+   "excerpt": "When the City Lights Up",
+   "content": "As dusk falls, the streets around Chang Klan Road fill with the energy of the Night Bazaar. Discover a vibrant collection of textiles, craft objects, accessories and street food as the air fills with the aromas of freshly prepared dishes.",
+   "img": "place-4.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "Chiang Mai Night Bazaar.",
+    "rls_x_place": "Chang Klan Road",
+    "rls_x_more": "Explore the market lanes that branch away from the main street, linger over the objects that catch your eye and ask vendors about their origins. Between shopping and tasting, take in the atmosphere of Chiang Mai after dark.",
+    "rls_x_facts": "Look for | Textiles, handicrafts, accessories and street food.\nBest time | Evening.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c4",
+   "title": "Northern Thai Street Food",
+   "slug": "northern-thai-street-food",
+   "excerpt": "The Distinctive Taste of Northern Thailand",
+   "content": "A bowl of khao soi reveals the richness of Chiang Mai in a single dish: fragrant curry broth, soft noodles and a crisp golden topping. Follow this northern favourite with the aromatic herbs and spices of freshly grilled sai ua, and discover a culinary heritage distinctively its own.",
+   "img": "exp/khao-soi.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "Khao soi, a traditional Northern Thai curry noodle dish.",
+    "rls_x_place": "Markets and local eateries across Chiang Mai",
+    "rls_x_more": "Share sticky rice with nam prik noom, a roasted green chilli dip, or savour the tomato-and-pork flavours of nam prik ong. From bustling market stalls to family-run eateries, the city’s food offers new discoveries with every meal.",
+    "rls_x_facts": "Taste | Khao soi, sai ua, nam prik noom and nam prik ong.\nGood to know | Ask about ingredients and spice levels if needed.\nSuggested Duration | 1–2 hours for a leisurely food exploration"
+   }
+  },
+  {
+   "g": "c5",
+   "title": "Jing Jai Market",
+   "slug": "jing-jai-market",
+   "excerpt": "A Weekend Celebration of Local Makers",
+   "content": "Under the shade of trees, Jing Jai Market brings together the flavours, textures and creativity of the north. Seasonal produce, freshly prepared dishes and stalls run by independent makers fill the weekend market with the warmth of a local gathering.",
+   "img": "exp/jing-jai-market.jpg",
+   "f": {
+    "rls_x_pos": "50% 60%",
+    "rls_x_cap": "Craft stalls at Jing Jai Market, Chiang Mai.",
+    "rls_x_place": "North of the Old City",
+    "rls_x_more": "Begin with breakfast, then browse handmade ceramics, textiles, bags and locally crafted goods. Beyond the objects themselves, the pleasure is in discovering the people and ideas behind them.",
+    "rls_x_facts": "Look for | Local produce, handmade goods and small-batch food.\nBest time | Saturday and Sunday mornings.\nSuggested Duration | 1–2 hours"
+   }
+  },
+  {
+   "g": "c5",
+   "title": "Baan Kang Wat & Local Designers",
+   "slug": "baan-kang-wat-local-designers",
+   "excerpt": "A World of Independent Art and Design",
+   "content": "Within the intimate creative spaces of Baan Kang Wat, illustration, ceramics, textiles and design sit alongside welcoming cafés. The artists’ community offers a delightful encounter with Chiang Mai’s contemporary spirit, where the handmade takes on new meaning.",
+   "img": "exp/baan-kang-wat.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "An artist’s studio at Baan Kang Wat, Chiang Mai.",
+    "rls_x_place": "Baan Kang Wat, Suthep; studios around Nimmanhaemin",
+    "rls_x_more": "Discover independent design shops around Nimmanhaemin, where artists and designers reinterpret northern materials and traditional techniques. During Chiang Mai Design Week, look out for exhibitions and open studios across the city.",
+    "rls_x_facts": "Look for | Ceramics, illustration, design objects and independent studios.\nGood to know | Individual studios keep their own opening hours.\nSuggested Duration | 1–2 hours at Baan Kang Wat; allow extra time for other studios"
+   }
+  },
+  {
+   "g": "c5",
+   "title": "Chiang Mai Walking Streets",
+   "slug": "chiang-mai-walking-streets",
+   "excerpt": "When Chiang Mai’s Streets Come Alive",
+   "content": "Chiang Mai’s weekend evenings bring an irresistible change of pace. On Saturdays, the silversmithing neighbourhood of Wua Lai fills with craft and food stalls; on Sundays, a lively walking street leads from Tha Phae Gate along Ratchadamnoen Road into the heart of the old city.",
+   "img": "place-5.jpg",
+   "f": {
+    "rls_x_pos": "",
+    "rls_x_cap": "",
+    "rls_x_place": "Wua Lai Road and Ratchadamnoen Road",
+    "rls_x_more": "Arrive early to wander among handmade jewellery, textiles and paintings, pausing for a taste of northern street food. Each market has its own character, offering an invitation to experience the city’s creativity and everyday social life.",
+    "rls_x_facts": "Look for | Handcrafted jewellery, textiles, paintings and local food.\nBest time | Saturday at Wua Lai; Sunday at Tha Phae/Ratchadamnoen.\nSuggested Duration | 2–3 hours per walking street"
+   }
+  },
+  {
+   "g": "c5",
+   "title": "MAIIAM Contemporary Art Museum",
+   "slug": "maiiam-contemporary-art-museum",
+   "excerpt": "An Unexpected Encounter with Contemporary Art",
+   "content": "The striking mirrored façade of MAIIAM reflects an entirely different face of Chiang Mai. Within a transformed industrial space, contemporary art from Thailand and the wider region invites visitors into a world of bold ideas and fresh perspectives.",
+   "img": "exp/maiiam-museum-v3.jpg",
+   "f": {
+    "rls_x_pos": "50% 50%",
+    "rls_x_cap": "MAIIAM Contemporary Art Museum, Chiang Mai.",
+    "rls_x_place": "San Kamphaeng, east of Chiang Mai",
+    "rls_x_more": "Explore the changing exhibitions and discover how artists reflect on identity, society and culture. Pair your visit with nearby Bo Sang for a captivating journey from traditional artistry to contemporary expression.",
+    "rls_x_facts": "Look for | Thai and regional contemporary art, changing exhibitions and the distinctive mirrored exterior.\nGood to know | Check current exhibitions and museum opening days.\nSuggested Duration | 1.5–2 hours"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "Yi Peng & Loy Krathong",
+   "slug": "yi-peng-loy-krathong",
+   "excerpt": "A magnificent festival of light, reflection and renewal.",
+   "content": "During the Yi Peng Festival in Chiang Mai, lanterns illuminate temples and streets as candlelit krathong offerings drift along the Ping for Loy Krathong. The city takes on a breathtaking glow, inviting visitors to discover the meaning of these traditions of wishes, gratitude and renewal. Lantern releases are permitted only in designated places and times.",
+   "img": "exp/yi-peng-lanterns.jpg",
+   "f": {
+    "rls_x_when": "November (dates vary)",
+    "rls_x_pos": "50% 50%",
+    "rls_x_img2": "exp/loy-krathong-ratilanna.jpg",
+    "rls_x_pos2": "50% 60%"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "Bo Sang Umbrella Festival",
+   "slug": "bo-sang-umbrella-festival",
+   "excerpt": "A village transformed by a vibrant celebration of craftsmanship.",
+   "content": "Bo Sang comes alive with a kaleidoscope of hand-painted parasols, artisan demonstrations (when available), and festive displays. Experience the pride and imagination of a community whose intricate craftsmanship has become one of Chiang Mai’s most recognisable cultural symbols.",
+   "img": "exp/bo-sang-festival-v2.jpg",
+   "f": {
+    "rls_x_when": "January (typically)",
+    "rls_x_pos": "60% 50%"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "Chiang Mai Flower Festival",
+   "slug": "chiang-mai-flower-festival",
+   "excerpt": "A spectacular celebration of Northern Thailand’s floral beauty.",
+   "content": "Flower-covered floats and richly coloured displays transform the old city during the Chiang Mai Flower Festival. Explore the blooms at Suan Buak Haad and experience the festive atmosphere across the city, according to the annual programme.",
+   "img": "exp/flower-festival.jpg",
+   "f": {
+    "rls_x_when": "February (typically)",
+    "rls_x_pos": "50% 50%"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "Sea of Mist on Doi Inthanon",
+   "slug": "sea-of-mist-on-doi-inthanon",
+   "excerpt": "The first light of day above a sea of mist.",
+   "content": "Set out before sunrise towards Doi Inthanon National Park, where clear conditions may reveal layers of mist suspended between mountain ridges. The shifting colours of the sky offer a remarkable view of the northern highlands. Bring a warm layer and check weather and park access before your visit.",
+   "img": "exp/doi-inthanon-sea-of-mist-v2.jpg",
+   "f": {
+    "rls_x_when": "December – January",
+    "rls_x_pos": "50% 90%"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "Wild Himalayan Cherry Blossom",
+   "slug": "wild-himalayan-cherry-blossom",
+   "excerpt": "A fleeting spectacle of pink across the northern mountains.",
+   "content": "At Khun Chang Khian and other highland areas, wild Himalayan cherry trees may transform the mountains into a delicate landscape of pink blossoms. The brief flowering period depends on the weather, making each sighting especially precious. Check bloom conditions before travelling.",
+   "img": "exp/wild-himalayan-cherry-v2.jpg",
+   "f": {
+    "rls_x_when": "December – February (weather dependent)",
+    "rls_x_pos": "50% 60%"
+   }
+  },
+  {
+   "g": "cool",
+   "title": "New Year Countdown at Tha Phae Gate",
+   "slug": "new-year-countdown-at-tha-phae-gate",
+   "excerpt": "A festive farewell to the year beneath Chiang Mai’s ancient gate.",
+   "content": "As the year draws to a close, Tha Phae Gate becomes a familiar gathering place for celebrations in the heart of Chiang Mai. Join the festive spirit of the old city, where residents and visitors come together to welcome a new year. Check the confirmed programme before visiting.",
+   "img": "exp/new-year-lights.jpg",
+   "f": {
+    "rls_x_when": "31 December",
+    "rls_x_pos": "50% 45%"
+   }
+  },
+  {
+   "g": "summer",
+   "title": "Pi Mai Mueang & Songkran",
+   "slug": "pi-mai-mueang-songkran",
+   "excerpt": "The joyful spirit of the Lanna New Year.",
+   "content": "Immerse yourself in the jubilant Songkran celebrations around the old city, then discover the traditions that give the festival its deeper meaning. Rod nam dam hua, the pouring of scented water to pay respect to elders, expresses the gratitude and renewal at the heart of Pi Mai Mueang.",
+   "img": "exp/songkran.jpg",
+   "f": {
+    "rls_x_when": "April",
+    "rls_x_pos": "50% 40%"
+   }
+  },
+  {
+   "g": "summer",
+   "title": "Phra Buddha Sihing Procession",
+   "slug": "phra-buddha-sihing-procession",
+   "excerpt": "A sacred procession through the streets of Chiang Mai.",
+   "content": "During Songkran, the revered Phra Buddha Sihing image is traditionally brought from Wat Phra Singh in a procession. Devotees offer respectful water blessings, creating a moving expression of faith and community. Check the local festival programme for details.",
+   "img": "exp/phra-buddha-sihing.jpg",
+   "f": {
+    "rls_x_when": "April",
+    "rls_x_pos": "50% 35%"
+   }
+  },
+  {
+   "g": "summer",
+   "title": "Sand Pagodas at the Temples",
+   "slug": "sand-pagodas-at-the-temples",
+   "excerpt": "Colourful flags rise above miniature sand stupas.",
+   "content": "Within temple grounds, families traditionally shape sand into small chedis brightened by colourful tung flags. These intricate arrangements reveal a quieter and deeply meaningful side of the Lanna New Year.",
+   "img": "exp/sand-pagodas.jpg",
+   "f": {
+    "rls_x_when": "April",
+    "rls_x_pos": "50% 40%"
+   }
+  },
+  {
+   "g": "summer",
+   "title": "Inthakhin Festival",
+   "slug": "inthakhin-festival",
+   "excerpt": "The city gathers in honour of its ancient spiritual symbol.",
+   "content": "At Wat Chedi Luang, Chiang Mai’s city pillar is honoured with flowers, candles and incense. The Inthakhin Festival brings residents together in a striking expression of devotion to the city and its wellbeing; dates follow the lunar calendar.",
+   "img": "exp/inthakhin-v2.jpg",
+   "f": {
+    "rls_x_when": "May – June (dates vary)",
+    "rls_x_pos": "46% 40%"
+   }
+  },
+  {
+   "g": "green",
+   "title": "Rice Planting in the Valley",
+   "slug": "rice-planting-in-the-valley",
+   "excerpt": "The northern countryside comes alive in fresh shades of green.",
+   "content": "As rain returns to the countryside, farmers prepare and plant rice, turning the valley into a living patchwork of green. Around Ban Mae Klang Luang in the Doi Inthanon area, terraced fields offer a striking view of the agricultural traditions that shape the landscape.",
+   "img": "exp/rice-terraces.jpg",
+   "f": {
+    "rls_x_when": "June – August (conditions vary)",
+    "rls_x_pos": "50% 60%"
+   }
+  },
+  {
+   "g": "green",
+   "title": "Khao Phansa Candle Offerings",
+   "slug": "khao-phansa-candle-offerings",
+   "excerpt": "Candlelight marks the beginning of Buddhist Lent.",
+   "content": "At the start of Buddhist Lent, communities traditionally bring candles and robes to their temples. Observe this significant occasion respectfully and discover the meaning of the monks’ three-month rains retreat, a cherished period of spiritual reflection.",
+   "img": "exp/buddhist-lent-novices.jpg",
+   "f": {
+    "rls_x_when": "July (lunar dates vary)",
+    "rls_x_pos": "50% 50%"
+   }
+  },
+  {
+   "g": "green",
+   "title": "Tea and Coffee Highlands",
+   "slug": "tea-and-coffee-highlands",
+   "excerpt": "Misty highlands and the distinctive flavours grown there.",
+   "content": "Venture into Chiang Mai’s green highlands, where tea gardens and coffee-growing communities reveal another dimension of northern life. Low clouds and rain lend the landscape a remarkable atmosphere. Check road and weather conditions before travelling.",
+   "img": "exp/coffee-harvest-v2.jpg",
+   "f": {
+    "rls_x_when": "Through the season",
+    "rls_x_pos": "60% 95%"
+   }
+  },
+  {
+   "g": "green",
+   "title": "Waterfalls & Forest Landscapes",
+   "slug": "waterfalls-forest-landscapes",
+   "excerpt": "The forest and its waterfalls in full flow.",
+   "content": "In the rainy months, accessible waterfalls in Mae Sa Valley and Doi Inthanon become more dramatic as streams gather strength and the forest turns a lush green. Enjoy the landscape responsibly, checking park conditions and following permitted trails, particularly after heavy rain.",
+   "img": "exp/wachirathan-waterfall.jpg",
+   "f": {
+    "rls_x_when": "Through the season (conditions permitting)",
+    "rls_x_pos": "50% 40%"
+   }
+  }
+ ]
+}

@@ -353,9 +353,12 @@ function rls_page_css() {
 	if ( is_post_type_archive( RLS_ROOM ) ) {
 		return 'rooms';
 	}
+	if ( is_post_type_archive( RLS_XP ) ) {
+		return 'experiences';
+	}
 	$id  = is_singular() ? (int) get_queried_object_id() : 0;
 	$ids = (array) get_option( 'rls_ids', array() );
-	foreach ( array( 'room' => 'rdhero', 'rooms' => 'rmlist' ) as $k => $w ) { // the templates themselves, in the editor
+	foreach ( array( 'room' => 'rdhero', 'rooms' => 'rmlist', 'experiences' => 'xphotel' ) as $k => $w ) { // the templates themselves, in the editor
 		if ( $id && ( ( ! empty( $ids[ $k ] ) && $id === (int) $ids[ $k ] ) || false !== strpos( wp_json_encode( get_post_meta( $id, '_elementor_data', true ) ), 'rls-' . $w ) ) ) {
 			return $k;
 		}
@@ -366,14 +369,16 @@ function rls_page_css() {
 /* Setup, step "rooms" -------------------------------------------------------- */
 /** Address of a photo of the rooms pages: they are kept in the GitHub repository, not in the plugin's zip. */
 function rls_room_seed( $src ) {
-	$f = rls_json( 'seed/rooms.json' )['files'];
+	$f = rls_json( 'seed/rooms.json' )['files'] + rls_json( 'seed/experiences.json' )['files'];
 	return isset( $f[ $src ] ) ? 'https://raw.githubusercontent.com/' . RLS_REPO . '/main/media/' . $f[ $src ]['f'] : '';
 }
 function rls_rooms_media() {
+	return rls_repo_media( rls_json( 'seed/rooms.json' )['files'] );
+}
+function rls_repo_media( $files ) {
 	require_once ABSPATH . 'wp-admin/includes/image.php';
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
-	$files = rls_json( 'seed/rooms.json' )['files'];
 	$map   = (array) get_option( 'rls_media', array() );
 	$t     = microtime( true );
 	if ( function_exists( 'set_time_limit' ) ) {

@@ -1662,5 +1662,302 @@
     "d": "Explore"
    }
   ]
+ },
+ "xphero": {
+  "title": "Experiences: opening picture",
+  "c": [
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "exp/hero-crafts.jpg",
+    "pos": "object-position:50% 50%"
+   },
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Experiences"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Discover Lanna Cultural<br class=\"dk\"> Experiences in Chiang Mai"
+   },
+   {
+    "k": "text",
+    "t": "text",
+    "l": "Line under the heading",
+    "d": "Step Into a World of Living Traditions"
+   }
+  ]
+ },
+ "xpintro": {
+  "title": "Experiences: introduction",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The Art of Lanna Living"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Lanna Culture,<br><em>Lived and Experienced</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "In Chiang Mai, the spirit of Lanna finds expression in the natural rhythm of everyday life. The delicate sounds of silver being shaped by hand mingle with the fragrance of fresh herbs in local markets, while along the Ping River, a monk arrives quietly by boat to receive alms."
+   },
+   {
+    "k": "text2",
+    "t": "area",
+    "l": "Second text",
+    "d": "At RatiLanna, these encounters are just the beginning. Venture beyond the resort into a city of centuries-old temples, artisan communities and distinctive northern flavours, where each season reveals another dimension of Lanna’s living heritage."
+   }
+  ]
+ },
+ "xptabs": {
+  "title": "Experiences: links to the parts",
+  "c": [
+   {
+    "k": "n1",
+    "t": "text",
+    "l": "At RatiLanna",
+    "d": "At RatiLanna"
+   },
+   {
+    "k": "n2",
+    "t": "text",
+    "l": "Discover Chiang Mai",
+    "d": "Discover Chiang Mai"
+   },
+   {
+    "k": "n3",
+    "t": "text",
+    "l": "Seasons",
+    "d": "Lanna Through the Seasons"
+   }
+  ]
+ },
+ "xphotel": {
+  "title": "Experiences: At RatiLanna",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Hosted by RatiLanna"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "At <em>RatiLanna</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Here on the banks of the Ping, the heritage of Northern Thailand is yours to experience in a wonderfully personal way. Learn the secrets of a northern kitchen, discover the ancient rhythm of Tok Sen, or share in a morning ritual shaped by centuries of Buddhist tradition. Lanna craftsmanship surrounds you, from the handwoven textiles and carved timber of our interiors to the pieces in our Gallery Shop."
+   },
+   {
+    "k": "more",
+    "t": "text",
+    "l": "Heading above the small cards",
+    "d": "More at RatiLanna"
+   }
+  ]
+ },
+ "xpboat": {
+  "title": "Experiences: the boat",
+  "c": [
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "hero-4.jpg",
+    "pos": "object-position:92% 50%"
+   },
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The Scorpion-Tailed Boat"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "A Journey Along<br><em>the Ping River</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Long before Chiang Mai’s streets carried the bustle of modern life, the Ping River was a passage of trade and cultural exchange. The distinctive scorpion-tailed boat is a reminder of that era. A Ping River boat cruise aboard RatiLanna’s traditional-style vessel reveals a different side of the city, where riverside neighbourhoods unfold beyond the water’s edge. Ask our team about a river cruise, sunset aperitifs with light bites, or a journey paired with private dining by the river."
+   },
+   {
+    "k": "note",
+    "t": "area",
+    "l": "Small print",
+    "d": "Boat experiences require advance reservation and are subject to river conditions. Please enquire about available experiences."
+   },
+   {
+    "k": "link",
+    "t": "link",
+    "l": "Link",
+    "d": "Enquire About River Experiences",
+    "url": "mailto:info@ratilannachiangmai.com?subject=Scorpion-Tailed%20River%20Cruise"
+   }
+  ]
+ },
+ "xpcity": {
+  "title": "Experiences: guide to the city",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The RatiLanna Guide to the City"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Discover <em>Chiang Mai</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Beyond RatiLanna lies a city of striking contrasts. Gilded temple spires rise above centuries-old streets, artisans transform humble materials into intricate works of art, and the energy of bustling markets meets the creativity of a new generation. From things to do near the Ping River to cultural discoveries further afield, follow five chapters of Chiang Mai at your own pace, each offering a deeper connection to Northern Thailand."
+   },
+   {
+    "k": "chap",
+    "t": "text",
+    "l": "Word before the number",
+    "d": "Chapter"
+   },
+   {
+    "k": "inch",
+    "t": "text",
+    "l": "Above the list",
+    "d": "In this chapter"
+   },
+   {
+    "k": "foot",
+    "t": "text",
+    "l": "Line at the bottom",
+    "d": "The RatiLanna Guide to the City"
+   },
+   {
+    "k": "next",
+    "t": "text",
+    "l": "Next chapter",
+    "d": "Next chapter:"
+   },
+   {
+    "k": "m",
+    "t": "text",
+    "l": "See more",
+    "d": "See more"
+   },
+   {
+    "k": "l",
+    "t": "text",
+    "l": "See less",
+    "d": "See less"
+   }
+  ]
+ },
+ "xpseason": {
+  "title": "Experiences: the seasons",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "A Seasonal Guide"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Lanna Through<br><em>the Seasons</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Chiang Mai is a city that reveals itself anew with the changing seasons. In the cooler months, lantern light illuminates ancient temples and the Ping shimmers with floating offerings. April brings the joyful blessings of the Lanna New Year, before the rains transform the valley into a landscape of lush green. Each season offers its own expression of the north – and another reason to return."
+   },
+   {
+    "k": "hl",
+    "t": "text",
+    "l": "Above the highlights",
+    "d": "Destination highlights"
+   },
+   {
+    "k": "at",
+    "t": "text",
+    "l": "Above the hotel text",
+    "d": "At RatiLanna"
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "View Seasonal Offers",
+    "url": "#offers"
+   },
+   {
+    "k": "m",
+    "t": "text",
+    "l": "See more",
+    "d": "See more"
+   },
+   {
+    "k": "l",
+    "t": "text",
+    "l": "See less",
+    "d": "See less"
+   },
+   {
+    "k": "note",
+    "t": "area",
+    "l": "Small print",
+    "d": "Seasonal periods are approximate. Festival dates, bloom periods, weather and programmes vary each year. Please check local event information and availability before planning your visit."
+   }
+  ]
+ },
+ "xpplan": {
+  "title": "Experiences: closing",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Let Us Help You<br class=\"dk\"> Discover <em>Chiang Mai</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Let our team help you shape your own journey through Chiang Mai, whether it leads to the quiet beauty of a riverside ritual, the artistry of a local craft village or a celebration that brings the entire city to life. We will be happy to help you plan the experiences that speak to you."
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Contact Concierge",
+    "url": "#location"
+   }
+  ]
  }
 }
