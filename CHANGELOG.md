@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0 — 2026-12-30
+
+- Room amenities, bed types and views are lists to tick in each room (menu Accommodation > Room Amenities, Bed Types, Views). Amenities are in groups, the same for every room, and each can have its line drawing picked from pictures.
+- What the rooms had as typed text is ticked by itself once; the typed amenity fields are gone.
+- Size is a field of its own in the box "Room page (RatiLanna)"; "Other facts" holds the rest.
+
 ## 1.6.4 — 2026-12-30
 
 - Fixed: an amenity written "Name | drawing" goes into the schema by its name only.

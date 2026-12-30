@@ -41,9 +41,9 @@ add_filter(
 				$add( $p[1] );
 			}
 		}
-		foreach ( array( 'rls_am1', 'rls_am2', 'rls_am3' ) as $k ) {
-			foreach ( rls_pairs( rls_rv( $id, $k ) ) as $l ) { // "Name | drawing": only the name
-				$add( $l[0] );
+		foreach ( rls_room_amenities( $id ) as $g ) {
+			foreach ( $g[1] as $a ) {
+				$add( rls_term_name( $a ) );
 			}
 		}
 		if ( $have ) {

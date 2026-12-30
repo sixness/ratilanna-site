@@ -30,7 +30,6 @@ add_action(
 				'fields'   => array(
 					array( 'key' => 'field_rls_room_type', 'name' => 'rls_room_type', 'label' => 'Room type', 'type' => 'text', 'instructions' => 'Small heading above the name, e.g. Deluxe or Suite. The short text comes from the Excerpt, the photo from the Featured image.' ),
 					array( 'key' => 'field_rls_caption', 'name' => 'rls_caption', 'label' => 'Photo caption (optional)', 'type' => 'text' ),
-					array( 'key' => 'field_rls_size', 'name' => 'room_size', 'label' => 'Size (m²)', 'type' => 'text', 'instructions' => 'Number only, e.g. 40. Also told to Google.' ),
 					array( 'key' => 'field_rls_count', 'name' => 'number__room', 'label' => 'Number of rooms', 'type' => 'text', 'instructions' => 'How many rooms of this kind the hotel has.' ),
 				),
 			)
@@ -148,7 +147,7 @@ function rls_seed_posts() {
 				}
 				if ( 'rooms' === $n ) {
 					$f = array(
-						'room_size'        => array( (string) (int) $r['size'], 'field_rls_size' ),
+						'room_size'        => array( (string) (int) $r['size'], 'field_room_size' ),
 						'number__room'     => array( $r['count'], 'field_rls_count' ),
 						'rls_room_type'    => array( $r['kick'], 'field_rls_room_type' ),
 						'rls_caption'      => array( $r['cap'], 'field_rls_caption' ),

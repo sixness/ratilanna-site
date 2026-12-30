@@ -10,6 +10,9 @@ const RLS_ROOM = 'accommodation';
 
 /* Fields ---------------------------------------------------------------- */
 /** name => array( label, type, instructions, extra ). A name starting with "=" opens a tab. */
+function rls_tick_field( $label, $tax ) {
+	return array( $label, 'taxonomy', 'ติ๊กเลือก เพิ่มตัวเลือกใหม่ได้ที่ปุ่ม + หรือเมนู Accommodation > ' . RLS_TAX[ $tax ][0], array( 'taxonomy' => $tax, 'field_type' => 'checkbox', 'add_term' => 1, 'save_terms' => 1, 'load_terms' => 1, 'return_format' => 'id' ) );
+}
 function rls_room_fields() {
 	$pos = 'Part of the picture to keep in view, e.g. 50% 30%. Empty = the middle.';
 	$ln  = 'One per line.';
@@ -20,20 +23,20 @@ function rls_room_fields() {
 		'rls_hero'       => array( 'Opening picture', 'image', 'Empty = the Featured image.' ),
 		'rls_hero_pos'   => array( 'Opening picture: part to show', 'text', $pos ),
 		'rls_intro'      => array( 'Introduction', 'textarea', '', array( 'rows' => 6 ) ),
-		'rls_specs'      => array( 'Facts', 'textarea', 'One per line, name and value with | between them. Example: Size | 240 m²', array( 'rows' => 6 ) ),
+		'room_size'      => array( 'Size (m²)', 'text', 'Number only, e.g. 40. Shown on every page and told to Google.' ),
+		'rls_beds'       => rls_tick_field( 'Bed Type', 'rls_bed' ),
+		'rls_views'      => rls_tick_field( 'View', 'rls_view' ),
+		'rls_specs'      => array( 'Other facts', 'textarea', 'After Size, Beds and View. One per line, name and value with | between them. Example: Guests | 2+ Guests', array( 'rows' => 4 ) ),
 		'rls_points'     => array( 'Highlights list', 'textarea', $ln, array( 'rows' => 5 ) ),
 		'=2'             => 'Photographs',
 		'rls_gallery'    => array( 'Photographs of the room page', 'gallery', 'Drag to sort. The caption comes from each photo\'s Caption in the Media Library.' ),
 		'=3'             => 'Details and amenities',
+		'rls_amenities'  => rls_tick_field( 'Room Amenity', 'rls_amenity' ),
 		'rls_det_title'  => array( 'Heading', 'textarea', 'Words inside <em></em> are shown in gold.', array( 'rows' => 2 ) ),
 		'rls_det_text'   => array( 'Text', 'textarea', '', array( 'rows' => 3 ) ),
 		'rls_det_img'    => array( 'Picture', 'image', '' ),
 		'rls_det_pos'    => array( 'Picture: part to show', 'text', $pos ),
 	);
-	foreach ( array( 1, 2, 3 ) as $i ) {
-		$f[ "rls_am{$i}_title" ] = array( "Group $i: name", 'text', '' );
-		$f[ "rls_am{$i}" ]       = array( "Group $i: amenities", 'textarea', $ln . ' The line drawing is chosen from the words; to choose it yourself write: Name | Bathtub', array( 'rows' => 6 ) );
-	}
 	$f['=4'] = 'Three highlights';
 	foreach ( array( 1, 2, 3 ) as $i ) {
 		$f[ "rls_h{$i}_img" ]   = array( "Highlight $i: picture", 'image', '' );
@@ -47,7 +50,7 @@ function rls_room_fields() {
 		'=5'              => 'On the Rooms page and cards',
 		'rls_list_text'   => array( 'Text on the Rooms page', 'textarea', 'Empty = the Excerpt.', array( 'rows' => 4 ) ),
 		'rls_list_photos' => array( 'Photographs on the Rooms page', 'gallery', 'Empty = the photographs of the room page.' ),
-		'rls_list_specs'  => array( 'Facts on the Rooms page', 'textarea', 'Empty = the facts of the room page, without Guests.', array( 'rows' => 4 ) ),
+		'rls_list_specs'  => array( 'More facts on the Rooms page', 'textarea', 'Added after the facts of the room page. Guests is left out there.', array( 'rows' => 3 ) ),
 		'rls_list_points' => array( 'Highlights on the Rooms page', 'textarea', 'Empty = the highlights of the room page.', array( 'rows' => 4 ) ),
 		'rls_want'        => array( 'Find Your Room: this room offers', 'checkbox', '', array( 'choices' => array(), 'allow_custom' => 1, 'save_custom' => 0 ) ),
 		'rls_card_img'    => array( 'Card picture (You may also like)', 'image', 'Empty = the Featured image.' ),
@@ -116,14 +119,14 @@ function rls_room_kind( $id ) {
 	return $k ? $k : ( false !== stripos( get_the_title( $id ), 'suite' ) ? 'Suite' : 'Room' );
 }
 function rls_room_specs( $id ) {
-	$p = rls_pairs( rls_rv( $id, 'rls_specs' ) );
-	if ( ! $p ) { // a room added later: at least its size
-		$size = rls_rv( $id, 'room_size' );
-		if ( is_string( $size ) && '' !== $size ) {
-			$p[] = array( 'Size', is_numeric( $size ) ? $size . ' m²' : $size );
+	$size = rls_rv( $id, 'room_size' );
+	$p    = array();
+	foreach ( array( 'Size' => is_numeric( $size ) ? $size . ' m²' : $size, 'Beds' => implode( ', ', rls_ticked_names( $id, 'rls_bed' ) ), 'View' => implode( ', ', rls_ticked_names( $id, 'rls_view' ) ) ) as $n => $v ) {
+		if ( is_string( $v ) && '' !== $v ) {
+			$p[] = array( $n, $v );
 		}
 	}
-	return $p;
+	return array_merge( $p, rls_pairs( rls_rv( $id, 'rls_specs' ) ) );
 }
 function rls_room_photos( $id ) {
 	$g = rls_ids_of( rls_rv( $id, 'rls_gallery' ) );
@@ -175,6 +178,11 @@ function rls_amenity_icon( $t ) {
 	}
 	$best = '';
 	$l    = strtolower( $t );
+	foreach ( array( 'tv|television|netflix' => 'LCD television', 'wi-?fi|internet' => 'Complimentary Wi-Fi', 'phone' => 'Telephone', 'minibar|fridge|refrigerator' => 'Mini bar', 'safe' => 'In-room safe', 'shower' => 'Separate rain shower', 'air.?con|ceiling fan' => 'Air-conditioning', 'day ?bed|sun ?bed|sun ?deck' => 'Outdoor daybed', 'terrace' => 'Private garden-facing terrace', 'balcony' => 'Private balcony', 'robe' => 'Bathrobe', 'living' => 'Separate living room', 'dining' => 'Separate dining area', 'pool' => 'Private plunge pool', 'desk' => 'Writing desk', 'closet|hanger' => 'Walk-in wardrobe', 'toiletries|shampoo' => 'Aromatherapy amenities' ) as $re => $n ) {
+		if ( preg_match( '/\b(' . $re . ')(s|es)?\b/', $l ) ) {
+			return $all[ $n ];
+		}
+	}
 	foreach ( $all as $n => $p ) {
 		$k = strtolower( $n );
 		if ( ( false !== strpos( $l, $k ) || ( strlen( $l ) > 3 && false !== strpos( $k, $l ) ) ) && strlen( $k ) > strlen( $best ) ) {
@@ -267,14 +275,12 @@ function rls_room_tokens( $n, $s ) {
 		$p               = rls_pic( (int) $m( 'rls_det_img' ), array( 'pos' => $m( 'rls_det_pos' ), 'sizes' => '300px' ) );
 		$v['{{_pic}}']   = $p ? '<div class="mask">' . $p . '</div>' : '';
 		$h               = '';
-		foreach ( array( 1, 2, 3 ) as $i ) {
+		foreach ( rls_room_amenities( $id ) as $g ) {
 			$li = '';
-			foreach ( rls_pairs( $m( "rls_am$i" ) ) as $a ) {
-				$li .= '<li><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="' . esc_attr( rls_amenity_icon( $a[1] ? $a[1] : $a[0] ) ) . '"/></svg>' . esc_html( $a[0] ) . '</li>';
+			foreach ( $g[1] as $a ) {
+				$li .= '<li><svg class="ico" viewBox="0 0 40 40" aria-hidden="true"><path d="' . esc_attr( rls_term_icon( $a ) ) . '"/></svg>' . esc_html( rls_term_name( $a ) ) . '</li>';
 			}
-			if ( $li ) {
-				$h .= '<details class="rv"' . ( $h ? '' : ' open' ) . '><summary><h3>' . esc_html( $m( "rls_am{$i}_title" ) ) . '</h3><i aria-hidden="true"></i></summary><ul class="am">' . $li . '</ul></details>';
-			}
+			$h .= '<details class="rv"' . ( $h ? '' : ' open' ) . '><summary><h3>' . esc_html( $g[0] ) . '</h3><i aria-hidden="true"></i></summary><ul class="am">' . $li . '</ul></details>';
 		}
 		$v['{{_groups}}'] = $h;
 	} elseif ( 'rdhil' === $n ) {
@@ -327,8 +333,7 @@ function rls_room_row( $id, $kind, $book, $more ) {
 	foreach ( array_values( $g ) as $i => $p ) {
 		$img .= rls_pic( $p, array( 'sizes' => '(max-width:900px) 100vw, 760px', 'lazy' => $i > 0 ) );
 	}
-	$sp = rls_pairs( rls_rv( $id, 'rls_list_specs' ) );
-	$sp = $sp ? $sp : array_values( array_filter( rls_room_specs( $id ), function ( $x ) {
+	$sp = array_values( array_filter( array_merge( rls_room_specs( $id ), rls_pairs( rls_rv( $id, 'rls_list_specs' ) ) ), function ( $x ) {
 		return 'Guests' !== $x[0];
 	} ) );
 	$dl = '';
@@ -448,6 +453,9 @@ function rls_rooms_fill() {
 			update_post_meta( $id, $k, wp_slash( $v ) );
 			update_post_meta( $id, '_' . $k, 'field_' . $k );
 			++$set[ $slug ];
+		}
+		if ( ! get_the_terms( $id, 'rls_amenity' ) ) {
+			rls_terms_tick( $id, $d['rooms'][ $slug ] );
 		}
 		foreach ( array( 'rank_math_title' => '_t', 'rank_math_description' => '_d' ) as $k => $s ) {
 			if ( ! get_post_meta( $id, $k, true ) ) {
