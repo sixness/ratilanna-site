@@ -252,6 +252,28 @@ tr.addEventListener('pointerup',up);tr.addEventListener('pointercancel',up);
 tw=tr.clientWidth;home();sync();
 addEventListener('load',()=>{home();sync()});
 });
+/* ---------- room page: the other rooms, a row that slides ---------- */
+part('[data-cards]',tr=>{
+const a=$$('article',tr),box=tr.closest('.also'),bar=$('[data-cbar]',box),pv=$('[data-cprev]',box),nx=$('[data-cnext]',box),num=$('[data-ccount]',box),ln=$('.pr i',box);
+const step=()=>a.length>1?a[1].offsetLeft-a[0].offsetLeft:1,max=()=>tr.scrollWidth-tr.clientWidth;
+let aim=null,rest,sx=null,sl=0,moved=false;
+const sync=()=>{const m=max(),x=tr.scrollLeft,see=Math.max(1,Math.round(tr.clientWidth/step())),end=x>=m-4,last=end?a.length:Math.min(a.length,Math.round(x/step())+see),first=end?Math.max(1,a.length-see+1):last-see+1;
+  bar.hidden=m<4;pv.disabled=x<4;nx.disabled=end;const t=(first<last?first+'\u2013'+last:last)+' / '+a.length;if(num.textContent!==t)num.textContent=t;ln.style.setProperty('--p',last/a.length)};
+const go=d=>{const s=step(),i=(aim??Math.round(tr.scrollLeft/s))+d;aim=Math.max(0,Math.min(Math.ceil(max()/s),i));tr.scrollTo({left:Math.min(max(),aim*s),behavior:still.matches?'auto':'smooth'})};
+pv.onclick=()=>go(-1);nx.onclick=()=>go(1);
+tr.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();go(d)}});
+tr.addEventListener('scroll',()=>{sync();clearTimeout(rest);rest=setTimeout(()=>{aim=null},160)},{passive:true});
+/* the mouse can drag the row; a plain click still opens the room */
+tr.addEventListener('dragstart',e=>e.preventDefault());
+tr.addEventListener('pointerdown',e=>{moved=false;if(e.pointerType!=='mouse'||e.button||max()<4)return;sx=e.clientX;sl=tr.scrollLeft;aim=null});
+addEventListener('pointermove',e=>{if(sx===null)return;const d=e.clientX-sx;if(!moved&&Math.abs(d)<6)return;moved=true;tr.classList.add('drag');tr.scrollLeft=sl-d});
+const up=e=>{if(sx===null)return;const d=(e.clientX||sx)-sx;sx=null;if(!moved)return;const s=step(),i=sl/s-d/s;tr.scrollTo({left:Math.min(max(),Math.max(0,(d<0?Math.ceil(i-.15):Math.floor(i+.15))*s)),behavior:still.matches?'auto':'smooth'});setTimeout(()=>tr.classList.remove('drag'),500)};
+addEventListener('pointerup',up);addEventListener('pointercancel',up);
+tr.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+/* no blank picture as the next room slides in */
+new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){$$('img',tr).forEach(i=>i.loading='eager');o.disconnect()}},{rootMargin:'600px 0px'}).observe(tr);
+addEventListener('resize',sync);addEventListener('load',sync);sync();
+});
 part('#bk',bk=>{
   const slot=$('[data-bkslot]',bk),box=$('.rl-bkform');let from=null;
   /* the Why Book Direct block is the Member Privileges panel's own, so it is edited in one place */const why=$('#mp .mp-d');if(why)bk.append(why.cloneNode(true));

@@ -56,7 +56,7 @@ function rls_room_fields() {
 		'rls_card_img'    => array( 'Card picture (You may also like)', 'image', 'Empty = the Featured image.' ),
 		'rls_card_pos'    => array( 'Card picture: part to show', 'text', $pos ),
 		'rls_card_line'   => array( 'Card: one line', 'text', 'Empty = the first highlight.' ),
-		'rls_also'        => array( 'You may also like: rooms', 'relationship', 'Empty = the next rooms in order.', array( 'post_type' => array( RLS_ROOM ), 'max' => 3, 'filters' => array( 'search' ), 'return_format' => 'id' ) ),
+		'rls_also'        => array( 'You may also like: rooms shown first', 'relationship', 'The other rooms follow by themselves. Empty = the next rooms in order.', array( 'post_type' => array( RLS_ROOM ), 'max' => 3, 'filters' => array( 'search' ), 'return_format' => 'id' ) ),
 		'rls_also_text'   => array( 'You may also like: text', 'textarea', '', array( 'rows' => 2 ) ),
 	);
 }
@@ -298,12 +298,11 @@ function rls_room_tokens( $n, $s ) {
 		$also = array_values( array_diff( array_filter( rls_ids_of( rls_rv( $id, 'rls_also' ) ), function ( $x ) {
 			return 'publish' === get_post_status( $x );
 		} ), array( $id ) ) );
-		if ( ! $also ) {
-			$at   = (int) array_search( $id, $all, true );
-			$also = array_diff( array_merge( array_slice( $all, $at + 1 ), array_slice( $all, 0, $at ) ), array( $id ) );
-		}
+		// The chosen rooms first, then every other room in order.
+		$at   = (int) array_search( $id, $all, true );
+		$also = array_unique( array_merge( $also, array_slice( $all, $at + 1 ), array_slice( $all, 0, $at ) ) );
 		$h = '';
-		foreach ( array_slice( array_values( $also ), 0, 3 ) as $i => $r ) {
+		foreach ( array_values( $also ) as $i => $r ) {
 			$u  = esc_url( get_permalink( $r ) );
 			$n2 = rls_plain( get_the_title( $r ) );
 			$sp = array_column( rls_room_specs( $r ), 1, 0 );
@@ -311,14 +310,10 @@ function rls_room_tokens( $n, $s ) {
 			$ln = rls_rv( $r, 'rls_card_line' );
 			$im = (int) rls_rv( $r, 'rls_card_img' );
 			$mm = array_filter( array( isset( $sp['Size'] ) ? $sp['Size'] : '', isset( $sp['View'] ) ? $sp['View'] : ( isset( $sp['Beds'] ) ? $sp['Beds'] : '' ) ) );
-			$h .= '<article class="rv d' . $i . '"><a class="pic" href="' . $u . '" tabindex="-1" aria-hidden="true"><div class="mask">' . rls_pic( $im ? $im : (int) get_post_thumbnail_id( $r ), array( 'alt' => '', 'pos' => rls_rv( $r, 'rls_card_pos' ), 'sizes' => '(max-width:900px) 78vw, 33vw' ) ) . '</div></a><h3><a href="' . $u . '">' . esc_html( $n2 ) . '</a></h3><p class="m">' . esc_html( implode( ' · ', $mm ) ) . '</p><p class="b">' . esc_html( $ln ? $ln : ( $pt ? $pt[0] : '' ) ) . '</p><div class="ctas"><a class="tl" href="' . $u . '" aria-label="' . esc_attr( 'Explore ' . $n2 ) . '">' . esc_html( $t( 'more' ) . ' ' . strtolower( rls_room_kind( $r ) ) ) . '</a></div></article>';
+			$h .= '<article' . ( $i < 3 ? ' class="rv d' . $i . '"' : '' ) . '><a class="pic" href="' . $u . '" tabindex="-1" aria-hidden="true"><div class="mask">' . rls_pic( $im ? $im : (int) get_post_thumbnail_id( $r ), array( 'alt' => '', 'pos' => rls_rv( $r, 'rls_card_pos' ), 'sizes' => '(max-width:900px) 78vw, 33vw' ) ) . '</div></a><h3><a href="' . $u . '">' . esc_html( $n2 ) . '</a></h3><p class="m">' . esc_html( implode( ' · ', $mm ) ) . '</p><p class="b">' . esc_html( $ln ? $ln : ( $pt ? $pt[0] : '' ) ) . '</p><div class="ctas"><a class="tl" href="' . $u . '" aria-label="' . esc_attr( 'Explore ' . $n2 ) . '">' . esc_html( $t( 'more' ) . ' ' . strtolower( rls_room_kind( $r ) ) ) . '</a></div></article>';
 		}
 		$v['{{_cards}}'] = $h;
 		$v['{{_text}}']  = $m( 'rls_also_text' ) ? '<p>' . esc_html( $m( 'rls_also_text' ) ) . '</p>' : '';
-		$v['{{_all}}']   = '';
-		foreach ( $all as $r ) {
-			$v['{{_all}}'] .= '<a href="' . esc_url( get_permalink( $r ) ) . '"' . ( $r === $id ? ' aria-current="page"' : '' ) . '>' . esc_html( rls_plain( get_the_title( $r ) ) ) . '</a>';
-		}
 	}
 	return $v;
 }

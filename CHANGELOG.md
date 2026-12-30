@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.1 — 2026-12-30
+
+- You May Also Like is a row that slides and shows every other room; the small text links under it are gone.
+
 ## 1.7.0 — 2026-12-30
 
 - Room amenities, bed types and views are lists to tick in each room (menu Accommodation > Room Amenities, Bed Types, Views). Amenities are in groups, the same for every room, and each can have its line drawing picked from pictures.
