@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1 — 2026-12-30
+
+- Experiences page: photos run to the edge of the screen again (Elementor removed their margins).
+- Experiences list in the admin follows the order of the page.
+
 ## 1.8.0 — 2026-12-30
 
 - New: the Experiences page (archive of the post type Experiences), as the approved design: opening picture, introduction with lanterns, links that stay in view, At RatiLanna, the boat, the guide to Chiang Mai in chapters, the seasons and the closing.

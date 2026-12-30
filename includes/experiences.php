@@ -97,6 +97,16 @@ add_action(
 	}
 );
 
+// The list in the admin follows the order of the page.
+add_action(
+	'pre_get_posts',
+	function ( $q ) {
+		if ( is_admin() && $q->is_main_query() && RLS_XP === $q->get( 'post_type' ) && ! $q->get( 'orderby' ) ) {
+			$q->set( 'orderby', array( 'menu_order' => 'ASC', 'date' => 'ASC' ) );
+		}
+	}
+);
+
 /* Reading ------------------------------------------------------------------ */
 /** The part of the page a group stands for: hotel, city or season. */
 function rls_xp_part( $role ) {
