@@ -1802,5 +1802,5 @@ html body .elementor :is(.fr,.pan,.xp .mask,.hero)>img{height:100%}
 .pan:focus-visible .vt{color:var(--gold-light)}
 html body .tabs nav a{color:var(--grey-2)}html body .tabs nav a:is(:hover,:focus-visible){color:var(--gold)}html body .tabs nav a[aria-current="true"]{color:var(--ink)}
 /* Elementor takes the margins off every figure */
-html body .elementor .f1 figure.ph{margin:0 0 0 calc(-1 * var(--pad) - max(0px,(100vw - var(--max)) / 2))}
-@media(max-width:900px){html body .elementor .f1 figure.ph,html body .elementor .disc .sp figure.pg-l{margin:0 calc(-1 * var(--pad))}html body .elementor .f2 figure.ph{margin:20px calc(-1 * var(--pad)) 0}}
+html body .elementor .f1 figure.ph{margin:0 0 0 calc(-1 * var(--pad) - max(0px,(100vw - var(--max)) / 2)) !important}
+@media(max-width:900px){html body .elementor .f1 figure.ph,html body .elementor .disc .sp figure.pg-l{margin:0 calc(-1 * var(--pad)) !important}html body .elementor .f2 figure.ph{margin:20px calc(-1 * var(--pad)) 0 !important}}

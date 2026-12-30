@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.2 — 2026-12-30
+
+- The same photo margins, now also where Elementor's own rule is stronger.
+
 ## 1.8.1 — 2026-12-30
 
 - Experiences page: photos run to the edge of the screen again (Elementor removed their margins).
