@@ -848,7 +848,8 @@ html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(2) img
 html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(3) img{object-position:52% 50%}
 html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(4) img{object-position:72% 50%}
 .hero .rl-slider.rl-slider.rl-slider .wppmw-gc .wppmw-gc__arrow{z-index:3}
-.hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow .chev{width:var(--wppmw-gc-as);height:var(--wppmw-gc-as);stroke:currentColor;stroke-width:.2}
+.hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow .chev{width:var(--wppmw-gc-as);height:var(--wppmw-gc-as)}
+html body .flt path{fill:none!important;stroke:currentColor;stroke-width:2px;vector-effect:non-scaling-stroke}
 .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow
 @media (hover:none),(pointer:coarse){.hero .rl-slider.rl-slider.rl-slider .wppmw-gc .wppmw-gc__arrow{display:none}}
 /* the row of thumbnails, drawn as the four fine lines */

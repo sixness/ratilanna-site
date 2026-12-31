@@ -1045,7 +1045,8 @@ html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(2) img
 html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(3) img{object-position:52% 50%}
 html body .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__slide:nth-child(4) img{object-position:72% 50%}
 .hero .rl-slider.rl-slider.rl-slider .wppmw-gc .wppmw-gc__arrow{z-index:3}
-.hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow .chev{width:var(--wppmw-gc-as);height:var(--wppmw-gc-as);stroke:currentColor;stroke-width:.2}
+.hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow .chev{width:var(--wppmw-gc-as);height:var(--wppmw-gc-as)}
+html body .flt path{fill:none!important;stroke:currentColor;stroke-width:2px;vector-effect:non-scaling-stroke}
 .hero .rl-slider.rl-slider.rl-slider .wppmw-gc__arrow:focus-visible{outline:0!important}
 @media (hover:none),(pointer:coarse){.hero .rl-slider.rl-slider.rl-slider .wppmw-gc .wppmw-gc__arrow{display:none}}
 /* the row of thumbnails, drawn as the four fine lines */
@@ -1396,6 +1397,6 @@ html body .sea .fa[hidden]{display:none}
 .sea .fa span{position:absolute;left:var(--fx,50%);top:var(--fy,50%);display:flex;opacity:0;transform:translate(-50%,-50%) scale(.7);pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
 .sea .fa:is(:hover,:focus-visible) span{opacity:1;transform:translate(-50%,-50%)}
 .sea .fa:active span{transform:translate(-50%,-50%) scale(.88)}
-.sea .fa .chev,.sea .fa .chev:hover{width:128px;height:128px;color:#fff;stroke:currentColor;stroke-width:.2}
+.sea .fa .chev,.sea .fa .chev:hover{width:128px;height:128px;color:#fff}
 .sea .over{pointer-events:none}.sea .over a{pointer-events:auto}
 }

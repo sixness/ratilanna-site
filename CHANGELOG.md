@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.5 — 2026-12-31
+
+- The floating arrow is a plain 2px line, on the opening picture and Seasonal Indulgences.
+
 ## 1.9.4 — 2026-12-31
 
 - Every slider on every page can be swiped with a finger, dragged with the mouse and swiped on a trackpad: opening picture, rooms, day by the river, reviews, seasons, city guide and Seasonal Indulgences.

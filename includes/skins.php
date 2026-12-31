@@ -19,11 +19,15 @@ add_filter(
 		$go = function ( $d ) {
 			return '<svg class="chev" aria-hidden="true"><use href="#go-' . $d . '"/></svg>';
 		};
+		/* the arrow that follows the mouse: a plain line, 2px at any size */
+		$fl = function ( $d ) {
+			return '<svg class="chev flt" viewBox="0 0 128 128" aria-hidden="true"><path d="' . ( 'prev' === $d ? 'M77 36 49 64 77 92' : 'M51 36 79 64 51 92' ) . '"/></svg>';
+		};
 		switch ( $w->get_name() ) {
 			case 'wppmw-gallery-carousel':
 				if ( $on( 'rl-slider' ) ) {
 					foreach ( array( 'prev', 'next' ) as $d ) {
-						$html = preg_replace( '#(wppmw-gc__arrow--' . $d . '"[^>]*>(?:<span class="wppmw-gc__float">)?).*?((?:</span>)?</button>)#s', '$1' . $go( $d ) . '$2', $html, 1 );
+						$html = preg_replace( '#(wppmw-gc__arrow--' . $d . '"[^>]*>(?:<span class="wppmw-gc__float">)?).*?((?:</span>)?</button>)#s', '$1' . $fl( $d ) . '$2', $html, 1 );
 					}
 				}
 				break;
