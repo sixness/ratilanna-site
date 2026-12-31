@@ -477,7 +477,7 @@
     "rls_d_page": "0",
     "rls_d_hours": "",
     "rls_d_lbtn": "Enquire About In-Room Dining",
-    "rls_d_lurl": "#location",
+    "rls_d_lurl": "#table=In-Room Dining",
     "rls_d_llook": "link"
    }
   }

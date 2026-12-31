@@ -396,13 +396,15 @@ part('#table',tb=>{
   const slot=$('[data-tbslot]',tb),box=$('.rl-tbform');document.body.append(tb);
   if(document.body.classList.contains('elementor-editor-active'))return;
   const form=box&&$('form',box),f=n=>form&&$('[name="form_fields['+n+']"]',form);let from=null,sent=false;
+  /* In-Room Dining has its own heading and asks for the room number */const wl=form&&$('.elementor-field-group-wish label',form),w0=wl&&wl.textContent,kind=()=>{const p=f('place'),r=!!p&&p.value==='In-Room Dining';$$('[data-tbh]',tb).forEach(h=>h.hidden=(h.dataset.tbh==='room')!==r);if(wl)wl.textContent=r&&slot.dataset.wish||w0};
+  if(form)form.addEventListener('change',kind);
   const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   const ready=()=>{const d=f('day'),n=new Date();if(!d)return;d.min=iso(n);if(!d.value||d.value<d.min){n.setDate(n.getDate()+1);d.value=iso(n)}};
   document.addEventListener('click',e=>{const b=e.target.closest('a[href="#table"]');if(!b)return;e.preventDefault();if(tb.open)return;
     const m=b.closest('#menu');solo(tb);from=m?$$('.hd [data-open=menu]').find(x=>x.offsetWidth):b;
     /* moved on first use, once Elementor has set the form up */if(box&&!slot.contains(box))slot.append(box);
     if(sent){sent=false;$$('.elementor-message',form).forEach(x=>x.remove());tb.classList.remove('sent')}
-    ready();const p=f('place'),o=p&&[...p.options].find(o=>o.value===b.dataset.table);if(o)p.value=o.value;
+    ready();const p=f('place'),o=p&&[...p.options].find(o=>o.value===b.dataset.table);if(o)p.value=o.value;kind();
     tb.showModal();tb.scrollTop=0;$('[data-tbx]',tb).focus({preventScroll:true,focusVisible:e.detail===0})});
   tb.addEventListener('click',e=>{e.stopPropagation();if(e.target===tb||e.target.closest('[data-tbx]'))tb.close()});
   tb.addEventListener('close',()=>{if(from&&!$('dialog[open]'))from.focus({preventScroll:true,focusVisible:false})});

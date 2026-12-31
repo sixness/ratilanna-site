@@ -2547,6 +2547,18 @@
     "d": "Reserve <em>a Table</em>"
    },
    {
+    "k": "rtitle",
+    "t": "text",
+    "l": "Heading for In-Room Dining",
+    "d": "Reserve <br><em>In-Room Dining</em>"
+   },
+   {
+    "k": "rwish",
+    "t": "text",
+    "l": "Requests field: label for In-Room Dining",
+    "d": "Room number, dietary or other requests"
+   },
+   {
     "k": "note",
     "t": "text",
     "l": "Line at the bottom",

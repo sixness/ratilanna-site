@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.2 — 2026-12-31
+
+- In-Room Dining can be booked in the reservation panel, with its own heading and a line for the room number.
+
 ## 1.9.1 — 2026-12-31
 
 - Reserve a Table: a phone number typed with spaces is accepted.

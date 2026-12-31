@@ -593,7 +593,7 @@ function rls_dn_form() {
 		array(
 			'form_name'       => 'Table reservation',
 			'form_fields'     => array(
-				$f( 'place', 'select', 'Table or Experience', true, array( 'field_options' => "Mira Restaurant\nRio Restaurant & Wine Bar\nMalin Pavilion\nEvening Romance\nAfternoon Tea\nNorthern Thai Cooking Class\nDinner by the River" ) ),
+				$f( 'place', 'select', 'Table or Experience', true, array( 'field_options' => "Mira Restaurant\nRio Restaurant & Wine Bar\nMalin Pavilion\nEvening Romance\nAfternoon Tea\nNorthern Thai Cooking Class\nDinner by the River\nIn-Room Dining" ) ),
 				$x( $f( 'day', 'date', 'Preferred Date', true, array( 'use_native_date' => 'yes' ) ), $half ),
 				$x( $f( 'time', 'time', 'Preferred Time', true, array( 'use_native_time' => 'yes', 'field_value' => '18:00' ) ), $half ),
 				$f( 'party', 'select', 'Number of Guests', true, array( 'field_options' => "1 guest\n2 guests\n3 guests\n4 guests\n5 guests\n6 or more", 'field_value' => '2 guests' ) ),
