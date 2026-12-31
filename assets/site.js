@@ -406,6 +406,7 @@ part('#table',tb=>{
     tb.showModal();tb.scrollTop=0;$('[data-tbx]',tb).focus({preventScroll:true,focusVisible:e.detail===0})});
   tb.addEventListener('click',e=>{e.stopPropagation();if(e.target===tb||e.target.closest('[data-tbx]'))tb.close()});
   tb.addEventListener('close',()=>{if(from&&!$('dialog[open]'))from.focus({preventScroll:true,focusVisible:false})});
+  /* Elementor refuses a phone number with spaces in it */if(form)form.addEventListener('submit',()=>{const t=f('phone');if(t)t.value=t.value.replace(/[^\d()#&+*=.-]/g,'')},true);
   if(window.jQuery)jQuery(document).on('submit_success',e=>{if(form!==e.target)return;sent=true;tb.classList.add('sent');setTimeout(()=>{ready();const m=$('.elementor-message',form);if(m)m.scrollIntoView({block:'center'})},80)});
 });
 /*<dn*/

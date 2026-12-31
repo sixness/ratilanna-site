@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1 — 2026-12-31
+
+- Reserve a Table: a phone number typed with spaces is accepted.
+
 ## 1.9.0 — 2026-12-31
 
 - Dining page (archive of the post type Dining) and a page for each restaurant. Every place to eat is a post with its own box of fields; one switch says whether it has a page of its own.
