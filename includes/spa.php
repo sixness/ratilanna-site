@@ -60,8 +60,8 @@ function rls_spa_tokens( $n, $s ) {
 	if ( 'spahero' === $n ) {
 		return array( '{{_img}}' => $pic( $s, array( 'eager' => 1 ) ) );
 	}
-	if ( 'spawis' === $n || 'spaexp' === $n ) {
-		return array( '{{_img}}' => $pic( $s ) );
+	if ( 'spawis' === $n || 'spaexp' === $n ) { // on phones the picture is taller than wide, so a larger file is needed
+		return array( '{{_img}}' => $pic( $s, array( 'sizes' => 'spawis' === $n ? '(max-width:900px) 172vw, 92vw' : 'max(100vw, 1400px)' ) ) );
 	}
 	if ( 'sparose' === $n ) {
 		$p = '';
@@ -189,6 +189,7 @@ function rls_spa_setup() {
 		update_post_meta( $id, '_elementor_edit_mode', 'builder' );
 		update_post_meta( $id, '_elementor_template_type', 'wp-page' );
 		update_post_meta( $id, '_wp_page_template', 'elementor_header_footer' );
+		update_post_meta( $id, 'rank_math_rich_snippet', 'off' ); // a page, not an article
 		update_post_meta( $id, 'rank_math_title', wp_slash( $p['seo'][0] ) );
 		update_post_meta( $id, 'rank_math_description', wp_slash( $p['seo'][1] ) );
 		$th = rls_media( 'spa/hero-room-2.jpg' );

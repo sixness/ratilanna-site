@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.1 — 2026-12-31
+
+- Opening pictures of the inner pages, and two wide pictures of the Spa page, load in full sharpness on phones.
+
 ## 1.10.0 — 2026-12-31
 - Spa page: opening picture, philosophy, The Rose of RatiLanna in three parts (tabs and swipe), treatments, collections, questions, plan your visit, opening hours and contact. Setup step "spa" makes the page once and links the menus, Home and the experience to it.
 - Spa reservation panel with its own Elementor form; every Reserve button chooses its treatment. Links from other pages work too: "#treatment=Ancient Bamboo Massage".

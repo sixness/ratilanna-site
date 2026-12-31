@@ -159,7 +159,7 @@ function rls_pic( $id, $o = array() ) {
 	$set = (string) wp_get_attachment_image_srcset( $id, 'full' );
 	$d   = ! empty( $o['lazy'] ) ? 'data-' : '';
 	$pos = ! empty( $o['pos'] ) ? safecss_filter_attr( 'object-position:' . $o['pos'] ) : '';
-	return '<img ' . $d . 'src="' . esc_url( $s[0] ) . '"' . ( $set ? ' ' . $d . 'srcset="' . esc_attr( $set ) . '" sizes="' . esc_attr( isset( $o['sizes'] ) ? $o['sizes'] : '100vw' ) . '"' : '' )
+	return '<img ' . $d . 'src="' . esc_url( $s[0] ) . '"' . ( $set ? ' ' . $d . 'srcset="' . esc_attr( $set ) . '" sizes="' . esc_attr( isset( $o['sizes'] ) ? $o['sizes'] : ( empty( $o['eager'] ) ? '100vw' : 'max(100vw, 178vh)' ) ) . '"' : '' )
 		. ' width="' . (int) $s[1] . '" height="' . (int) $s[2] . '" alt="' . esc_attr( isset( $o['alt'] ) ? $o['alt'] : (string) get_post_meta( $id, '_wp_attachment_image_alt', true ) ) . '"'
 		. ( $pos ? ' style="' . esc_attr( $pos ) . '"' : '' ) . ( ! empty( $o['eager'] ) ? ' fetchpriority="high"' : ( $d ? '' : ' loading="lazy"' ) ) . '>';
 }
