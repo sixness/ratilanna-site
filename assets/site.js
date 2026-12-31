@@ -459,6 +459,18 @@ const reserve=(tb,box,link,pre,what)=>{
 part('#table',tb=>reserve(tb,$('.rl-tbform:not(.rl-spform)'),'#table','','place'));
 part('#treat',tb=>reserve(tb,$('.rl-spform'),'#treatment','sp_','treatment'));
 /*<dn*/
+/* figures of the Rooms page count up from 0 once, when they come into view; "40–320 m²" counts both numbers */
+part('.figs',box=>{
+  if(reduce.matches||!('IntersectionObserver' in window)||document.body.classList.contains('elementor-editor-active'))return;
+  const RE=/\d[\d,]*(?:\.\d+)?/g,list=[];
+  $$('b',box).forEach(b=>{const w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode;if(/\d/.test(n.data))list.push([n,n.data])}});
+  if(!list.length)return;
+  const at=k=>list.forEach(([n,s])=>n.data=k===1?s:s.replace(RE,m=>{const d=(m.split('.')[1]||'').length,v=parseFloat(m.replace(/,/g,''))*k;return m.includes(',')?v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}):v.toFixed(d)}));
+  at(0);
+  const o=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();
+    setTimeout(()=>{const t0=performance.now(),D=2000;(function f(n){const p=Math.min(1,Math.max(0,(n-t0)/D));at(p<1?1-Math.pow(1-p,3):1);if(p<1)requestAnimationFrame(f)})(t0)},250)},{threshold:.4});
+  o.observe(box);
+});
 /*sp>*/
 /* ---------- spa page: The Rose of RatiLanna in parts, and the Spa Menu to read ---------- */
 part('[data-show]',sh=>{

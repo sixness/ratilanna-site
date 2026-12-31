@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.2 — 2026-12-31
+
+- Rooms page: the figures count up when they come into view.
+
 ## 1.10.1 — 2026-12-31
 
 - Opening pictures of the inner pages, and two wide pictures of the Spa page, load in full sharpness on phones.
