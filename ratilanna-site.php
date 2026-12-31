@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RatiLanna Site
  * Description: The RatiLanna Riverside design for Elementor: page sections as editable widgets, plus skins for WP Pro Media Widgets and the Travelanium booking form. Tools > RatiLanna Setup puts the Home page together.
- * Version: 1.9.5
+ * Version: 1.10.0
  * Author: WP Pro Design
  * Plugin URI: https://github.com/sixness/ratilanna-site
  * Update URI: https://github.com/sixness/ratilanna-site
@@ -12,7 +12,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'RLS_V', '1.9.5' );
+define( 'RLS_V', '1.10.0' );
 define( 'RLS_FILE', __FILE__ );
 define( 'RLS_REPO', 'sixness/ratilanna-site' );
 define( 'RLS_DIR', plugin_dir_path( __FILE__ ) );
@@ -43,6 +43,7 @@ require RLS_DIR . 'includes/loop.php';
 require RLS_DIR . 'includes/rooms.php';
 require RLS_DIR . 'includes/experiences.php';
 require RLS_DIR . 'includes/dining.php';
+require RLS_DIR . 'includes/spa.php';
 require RLS_DIR . 'includes/terms.php';
 require RLS_DIR . 'includes/schema.php';
 require RLS_DIR . 'includes/skins.php';
@@ -82,7 +83,7 @@ add_action(
 add_action(
 	'wp_footer',
 	function () {
-		echo ( 'site' === rls_page_css() ? rls_tpl( '_viewer' ) : '<div class="toast" role="status"></div>' ) . '<div class="mbook" data-mbook>' . ( rls_dn_bar() ? rls_dn_bar() : ( is_singular( RLS_ROOM ) ? '<span>' . esc_html( rls_plain( get_the_title() ) ) . '</span>' : '' ) . '<a class="btn solid" href="#book" data-book-link>' . ( is_singular( RLS_ROOM ) ? 'Book' : esc_html__( 'Book your stay', 'ratilanna-site' ) ) . '</a>' ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput
+		echo ( 'site' === rls_page_css() ? rls_tpl( '_viewer' ) : '<div class="toast" role="status"></div>' ) . '<div class="mbook" data-mbook>' . ( rls_dn_bar() . rls_spa_bar() ? rls_dn_bar() . rls_spa_bar() : ( is_singular( RLS_ROOM ) ? '<span>' . esc_html( rls_plain( get_the_title() ) ) . '</span>' : '' ) . '<a class="btn solid" href="#book" data-book-link>' . ( is_singular( RLS_ROOM ) ? 'Book' : esc_html__( 'Book your stay', 'ratilanna-site' ) ) . '</a>' ) . '</div>'; // phpcs:ignore WordPress.Security.EscapeOutput
 	}
 );
 

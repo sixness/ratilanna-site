@@ -1,0 +1,158 @@
+{
+ "page": {
+  "title": "Spa",
+  "slug": "lanna-spa-chiang-mai",
+  "excerpt": "Tok Sen massage, herbal therapies and The Rose of RatiLanna, in six private treatment rooms for two.",
+  "seo": [
+   "Lanna Spa in Chiang Mai | RatiLanna Spa",
+   "Discover a Lanna spa in Chiang Mai with Tok Sen massage, herbal therapies, The Rose of RatiLanna and six private double treatment rooms."
+  ]
+ },
+ "files": {
+  "spa/hero-room-2.jpg": {
+   "f": "ratilanna-spa-hero-room.webp",
+   "alt": "A therapist setting down a bowl of fresh herbs in a candlelit treatment room, beneath a silver-toned panel of Lanna motifs",
+   "cap": ""
+  },
+  "spa/wisdom.jpg": {
+   "f": "ratilanna-spa-wisdom.webp",
+   "alt": "A host in a silver headdress carries herbal compress balls and fresh ginger past a carved Lanna panel",
+   "cap": ""
+  },
+  "spa/ritual-foot-bath-2.jpg": {
+   "f": "ratilanna-spa-ritual-foot-bath.webp",
+   "alt": "Feet resting in a lacquered bowl of warm water with kaffir lime, ginger, leaves and yellow petals",
+   "cap": ""
+  },
+  "spa/ritual-roselle-scrub-2.jpg": {
+   "f": "ratilanna-spa-ritual-roselle-scrub.webp",
+   "alt": "A guest resting with eyes closed, pink rose scrub along one shoulder, beside a bowl of scrub, a cup of dark roselle and red rose petals",
+   "cap": ""
+  },
+  "spa/warm-oil-massage.jpg": {
+   "f": "ratilanna-spa-warm-oil-massage.webp",
+   "alt": "A therapist smooths oil over a guest’s shoulder, an orchid in the guest’s hair and a tray with oil, a fern leaf and an orchid alongside",
+   "cap": ""
+  },
+  "spa/tok-sen-2.jpg": {
+   "f": "ratilanna-spa-tok-sen.webp",
+   "alt": "A therapist taps a wooden wedge with a dark wooden mallet along a guest’s back during a Tok Sen massage",
+   "cap": ""
+  },
+  "spa/bamboo-massage-2.jpg": {
+   "f": "ratilanna-spa-bamboo-massage.webp",
+   "alt": "A therapist rolling a length of bamboo across a guest’s back, with orchids and rolled towels alongside",
+   "cap": ""
+  },
+  "spa/compress-massage-2.jpg": {
+   "f": "ratilanna-spa-compress-massage.webp",
+   "alt": "A therapist pressing two warm herbal compresses along a guest’s back",
+   "cap": ""
+  },
+  "spa/massage-2.jpg": {
+   "f": "ratilanna-spa-massage.webp",
+   "alt": "Two hands working warm oil across a guest’s shoulders",
+   "cap": ""
+  },
+  "spa/facial.jpg": {
+   "f": "ratilanna-spa-facial.webp",
+   "alt": "Honeycomb, dried jasmine, aloe and a pale herbal paste in dark bowls, a fern leaf above",
+   "cap": ""
+  },
+  "spa/facial-crystal-wands.jpg": {
+   "f": "ratilanna-spa-facial-crystal-wands.webp",
+   "alt": "Two rock crystal wands resting on a blue and white bowl of polished stones, with creams, salt and a facial brush on a green leaf",
+   "cap": ""
+  },
+  "spa/experience-room-2.jpg": {
+   "f": "ratilanna-spa-experience-room.webp",
+   "alt": "A candlelit treatment room with a silver mirror, and a bath filled with red rose petals beside a patterned silver panel",
+   "cap": ""
+  },
+  "spa/menu/01.webp": {
+   "f": "ratilanna-spa-menu-page-01.webp",
+   "alt": "Spa Menu, page 1: Cover",
+   "cap": ""
+  },
+  "spa/menu/02.webp": {
+   "f": "ratilanna-spa-menu-page-02.webp",
+   "alt": "Spa Menu, page 2: Oil poured into dark bowls, with rice and black sesame",
+   "cap": ""
+  },
+  "spa/menu/03.webp": {
+   "f": "ratilanna-spa-menu-page-03.webp",
+   "alt": "Spa Menu, page 3: Welcome to RatiLanna Spa",
+   "cap": ""
+  },
+  "spa/menu/04.webp": {
+   "f": "ratilanna-spa-menu-page-04.webp",
+   "alt": "Spa Menu, page 4: RatiLanna etiquette: arrival, bookings, cancellations and health conditions",
+   "cap": ""
+  },
+  "spa/menu/05.webp": {
+   "f": "ratilanna-spa-menu-page-05.webp",
+   "alt": "Spa Menu, page 5: Signature: The Rose of RatiLanna",
+   "cap": ""
+  },
+  "spa/menu/06.webp": {
+   "f": "ratilanna-spa-menu-page-06.webp",
+   "alt": "Spa Menu, page 6: RatiLanna Spa Rituals",
+   "cap": ""
+  },
+  "spa/menu/07.webp": {
+   "f": "ratilanna-spa-menu-page-07.webp",
+   "alt": "Spa Menu, page 7: RatiLanna Spa Rituals, continued",
+   "cap": ""
+  },
+  "spa/menu/08.webp": {
+   "f": "ratilanna-spa-menu-page-08.webp",
+   "alt": "Spa Menu, page 8: Massage Therapies",
+   "cap": ""
+  },
+  "spa/menu/09.webp": {
+   "f": "ratilanna-spa-menu-page-09.webp",
+   "alt": "Spa Menu, page 9: Massage oil and amethyst",
+   "cap": ""
+  },
+  "spa/menu/10.webp": {
+   "f": "ratilanna-spa-menu-page-10.webp",
+   "alt": "Spa Menu, page 10: Massage Therapies, continued",
+   "cap": ""
+  },
+  "spa/menu/11.webp": {
+   "f": "ratilanna-spa-menu-page-11.webp",
+   "alt": "Spa Menu, page 11: Lanna Heritage Body Scrubs",
+   "cap": ""
+  },
+  "spa/menu/12.webp": {
+   "f": "ratilanna-spa-menu-page-12.webp",
+   "alt": "Spa Menu, page 12: Body Wraps",
+   "cap": ""
+  },
+  "spa/menu/13.webp": {
+   "f": "ratilanna-spa-menu-page-13.webp",
+   "alt": "Spa Menu, page 13: RatiLanna Facial Treatments",
+   "cap": ""
+  },
+  "spa/menu/14.webp": {
+   "f": "ratilanna-spa-menu-page-14.webp",
+   "alt": "Spa Menu, page 14: Hydro Healing: baths and herbal steam",
+   "cap": ""
+  },
+  "spa/menu/15.webp": {
+   "f": "ratilanna-spa-menu-page-15.webp",
+   "alt": "Spa Menu, page 15: Massage bed with orchids and candles",
+   "cap": ""
+  },
+  "spa/menu/16.webp": {
+   "f": "ratilanna-spa-menu-page-16.webp",
+   "alt": "Spa Menu, page 16: Back cover",
+   "cap": ""
+  },
+  "spa/RatiLanna-Spa-Menu.pdf": {
+   "f": "ratilanna-spa-menu.pdf",
+   "alt": "",
+   "cap": ""
+  }
+ }
+}

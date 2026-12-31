@@ -85,6 +85,9 @@ function rls_setup_step( $step, $force ) {
 	if ( 'dining' === $step ) {
 		return rls_dn_setup();
 	}
+	if ( 'spa' === $step ) {
+		return rls_spa_setup();
+	}
 	if ( 'posts' === $step ) {
 		return rls_seed_posts();
 	}
@@ -270,6 +273,8 @@ function rls_sec( $name ) {
 			foreach ( $s[ $k ] as $i => $r ) {
 				$s[ $k ][ $i ]['_id'] = rls_id( $name . $k . $i );
 			}
+		} elseif ( 'file' === $c['t'] ) {
+			$s[ $k ] = rls_media( $c['d'] );
 		} elseif ( 'img' === $c['t'] ) {
 			$s[ $k ]            = rls_media( $c['d'] );
 			$s[ $k . '_style' ] = isset( $c['pos'] ) ? $c['pos'] : '';

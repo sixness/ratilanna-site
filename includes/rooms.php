@@ -361,7 +361,7 @@ function rls_page_css() {
 	}
 	$id  = is_singular() ? (int) get_queried_object_id() : 0;
 	$ids = (array) get_option( 'rls_ids', array() );
-	foreach ( array( 'room' => 'rdhero', 'rooms' => 'rmlist', 'experiences' => 'xphotel', 'dining' => 'dntab', 'restaurant' => 'ddhero' ) as $k => $w ) { // the templates themselves, in the editor
+	foreach ( array( 'room' => 'rdhero', 'rooms' => 'rmlist', 'experiences' => 'xphotel', 'dining' => 'dntab', 'spa' => 'spawis', 'restaurant' => 'ddhero' ) as $k => $w ) { // the templates themselves, in the editor
 		if ( $id && ( ( ! empty( $ids[ $k ] ) && $id === (int) $ids[ $k ] ) || false !== strpos( wp_json_encode( get_post_meta( $id, '_elementor_data', true ) ), 'rls-' . $w ) ) ) {
 			return 'restaurant' === $k ? 'dining' : $k;
 		}
@@ -372,7 +372,7 @@ function rls_page_css() {
 /* Setup, step "rooms" -------------------------------------------------------- */
 /** Address of a photo of the rooms pages: they are kept in the GitHub repository, not in the plugin's zip. */
 function rls_room_seed( $src ) {
-	$f = rls_json( 'seed/rooms.json' )['files'] + rls_json( 'seed/experiences.json' )['files'] + rls_json( 'seed/dining.json' )['files'];
+	$f = rls_json( 'seed/rooms.json' )['files'] + rls_json( 'seed/experiences.json' )['files'] + rls_json( 'seed/dining.json' )['files'] + rls_json( 'seed/spa.json' )['files'];
 	return isset( $f[ $src ] ) ? 'https://raw.githubusercontent.com/' . RLS_REPO . '/main/media/' . $f[ $src ]['f'] : '';
 }
 function rls_rooms_media() {
@@ -408,12 +408,16 @@ function rls_repo_media( $files ) {
 		if ( ! empty( $up['error'] ) ) {
 			return new WP_Error( 'rls_media', $x['f'] . ': ' . $up['error'], array( 'status' => 500 ) );
 		}
-		$id = wp_insert_attachment( array( 'post_mime_type' => 'image/webp', 'post_title' => ucfirst( str_replace( '-', ' ', pathinfo( $x['f'], PATHINFO_FILENAME ) ) ), 'post_excerpt' => $x['cap'], 'post_status' => 'inherit' ), $up['file'], 0, true );
+		$pdf = '.pdf' === substr( $x['f'], -4 );
+		$id  = wp_insert_attachment( array( 'post_mime_type' => $pdf ? 'application/pdf' : 'image/webp', 'post_title' => ucfirst( str_replace( '-', ' ', pathinfo( $x['f'], PATHINFO_FILENAME ) ) ), 'post_excerpt' => $x['cap'], 'post_status' => 'inherit' ), $up['file'], 0, true );
 		if ( is_wp_error( $id ) ) {
 			return $id;
 		}
 		$map[ $src ] = $id;
 		update_option( 'rls_media', $map, false ); // before the sizes are made, so a time-out leaves no double
+		if ( $pdf ) {
+			continue;
+		}
 		update_post_meta( $id, '_wp_attachment_image_alt', $x['alt'] );
 		wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $up['file'] ) );
 	}

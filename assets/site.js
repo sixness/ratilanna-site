@@ -231,7 +231,7 @@ const solo=me=>{closeAll();$$('dialog[open]').forEach(d=>{if(d!==me)d.close()});
   $$('.new-reservation-form .show').forEach(x=>{if(!me||!me.contains(x))x.classList.remove('show')});
   try{if($$('.elementor-popup-modal').some(x=>x.offsetWidth))Object.values(elementorFrontend.documentsManager.documents).forEach(d=>{const m=d.getModal&&d.getModal();if(m&&m.isVisible())m.hide()})}catch(e){}};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open]'))solo(null)},true);
-if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl-mp')$$('dialog#mp[open],dialog#bk[open],dialog#table[open]').forEach(d=>d.close())});
+if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl-mp')$$('dialog#mp[open],dialog#bk[open],dialog#table[open],dialog#treat[open],dialog#spamenu[open]').forEach(d=>d.close())});
 /* Book Now: the Travelanium form (class rl-bkform) kept beside this widget in the footer template, shown inside the panel */
 /* ---------- rooms page: photographs of each room ---------- */
 $$('[data-gal]').forEach(el=>{
@@ -315,7 +315,7 @@ new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){$$('img',tr).
 addEventListener('resize',sync);addEventListener('load',sync);sync();
 });
 /* rows that slide only on narrow screens */
-$$('.pillars,.exps,.trio,.hil .wrap,.gtabs,.toc,.dl,.tabs nav').forEach(t=>pull(t));
+$$('.pillars,.exps,.trio,.hil .wrap,.gtabs,.toc,.dl,.tabs nav,.idx,.mjump').forEach(t=>pull(t));
 /*xp>*/
 /* ---------- Experiences: guide to the city ---------- */
 part('[data-mag]',mag=>{
@@ -436,26 +436,63 @@ part('[data-seasons]',s=>{const im=$$('.mask>img',s),dt=$$('[data-to]',s),HOLD=6
   document.addEventListener('visibilitychange',wait);reduce.addEventListener('change',wait);
   new IntersectionObserver(es=>{const v=es[es.length-1].isIntersecting;if(v!==seen){seen=v;wait()}},{threshold:.35}).observe(s)});
 /* ---------- table reservation panel ---------- */
-part('#table',tb=>{
-  const slot=$('[data-tbslot]',tb),box=$('.rl-tbform');document.body.append(tb);
-  if(document.body.classList.contains('elementor-editor-active'))return;
-  const form=box&&$('form',box),f=n=>form&&$('[name="form_fields['+n+']"]',form);let from=null,sent=false;
-  /* In-Room Dining has its own heading and asks for the room number */const wl=form&&$('.elementor-field-group-wish label',form),w0=wl&&wl.textContent,kind=()=>{const p=f('place'),r=!!p&&p.value==='In-Room Dining';$$('[data-tbh]',tb).forEach(h=>h.hidden=(h.dataset.tbh==='room')!==r);if(wl)wl.textContent=r&&slot.dataset.wish||w0};
+const reserve=(tb,box,link,pre,what)=>{
+  const slot=$('[data-tbslot]',tb),edit=document.body.classList.contains('elementor-editor-active');document.body.append(tb);if(edit)return;
+  const form=box&&$('form',box),f=n=>form&&$('[name="form_fields['+pre+n+']"]',form);let from=null,sent=false;
+  /* In-Room Dining has its own heading and asks for the room number */const wl=form&&$('.elementor-field-group-wish label',form),w0=wl&&wl.textContent,kind=()=>{const p=f(what),r=!!p&&p.value==='In-Room Dining';$$('[data-tbh]',tb).forEach(h=>h.hidden=(h.dataset.tbh==='room')!==r);if(wl)wl.textContent=r&&slot.dataset.wish||w0};
   if(form)form.addEventListener('change',kind);
   const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-  const ready=()=>{const d=f('day'),n=new Date();if(!d)return;d.min=iso(n);if(!d.value||d.value<d.min){n.setDate(n.getDate()+1);d.value=iso(n)}};
-  document.addEventListener('click',e=>{const b=e.target.closest('a[href="#table"]');if(!b)return;e.preventDefault();if(tb.open)return;
-    const m=b.closest('#menu');solo(tb);from=m?$$('.hd [data-open=menu]').find(x=>x.offsetWidth):b;
+  const ready=()=>{const d=f('day'),n=new Date();if(!d)return;d.min=iso(n);if(!d.value||d.value<d.min){n.setDate(n.getDate()+1);d.value=iso(n)}
+    /* the spa's opening hours, as written on its page */const o=pre&&$('.visit[data-from]'),t=f('time');if(o&&t){t.min=o.dataset.from;t.max=o.dataset.to}};
+  const open=(b,name,key)=>{if(tb.open)return;const m=b&&b.closest('#menu');solo(tb);from=m?$$('.hd [data-open=menu]').find(x=>x.offsetWidth):b;
     /* moved on first use, once Elementor has set the form up */if(box&&!slot.contains(box))slot.append(box);
     if(sent){sent=false;$$('.elementor-message',form).forEach(x=>x.remove());tb.classList.remove('sent')}
-    ready();const p=f('place'),o=p&&[...p.options].find(o=>o.value===b.dataset.table);if(o)p.value=o.value;kind();
-    tb.showModal();tb.scrollTop=0;$('[data-tbx]',tb).focus({preventScroll:true,focusVisible:e.detail===0})});
+    ready();const p=f(what),o=p&&[...p.options].find(o=>o.value===name);if(o)p.value=o.value;kind();
+    tb.showModal();tb.scrollTop=0;$('[data-tbx]',tb).focus({preventScroll:true,focusVisible:key})};
+  document.addEventListener('click',e=>{const b=e.target.closest('a[href="'+link+'"]');if(b){e.preventDefault();open(b,b.dataset.table||b.dataset.at,e.detail===0)}});
   tb.addEventListener('click',e=>{e.stopPropagation();if(e.target===tb||e.target.closest('[data-tbx]'))tb.close()});
   tb.addEventListener('close',()=>{if(from&&!$('dialog[open]'))from.focus({preventScroll:true,focusVisible:false})});
   /* Elementor refuses a phone number with spaces in it */if(form)form.addEventListener('submit',()=>{const t=f('phone');if(t)t.value=t.value.replace(/[^\d()#&+*=.-]/g,'')},true);
   if(window.jQuery)jQuery(document).on('submit_success',e=>{if(form!==e.target)return;sent=true;tb.classList.add('sent');setTimeout(()=>{ready();const m=$('.elementor-message',form);if(m)m.scrollIntoView({block:'center'})},80)});
-});
+  /* a link from another page: …/#treatment=Ancient Bamboo Massage */if(pre&&location.hash.split('=')[0]===link)open(null,decodeURIComponent(location.hash.split('=')[1]||''),false);
+};
+part('#table',tb=>reserve(tb,$('.rl-tbform:not(.rl-spform)'),'#table','','place'));
+part('#treat',tb=>reserve(tb,$('.rl-spform'),'#treatment','sp_','treatment'));
 /*<dn*/
+/*sp>*/
+/* ---------- spa page: The Rose of RatiLanna in parts, and the Spa Menu to read ---------- */
+part('[data-show]',sh=>{
+  const tb=$$('[role=tab]',sh),pn=$$('[role=tabpanel]',sh),pc=$$('.pics img',sh),box=$('.pics',sh);let i=0;if(!tb.length)return;
+  pc.forEach(p=>p.loading='eager');
+  const go=(n,focus)=>{i=(n+tb.length)%tb.length;tb.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});pn.forEach((p,k)=>p.classList.toggle('on',k===i));pc.forEach((p,k)=>{p.classList.toggle('on',k===i);k===i?p.removeAttribute('aria-hidden'):p.setAttribute('aria-hidden','true')});if(focus)tb[i].focus({preventScroll:true})};
+  tb.forEach((t,k)=>{t.addEventListener('click',()=>go(k));t.addEventListener('keydown',e=>{const d={ArrowRight:i+1,ArrowDown:i+1,ArrowLeft:i-1,ArrowUp:i-1,Home:0,End:tb.length-1}[e.key];if(d===undefined)return;e.preventDefault();go(d,true)})});
+  swipe(box,d=>go(clamp(i+d,0,tb.length-1)));go(0);
+});
+part('#spamenu',d=>{
+  document.body.append(d);
+  const view=$('.mview',d),pages=$$('.mpages img',d),out=$('output',d),less=$('[data-z="-1"]',d),more=$('[data-z="1"]',d),row=$('.mjump',d),jumps=$$('[data-pg]',d),STEP=[1,1.5,2,2.75];let z=0,from=null,raf=0;
+  if(!pages.length)return;
+  const zoom=n=>{const cx=(view.scrollLeft+view.clientWidth/2)/view.scrollWidth,cy=(view.scrollTop+view.clientHeight/2)/view.scrollHeight;
+    z=clamp(n,0,STEP.length-1);d.style.setProperty('--z',STEP[z]);d.classList.toggle('big',z>0);out.textContent=Math.round(STEP[z]*100)+'%';less.disabled=!z;more.disabled=z===STEP.length-1;
+    view.scrollTo(cx*view.scrollWidth-view.clientWidth/2,cy*view.scrollHeight-view.clientHeight/2)};
+  const top=p=>pages[p-1].getBoundingClientRect().top-view.getBoundingClientRect().top+view.scrollTop;
+  const to=p=>view.scrollTo({top:Math.max(0,top(clamp(p||1,1,pages.length))-12),behavior:'instant'});
+  const mark=()=>{const y=view.scrollTop+view.clientHeight*.4;let c=null;jumps.forEach(j=>{if(top(+j.dataset.pg)<=y)c=j});jumps.forEach(j=>{if((j===c)===(j.getAttribute('aria-current')==='true'))return;j.setAttribute('aria-current',j===c);if(j===c)row.scrollTo({left:j.offsetLeft-row.offsetLeft-(row.clientWidth-j.offsetWidth)/2,behavior:smooth()})})};
+  less.addEventListener('click',()=>zoom(z-1));more.addEventListener('click',()=>zoom(z+1));
+  jumps.forEach(j=>j.addEventListener('click',()=>to(+j.dataset.pg)));
+  view.addEventListener('scroll',()=>{raf=raf||requestAnimationFrame(()=>{raf=0;mark()})},{passive:true});
+  /* the mouse can hold a page and move it, as a finger does */
+  let x=null,y=0,l=0,t=0;view.addEventListener('dragstart',e=>e.preventDefault());
+  view.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button||e.offsetX>view.clientWidth)return;x=e.clientX;y=e.clientY;l=view.scrollLeft;t=view.scrollTop});
+  addEventListener('pointermove',e=>{if(x===null)return;view.classList.add('hold');view.scrollLeft=l-(e.clientX-x);view.scrollTop=t-(e.clientY-y)});
+  ['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>{x=null;view.classList.remove('hold')}));
+  const open=(b,p)=>{if(d.open)return;solo(d);from=b;d.showModal();zoom(0);to(p);mark();view.focus({preventScroll:true,focusVisible:false})};
+  document.addEventListener('click',e=>{const b=e.target.closest('a[href="#spamenu"]');if(b){e.preventDefault();open(b,+b.dataset.at)}});
+  d.addEventListener('click',e=>{e.stopPropagation();if(e.target.closest('[data-smx]'))d.close()});
+  d.addEventListener('close',()=>{if(from&&!$('dialog[open]'))from.focus({preventScroll:true,focusVisible:false})});
+  const h=/^#spamenu(?:=(\d+))?$/.exec(location.hash);if(h&&!document.body.classList.contains('elementor-editor-active'))open(null,+h[1]);
+});
+/*<sp*/
 part('#bk',bk=>{
   const slot=$('[data-bkslot]',bk),box=$('.rl-bkform');let from=null;
   /* the Why Book Direct block is the Member Privileges panel's own, so it is edited in one place */const why=$('#mp .mp-d');if(why)bk.append(why.cloneNode(true));

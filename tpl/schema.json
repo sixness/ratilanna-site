@@ -2565,5 +2565,649 @@
     "d": "Prefer to speak with us? <a href=\"tel:+6653999333\">+66 53 999 333</a>"
    }
   ]
+ },
+ "spahero": {
+  "title": "Spa: opening picture",
+  "c": [
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "spa/hero-room-2.jpg",
+    "pos": ""
+   },
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "RatiLanna Spa"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "A Lanna Spa<br><em>in Chiang Mai</em>"
+   }
+  ]
+ },
+ "spawis": {
+  "title": "Spa: philosophy",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Our Philosophy"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Rooted in <em class=\"nb\">Lanna Wisdom</em>"
+   },
+   {
+    "k": "lead",
+    "t": "area",
+    "l": "Opening text",
+    "d": "In Northern Thailand, the art of massage is shaped by generations of knowledge, the warmth of aromatic herbs and the quiet precision of skilled hands. At RatiLanna Spa, these traditions find expression in treatments that bring the scents, textures and rhythms of Lanna into a deeply personal experience."
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Set within our riverside spa resort in Chiang Mai, the interiors draw inspiration from Tai Lue, Tai Yai and other northern communities, reflected in richly patterned textiles, teak and traditional decorative details. Six treatment rooms designed for two, each with a private herbal steam facility and hydrotherapy Jacuzzi, offer a private setting in which to unwind."
+   },
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "spa/wisdom.jpg",
+    "pos": ""
+   }
+  ]
+ },
+ "sparose": {
+  "title": "Spa: signature ritual in parts",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Signature Treatment · 120 Minutes"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "The Rose of <em class=\"nb\">RatiLanna</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Inspired by Chiang Mai, the Rose of the North, our signature ritual celebrates the delicate fragrance <br class=\"lc\">of roses and the richness of local botanicals. Over two hours, three beautifully <br class=\"lc\">interwoven treatments take you from the warmth of a herbal foot bath to the delicate <br class=\"lc\">texture of a roselle and rose scrub, before a soothing massage with warm rose oil."
+   },
+   {
+    "k": "part",
+    "t": "text",
+    "l": "Word before the number",
+    "d": "Part"
+   },
+   {
+    "k": "list",
+    "t": "text",
+    "l": "Heading of the list",
+    "d": "In this ritual"
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Reserve This Ritual",
+    "url": "#treatment=The Rose of RatiLanna"
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Parts",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "line",
+      "t": "text",
+      "l": "Line under the name",
+      "d": ""
+     },
+     {
+      "k": "text",
+      "t": "area",
+      "l": "Text",
+      "d": ""
+     },
+     {
+      "k": "short",
+      "t": "text",
+      "l": "Line in the list",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "title": "Herbal Foot Bath",
+      "img": "spa/ritual-foot-bath-2.jpg",
+      "img_alt": "Feet resting in a lacquered bowl of warm water with kaffir lime, ginger, leaves and yellow petals",
+      "img_style": "object-position:50% 0%",
+      "line": "An Invitation to Unwind",
+      "text": "Immerse your feet in warm, herb-infused water as the fragrance of traditional botanicals gently awakens the senses, easing you into the ritual that follows.",
+      "short": "Warm water infused with aromatic herbs"
+     },
+     {
+      "title": "Roselle & Rose Body Scrub",
+      "img": "spa/ritual-roselle-scrub-2.jpg",
+      "img_alt": "A guest resting with eyes closed, pink rose scrub along one shoulder, beside a bowl of scrub, a cup of dark roselle and red rose petals",
+      "img_style": "object-position:50% 0%",
+      "line": "A Delicate Floral Touch",
+      "text": "Roselle and rose come together in a fragrant body scrub, gently worked over the skin by hand. Rose petals add a delicate floral touch to the experience, leaving the skin feeling soft and smooth.",
+      "short": "A fragrant roselle and rose exfoliation"
+     },
+     {
+      "title": "Warm Rose Oil Massage",
+      "img": "spa/warm-oil-massage.jpg",
+      "img_alt": "A therapist smooths oil over a guest’s shoulder, an orchid in the guest’s hair and a tray with oil, a fern leaf and an orchid alongside",
+      "img_style": "object-position:62% 50%",
+      "line": "The lingering fragrance of roses",
+      "text": "Warm aromatic rose oil is massaged over the body in flowing movements. The soft floral scent lingers as the final moments of this two-hour ritual unfold.",
+      "short": "Flowing massage with warm aromatic rose oil"
+     }
+    ]
+   }
+  ]
+ },
+ "spaheal": {
+  "title": "Spa: treatments",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The Wisdom of Traditional Therapies"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "The Art of Healing<br><em>at RatiLanna Spa</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Passed down through generations, the healing traditions of Northern Thailand draw upon the natural qualities of wood, bamboo and aromatic herbs. Discover three distinctive treatments, each reflecting the knowledge and skill of our therapists."
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Treatments",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "line",
+      "t": "text",
+      "l": "Line under the name",
+      "d": ""
+     },
+     {
+      "k": "text",
+      "t": "area",
+      "l": "Text",
+      "d": ""
+     },
+     {
+      "k": "btn",
+      "t": "link",
+      "l": "Button",
+      "d": "",
+      "url": ""
+     }
+    ],
+    "d": [
+     {
+      "title": "Tok Sen",
+      "img": "spa/tok-sen-2.jpg",
+      "img_alt": "A therapist taps a wooden wedge with a dark wooden mallet along a guest’s back during a Tok Sen massage",
+      "img_style": "object-position:55% 50%",
+      "line": "Lanna Exotic Massage",
+      "text": "Listen to the gentle, rhythmic tapping of a traditional tamarind-wood tool against the body, a technique passed down through generations in Northern Thailand. This distinctive Tok Sen massage is followed by soothing strokes using our specially blended herbal oil, bringing together two expressions of Lanna’s therapeutic heritage.",
+      "btn": "Reserve",
+      "btn_url": "#treatment=Lanna Exotic Massage (Tok Sen)"
+     },
+     {
+      "title": "Ancient Bamboo Massage",
+      "img": "spa/bamboo-massage-2.jpg",
+      "img_alt": "A therapist rolling a length of bamboo across a guest’s back, with orchids and rolled towels alongside",
+      "img_style": "object-position:58% 50%",
+      "line": "The Art of Bamboo and Oil",
+      "text": "Smooth bamboo stalks become an extension of the therapist’s hands, rolling and pressing across the body in combination with aromatic oil treatments. A distinctly tactile experience for guests who prefer a firmer, deeper touch.",
+      "btn": "Reserve",
+      "btn_url": "#treatment=Ancient Bamboo Massage"
+     },
+     {
+      "title": "Thai Herbal Compress Massage",
+      "img": "spa/compress-massage-2.jpg",
+      "img_alt": "A therapist pressing two warm herbal compresses along a guest’s back",
+      "img_style": "object-position:50% 0%",
+      "line": "Luk Prakhob",
+      "text": "A traditional Thai therapy is paired with the warmth of steamed herbal compresses. As the bundles are gently pressed against the body, their aromatic fragrance and comforting heat reveal the enduring appeal of Thailand’s herbal traditions.",
+      "btn": "Reserve",
+      "btn_url": "#treatment=Thai Herbal Compress Massage"
+     }
+    ]
+   }
+  ]
+ },
+ "spadisc": {
+  "title": "Spa: treatment collections",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The Collection"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Discover<br><em>Our Treatments</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Whether you are drawn to the rhythm of a traditional massage, the fragrance of northern botanicals or the pleasure of several treatments combined, discover a collection of experiences designed around your own preference. Explore our Spa Menu for available treatments, durations and prices."
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Collections",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "text",
+      "t": "area",
+      "l": "Text",
+      "d": ""
+     },
+     {
+      "k": "list",
+      "t": "area",
+      "l": "Treatments (one per line)",
+      "d": ""
+     },
+     {
+      "k": "btn",
+      "t": "link",
+      "l": "Link",
+      "d": "",
+      "url": ""
+     }
+    ],
+    "d": [
+     {
+      "title": "Massage Therapies",
+      "img": "spa/massage-2.jpg",
+      "img_alt": "Two hands working warm oil across a guest’s shoulders",
+      "img_style": "",
+      "text": "From gentle aromatic oils to the pressure and stretching of Thai massage, discover a treatment that suits your preferred touch.",
+      "list": "Crystal Oil Massage\nLanna Pottali\nTraditional Thai Massage\nBack Massage\nFoot Massage",
+      "btn": "View in Spa Menu",
+      "btn_url": "#spamenu=8"
+     },
+     {
+      "title": "Body Treatments",
+      "img": "spa/facial.jpg",
+      "img_alt": "Honeycomb, dried jasmine, aloe and a pale herbal paste in dark bowls, a fern leaf above",
+      "img_style": "object-position:50% 80%",
+      "text": "Discover the textures, scents and warmth of Northern Thai ingredients in freshly prepared body scrubs, nourishing wraps, aromatic baths and herbal steam.",
+      "list": "Lanna Heritage Body Scrubs\nRoselle Mud Wrap\nAloe Vera Gel Wrap\nLanna Herbal Steam\nMineral & Aromatic Bath\nHimalayan Crystal Salt Bath with Fresh Herbs",
+      "btn": "View in Spa Menu",
+      "btn_url": "#spamenu=11"
+     },
+     {
+      "title": "Facial Treatments",
+      "img": "spa/facial-crystal-wands.jpg",
+      "img_alt": "Two rock crystal wands resting on a blue and white bowl of polished stones, with creams, salt and a facial brush on a green leaf",
+      "img_style": "",
+      "text": "Discover thoughtfully prepared facials, from aromatic Thai botanicals and gentle cleansing to the distinctive touch of rock crystal wands.",
+      "list": "Herbal Zest Facial\nDeep Balancing Facial by Jurlique\nCrystal Luxe Contour by Jurlique",
+      "btn": "View in Spa Menu",
+      "btn_url": "#spamenu=13"
+     },
+     {
+      "title": "Spa Journeys",
+      "img": "spa/experience-room-2.jpg",
+      "img_alt": "A candlelit treatment room with a silver mirror, and a bath filled with red rose petals beside a patterned silver panel",
+      "img_style": "object-position:86.5% 50%",
+      "text": "Allow yourself more time to savour the experience. Our curated combinations of baths, scrubs, massage and selected facial treatments bring complementary sensations together in a single spa journey.",
+      "list": "RatiLanna Crystal Radiance\nRatiLanna Sacred Skin\nChiang Mai Rosy Goodbye\nSleep Karma",
+      "btn": "View in Spa Menu",
+      "btn_url": "#spamenu=6"
+     }
+    ]
+   }
+  ]
+ },
+ "spafaq": {
+  "title": "Spa: questions",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Frequently <em>Asked<br> Questions</em>"
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Questions",
+    "f": [
+     {
+      "k": "q",
+      "t": "text",
+      "l": "Question",
+      "d": ""
+     },
+     {
+      "k": "a",
+      "t": "area",
+      "l": "Answer",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "q": "What are the opening hours of RatiLanna Spa?",
+      "a": "RatiLanna Spa is open daily from 10:00 am to 10:00 pm."
+     },
+     {
+      "q": "Which treatments reflect Lanna spa traditions?",
+      "a": "The Lanna Exotic Massage features the traditional Tok Sen technique with herbal oil, while the Ancient Bamboo Massage and Thai Herbal Compress Massage offer further ways to experience Northern Thai spa therapies. The Rose of RatiLanna is our two-hour signature ritual."
+     },
+     {
+      "q": "Does RatiLanna Spa have private treatment rooms for couples?",
+      "a": "Yes. The spa has six double treatment rooms, each with its own private herbal steam facility and hydrotherapy Jacuzzi."
+     },
+     {
+      "q": "Do I need to book in advance?",
+      "a": "Advance reservation is recommended to secure your preferred treatment and time. Please check the Spa Menu or contact our team for arrival guidance and applicable cancellation terms."
+     },
+     {
+      "q": "Can I visit the spa without staying at the resort?",
+      "a": "For visits without a room reservation, please contact our spa team in advance to confirm availability and arrange your visit."
+     }
+    ]
+   }
+  ]
+ },
+ "spaexp": {
+  "title": "Spa: plan your visit",
+  "c": [
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "spa/experience-room-2.jpg",
+    "pos": ""
+   },
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Plan Your Visit"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Your <em>Spa Experience</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Set aside a moment of your stay to discover the scents, textures and traditions of Lanna. Our therapists will help you choose a treatment suited to your preferences. We recommend reserving in advance and sharing any health conditions, allergies or injuries with the spa team when making your request."
+   }
+  ]
+ },
+ "spavisit": {
+  "title": "Spa: opening hours and contact",
+  "c": [
+   {
+    "k": "hours_l",
+    "t": "text",
+    "l": "Opening hours: label",
+    "d": "Open daily,"
+   },
+   {
+    "k": "hours",
+    "t": "text",
+    "l": "Opening hours (e.g. 10:00 – 22:00; the reservation form and search engines use them too)",
+    "d": "10:00 – 22:00"
+   },
+   {
+    "k": "phone_l",
+    "t": "text",
+    "l": "Telephone: label",
+    "d": "Telephone:"
+   },
+   {
+    "k": "phone",
+    "t": "text",
+    "l": "Telephone",
+    "d": "+66 (0) 53 999 333"
+   },
+   {
+    "k": "mail_l",
+    "t": "text",
+    "l": "Email: label",
+    "d": "Email:"
+   },
+   {
+    "k": "mail",
+    "t": "text",
+    "l": "Email",
+    "d": "spa@ratilannachiangmai.com"
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Request a Reservation",
+    "url": "#treatment"
+   },
+   {
+    "k": "link",
+    "t": "link",
+    "l": "Link",
+    "d": "View Spa Menu",
+    "url": "#spamenu"
+   }
+  ]
+ },
+ "spapanel": {
+  "title": "Spa: reservation panel",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "RatiLanna Spa"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Reserve <em>Your Treatment</em>"
+   },
+   {
+    "k": "note",
+    "t": "text",
+    "l": "Line at the bottom",
+    "d": "Prefer to speak with us? <a href=\"tel:+6653999333\">+66 53 999 333</a>"
+   }
+  ]
+ },
+ "spamenu": {
+  "title": "Spa: menu to read",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Spa Menu"
+   },
+   {
+    "k": "pdf",
+    "t": "file",
+    "l": "Menu as a PDF",
+    "d": "spa/RatiLanna-Spa-Menu.pdf"
+   },
+   {
+    "k": "pdf_t",
+    "t": "text",
+    "l": "Download link",
+    "d": "Download PDF"
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Pages",
+    "f": [
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Page (picture)"
+     },
+     {
+      "k": "label",
+      "t": "text",
+      "l": "Chapter that starts here (optional)",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "label": "",
+      "img": "spa/menu/01.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/02.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/03.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Etiquette",
+      "img": "spa/menu/04.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Signature",
+      "img": "spa/menu/05.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Spa Rituals",
+      "img": "spa/menu/06.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/07.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Massage",
+      "img": "spa/menu/08.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/09.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/10.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Body",
+      "img": "spa/menu/11.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/12.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Facial",
+      "img": "spa/menu/13.webp",
+      "img_style": ""
+     },
+     {
+      "label": "Hydro Healing",
+      "img": "spa/menu/14.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/15.webp",
+      "img_style": ""
+     },
+     {
+      "label": "",
+      "img": "spa/menu/16.webp",
+      "img_style": ""
+     }
+    ]
+   }
+  ]
  }
 }

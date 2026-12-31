@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.0 — 2026-12-31
+- Spa page: opening picture, philosophy, The Rose of RatiLanna in three parts (tabs and swipe), treatments, collections, questions, plan your visit, opening hours and contact. Setup step "spa" makes the page once and links the menus, Home and the experience to it.
+- Spa reservation panel with its own Elementor form; every Reserve button chooses its treatment. Links from other pages work too: "#treatment=Ancient Bamboo Massage".
+- Spa Menu to read inside the site: chapters, zoom, download as a PDF. "#spamenu=8" opens it at page 8.
+- Structured data for the spa (DaySpa), with the opening hours typed on the page.
+
 ## 1.9.5 — 2026-12-31
 
 - The floating arrow is a plain 2px line, on the opening picture and Seasonal Indulgences.

@@ -1459,25 +1459,25 @@ html body .rl-mpform button[type=submit]:not(#x):is(:hover,:focus-visible){backg
 .rlm-l li.open>.rlm-s{visibility:inherit}
 
 /* table reservation panel */
-dialog#table{position:fixed;inset:0 0 0 auto;width:min(480px,100%);height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:28px clamp(22px,4vw,44px) 40px;border:0;overflow:hidden auto;overscroll-behavior:contain;background:#fff;color:var(--ink);font:300 16px/1.4 var(--f-body);text-align:left;outline:0;transform:translateX(102%);transition:transform .75s cubic-bezier(.4,0,.2,1),display .75s allow-discrete,overlay .75s allow-discrete}
-dialog#table[open]{transform:none;transition:transform .95s var(--ease-out),display .95s allow-discrete,overlay .95s allow-discrete}
-@starting-style{dialog#table[open]{transform:translateX(102%)}}
-dialog#table::backdrop{background:rgba(40,40,39,.5);opacity:0;transition:opacity .7s var(--ease),display .7s allow-discrete,overlay .7s allow-discrete}
-dialog#table[open]::backdrop{opacity:1}@starting-style{dialog#table[open]::backdrop{opacity:0}}
-@media(prefers-reduced-motion:reduce){dialog#table,dialog#table[open],dialog#table::backdrop{transition:none}}
-#table *{box-sizing:border-box}#table :is(h2,p){padding:0}
-#table .x{display:flex;justify-content:flex-end}
-#table .menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:400 14px/1.4 var(--f-body);text-transform:uppercase;outline:0;transition:color .4s}
-#table .menu-btn:is(:hover,:focus-visible){background:none;color:var(--gold)}
-#table .label.fl{display:flex;align-items:center;gap:10px;margin:0;font:400 12px/1.5 var(--f-body);letter-spacing:.24em;text-transform:uppercase;color:var(--grey-2)}#table .mark{width:20px;height:20px;flex:none;color:var(--gold);transform:none}
-#table h2{margin:14px 0 26px;font:400 clamp(36px,3.33vw,48px)/1.1 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink)}#table h2 em{font-style:italic;color:var(--gold)}
-#table .n{margin:20px 0 0;font-size:14px;color:var(--grey-2)}#table .n a{color:inherit}#table .n a:is(:hover,:focus-visible){color:var(--gold);outline:0}
-html:not(:has(.elementor-editor-active)) .rl-tbform:not(#table *){display:none}
+dialog:is(#table,#treat){position:fixed;inset:0 0 0 auto;width:min(480px,100%);height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:28px clamp(22px,4vw,44px) 40px;border:0;overflow:hidden auto;overscroll-behavior:contain;background:#fff;color:var(--ink);font:300 16px/1.4 var(--f-body);text-align:left;outline:0;transform:translateX(102%);transition:transform .75s cubic-bezier(.4,0,.2,1),display .75s allow-discrete,overlay .75s allow-discrete}
+dialog:is(#table,#treat)[open]{transform:none;transition:transform .95s var(--ease-out),display .95s allow-discrete,overlay .95s allow-discrete}
+@starting-style{dialog:is(#table,#treat)[open]{transform:translateX(102%)}}
+dialog:is(#table,#treat)::backdrop{background:rgba(40,40,39,.5);opacity:0;transition:opacity .7s var(--ease),display .7s allow-discrete,overlay .7s allow-discrete}
+dialog:is(#table,#treat)[open]::backdrop{opacity:1}@starting-style{dialog:is(#table,#treat)[open]::backdrop{opacity:0}}
+@media(prefers-reduced-motion:reduce){dialog:is(#table,#treat),dialog:is(#table,#treat)[open],dialog:is(#table,#treat)::backdrop{transition:none}}
+:is(#table,#treat) *{box-sizing:border-box}:is(#table,#treat) :is(h2,p){padding:0}
+:is(#table,#treat) .x{display:flex;justify-content:flex-end}
+:is(#table,#treat) .menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:400 14px/1.4 var(--f-body);text-transform:uppercase;outline:0;transition:color .4s}
+:is(#table,#treat) .menu-btn:is(:hover,:focus-visible){background:none;color:var(--gold)}
+:is(#table,#treat) .label.fl{display:flex;align-items:center;gap:10px;margin:0;font:400 12px/1.5 var(--f-body);letter-spacing:.24em;text-transform:uppercase;color:var(--grey-2)}:is(#table,#treat) .mark{width:20px;height:20px;flex:none;color:var(--gold);transform:none}
+:is(#table,#treat) h2{margin:14px 0 26px;font:400 clamp(36px,3.33vw,48px)/1.1 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink)}:is(#table,#treat) h2 em{font-style:italic;color:var(--gold)}
+:is(#table,#treat) .n{margin:20px 0 0;font-size:14px;color:var(--grey-2)}:is(#table,#treat) .n a{color:inherit}:is(#table,#treat) .n a:is(:hover,:focus-visible){color:var(--gold);outline:0}
+html:not(:has(.elementor-editor-active)) .rl-tbform:not(#table *,#treat *){display:none}
 .elementor-editor-active .rl-tbform{max-width:480px;margin:0 auto;padding:24px 44px;background:#fff}
-#table .rl-tbform{width:100%;margin:0}
+:is(#table,#treat) .rl-tbform{width:100%;margin:0}
 .rl-tbform.rl-tbform .elementor-form-fields-wrapper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;margin:0}
 .rl-tbform.rl-tbform .elementor-field-group{display:block;grid-column:1/-1;width:100%;max-width:none;margin:0;padding:14px 0;border-top:1px solid var(--line);transition:border-color .4s}
-.rl-tbform.rl-tbform :is(.elementor-field-group-day,.elementor-field-group-time,.elementor-field-group-mail,.elementor-field-group-phone){grid-column:auto}
+.rl-tbform.rl-tbform :is(.elementor-field-group-day,.elementor-field-group-time,.elementor-field-group-mail,.elementor-field-group-phone,.elementor-field-group-sp_day,.elementor-field-group-sp_time,.elementor-field-group-sp_mail,.elementor-field-group-sp_phone){grid-column:auto}
 .rl-tbform.rl-tbform .elementor-field-group>.elementor-field-label{display:block;margin:0;padding:0;font:400 12px/1.5 var(--f-body);letter-spacing:.24em;text-transform:uppercase;color:var(--grey-2)}
 .rl-tbform.rl-tbform .elementor-field-group>.elementor-field-label::after{content:none}
 @media(max-width:480px){.rl-tbform.rl-tbform .elementor-field-group>.elementor-field-label{letter-spacing:.14em}}
@@ -1503,4 +1503,4 @@ html:not(:has(.elementor-editor-active)) .rl-tbform:not(#table *){display:none}
 .rl-tbform.rl-tbform button[type=submit] :is(.elementor-button-content-wrapper,.elementor-button-text){font:inherit;letter-spacing:inherit;color:inherit}
 .rl-tbform .elementor-message{margin:14px 0 0;font:400 14px/1.4 var(--f-body);color:var(--red)}
 .rl-tbform .elementor-message-success{margin:6px 0 26px;font:300 18px/1.5 var(--f-sub);color:var(--ink)}
-#table.sent .rl-tbform .elementor-form-fields-wrapper{display:none}
+:is(#table,#treat).sent .rl-tbform .elementor-form-fields-wrapper{display:none}
