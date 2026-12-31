@@ -82,6 +82,9 @@ function rls_setup_step( $step, $force ) {
 	if ( 'experiences' === $step ) {
 		return rls_xp_setup();
 	}
+	if ( 'dining' === $step ) {
+		return rls_dn_setup();
+	}
 	if ( 'posts' === $step ) {
 		return rls_seed_posts();
 	}

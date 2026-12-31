@@ -39,7 +39,7 @@ document.addEventListener('click',e=>{
   if(tr){const all=[...tr.children],hit=all.findIndex(f=>{const r=f.getBoundingClientRect();return e.clientX>=r.left&&e.clientX<=r.right});
     galItems();if(hit>-1&&gal.length&&!e.target.closest('a'))lbOpen(hit%gal.length);return}
   const t=e.target.closest('button,a'); if(!t) return;
-  if(t.dataset.pending!==undefined){e.preventDefault();const n=t.dataset.pending;setTimeout(()=>later(n==='Thai'?'The Thai version is in preparation.':(n?n+': this':'This')+' page is in preparation.'),60);if(t.hasAttribute('data-close'))return;}
+  if(t.dataset.pending!==undefined){e.preventDefault();const n=t.dataset.pending;setTimeout(()=>later(n==='Menu'?'The menu is in preparation.':n==='Thai'?'The Thai version is in preparation.':(n?n+': this':'This')+' page is in preparation.'),60);if(t.hasAttribute('data-close'))return;}
   if(t.dataset.open){openOvl(t.dataset.open);return}
   if(t.hasAttribute('data-close')) closeAll();
   if((t.getAttribute('href')||'')==='#book'){const f=$('#book');e.preventDefault();if(api.book){api.book(t,e.detail===0);return}if(f)f.scrollIntoView({behavior:smooth(),block:'center'});else location.href=($('.rl-logo')||{}).href+'#book';return}
@@ -191,7 +191,7 @@ const solo=me=>{closeAll();$$('dialog[open]').forEach(d=>{if(d!==me)d.close()});
   $$('.new-reservation-form .show').forEach(x=>{if(!me||!me.contains(x))x.classList.remove('show')});
   try{if($$('.elementor-popup-modal').some(x=>x.offsetWidth))Object.values(elementorFrontend.documentsManager.documents).forEach(d=>{const m=d.getModal&&d.getModal();if(m&&m.isVisible())m.hide()})}catch(e){}};
 document.addEventListener('click',e=>{if(e.target.closest('[data-open]'))solo(null)},true);
-if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl-mp')$$('dialog#mp[open],dialog#bk[open]').forEach(d=>d.close())});
+if(window.jQuery)jQuery(document).on('elementor/popup/show',(e,id)=>{if(id!=='rl-mp')$$('dialog#mp[open],dialog#bk[open],dialog#table[open]').forEach(d=>d.close())});
 /* Book Now: the Travelanium form (class rl-bkform) kept beside this widget in the footer template, shown inside the panel */
 /* ---------- rooms page: photographs of each room ---------- */
 $$('[data-gal]').forEach(el=>{
@@ -365,6 +365,50 @@ part('[data-tabs]',tabs=>{
   addEventListener('hashchange',open);if(document.readyState==='complete')open();else addEventListener('load',open);
 });
 /*<xp*/
+/*dn>*/
+/* ---------- Dining: a row of cards that slides ---------- */
+$$('[data-car]').forEach(c=>{if(c.dataset.rlOn)return;c.dataset.rlOn=1;const tr=$('.ctr',c),it=[...tr.children],pv=$('[data-cprev]',c),nx=$('[data-cnext]',c);if(it.length<2){$('.cbar',c).hidden=true;return}
+  const step=()=>it[1].offsetLeft-it[0].offsetLeft,max=()=>tr.scrollWidth-tr.clientWidth;
+  const sync=()=>{c.style.setProperty('--p',Math.min(1,(tr.scrollLeft+tr.clientWidth)/tr.scrollWidth));pv.disabled=tr.scrollLeft<4;nx.disabled=tr.scrollLeft>=max()-4};
+  const go=d=>tr.scrollTo({left:Math.max(0,Math.min(max(),(Math.round(tr.scrollLeft/step())+d)*step())),behavior:reduce.matches?'auto':'smooth'});
+  pv.addEventListener('click',()=>go(-1));nx.addEventListener('click',()=>go(1));
+  tr.addEventListener('keydown',e=>{if(e.target===tr&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}});
+  let sx=null,sl=0;tr.addEventListener('dragstart',e=>e.preventDefault());
+  tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;sx=e.clientX;sl=tr.scrollLeft});
+  addEventListener('pointermove',e=>{if(sx===null)return;if(Math.abs(e.clientX-sx)>5)tr.classList.add('drag');tr.scrollLeft=sl-(e.clientX-sx)});
+  addEventListener('pointerup',()=>{if(sx===null)return;sx=null;setTimeout(()=>tr.classList.remove('drag'))});
+  tr.addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync()});
+/* full pictures in turn: they change by themselves while on screen, and rest under the pointer or keyboard focus */
+part('[data-seasons]',s=>{const im=$$('.mask>img',s),dt=$$('[data-to]',s),HOLD=6000;if(im.length<2)return;let n=0,t=0,seen=false,rest=false,x0=null;
+  s.style.setProperty('--hold',HOLD+'ms');
+  const wait=()=>{clearTimeout(t);s.classList.remove('play');if(!seen||rest||reduce.matches||document.hidden)return;void s.offsetWidth;s.classList.add('play');t=setTimeout(()=>to(n+1),HOLD)};
+  const to=i=>{n=(i+im.length)%im.length;im.forEach((e,k)=>{e.classList.toggle('on',k===n);k===n?e.removeAttribute('aria-hidden'):e.setAttribute('aria-hidden','true')});dt.forEach((b,k)=>k===n?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));wait()};
+  dt.forEach((b,k)=>b.addEventListener('click',()=>to(k)));
+  s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();to(n+(e.key==='ArrowRight'?1:-1))}});
+  const ctl=$$('.over,.bar',s),hold=v=>{if(rest!==v){rest=v;wait()}};
+  ctl.forEach(c=>{c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hold(true)});c.addEventListener('pointerleave',()=>{if(!$(':focus-visible',s))hold(false)})});
+  s.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))hold(true)});s.addEventListener('focusout',e=>{if(!s.contains(e.relatedTarget)&&!ctl.some(c=>c.matches(':hover')))hold(false)});
+  s.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});s.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>50)to(n+(d<0?1:-1))},{passive:true});
+  document.addEventListener('visibilitychange',wait);reduce.addEventListener('change',wait);
+  new IntersectionObserver(es=>{const v=es[es.length-1].isIntersecting;if(v!==seen){seen=v;wait()}},{threshold:.35}).observe(s)});
+/* ---------- table reservation panel ---------- */
+part('#table',tb=>{
+  const slot=$('[data-tbslot]',tb),box=$('.rl-tbform');document.body.append(tb);
+  if(document.body.classList.contains('elementor-editor-active'))return;
+  const form=box&&$('form',box),f=n=>form&&$('[name="form_fields['+n+']"]',form);let from=null,sent=false;
+  const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const ready=()=>{const d=f('day'),n=new Date();if(!d)return;d.min=iso(n);if(!d.value||d.value<d.min){n.setDate(n.getDate()+1);d.value=iso(n)}};
+  document.addEventListener('click',e=>{const b=e.target.closest('a[href="#table"]');if(!b)return;e.preventDefault();if(tb.open)return;
+    const m=b.closest('#menu');solo(tb);from=m?$$('.hd [data-open=menu]').find(x=>x.offsetWidth):b;
+    /* moved on first use, once Elementor has set the form up */if(box&&!slot.contains(box))slot.append(box);
+    if(sent){sent=false;$$('.elementor-message',form).forEach(x=>x.remove());tb.classList.remove('sent')}
+    ready();const p=f('place'),o=p&&[...p.options].find(o=>o.value===b.dataset.table);if(o)p.value=o.value;
+    tb.showModal();tb.scrollTop=0;$('[data-tbx]',tb).focus({preventScroll:true,focusVisible:e.detail===0})});
+  tb.addEventListener('click',e=>{e.stopPropagation();if(e.target===tb||e.target.closest('[data-tbx]'))tb.close()});
+  tb.addEventListener('close',()=>{if(from&&!$('dialog[open]'))from.focus({preventScroll:true,focusVisible:false})});
+  if(window.jQuery)jQuery(document).on('submit_success',e=>{if(form!==e.target)return;sent=true;tb.classList.add('sent');setTimeout(()=>{ready();const m=$('.elementor-message',form);if(m)m.scrollIntoView({block:'center'})},80)});
+});
+/*<dn*/
 part('#bk',bk=>{
   const slot=$('[data-bkslot]',bk),box=$('.rl-bkform');let from=null;
   /* the Why Book Direct block is the Member Privileges panel's own, so it is edited in one place */const why=$('#mp .mp-d');if(why)bk.append(why.cloneNode(true));

@@ -77,7 +77,7 @@ function rls_faq_schema( $items ) {
 add_filter(
 	'wpphi_faq_schema',
 	function ( $faq ) {
-		$u = is_post_type_archive( RLS_ROOM ) ? get_post_type_archive_link( RLS_ROOM ) : '';
+		$u = is_post_type_archive( array( RLS_ROOM, RLS_DN ) ) ? get_post_type_archive_link( get_query_var( 'post_type' ) ) : '';
 		if ( $u && is_array( $faq ) ) {
 			$faq['@id'] = $u . '#faq';
 		}

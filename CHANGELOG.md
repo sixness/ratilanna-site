@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 — 2026-12-31
+
+- Dining page (archive of the post type Dining) and a page for each restaurant. Every place to eat is a post with its own box of fields; one switch says whether it has a page of its own.
+- Reserve a Table panel on every page: an Elementor form in the footer. A link to #table opens it, #table=Afternoon Tea also chooses that line.
+- Restaurants are told to search engines with cuisine, opening hours and phone number.
+- Rooms page: keyboard focus is shown by colour again on every button.
+
 ## 1.8.2 — 2026-12-30
 
 - The same photo margins, now also where Elementor's own rule is stronger.

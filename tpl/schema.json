@@ -1959,5 +1959,599 @@
     "url": "#location"
    }
   ]
+ },
+ "dnhero": {
+  "title": "Dining: opening picture",
+  "c": [
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "dining/hero-mira-table.jpg",
+    "pos": ""
+   },
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Dining"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Riverside Dining<br>in Chiang Mai"
+   },
+   {
+    "k": "text",
+    "t": "text",
+    "l": "Line under the heading",
+    "d": "The Flavours of a Living Heritage"
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Reserve a Table",
+    "url": "#table"
+   }
+  ]
+ },
+ "dness": {
+  "title": "Dining: introduction",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Gastronomy Rooted in Culture"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "The Essence of <em>Lanna Gastronomy</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "In Northern Thailand, the pleasures of the table begin long before the first dish is served. Fresh herbs release their fragrance as they are pounded together, spices lend depth to slowly simmered curries, and a meal becomes a moment of gathering and sharing. At RatiLanna, these traditions find expression in riverside dining at Mira Restaurant and Malin Pavilion, from Northern Thai and international dishes to afternoon tea beside the Ping River."
+   },
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "dining/essence-khantoke.jpg",
+    "pos": "object-position:50% 34%"
+   }
+  ]
+ },
+ "dnland": {
+  "title": "Dining: the ingredients",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "The Ingredients"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Rooted in<br><em>the Land</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "The character of Northern Thai cuisine begins in the land itself, from fertile valleys and highland farms to the aromatic ingredients that give local dishes their distinctive flavour. Our appreciation for local produce and communities brings another layer of meaning to the dining experience at RatiLanna."
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Ingredients",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "text",
+      "t": "area",
+      "l": "Text",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "img": "dining/local-herbs.jpg",
+      "img_alt": "Lemongrass, ginger, turmeric, chillies, black rice, dried spice, mangoes and garden greens in clay bowls and woven trays, seen from above",
+      "img_style": "object-position:55% 50%",
+      "title": "Local<br> <em>Herbs</em>",
+      "text": "Fragrant lemongrass, turmeric and makrut lime are among the defining ingredients of northern cooking, lending warmth, brightness and depth to familiar flavours."
+     },
+     {
+      "img": "dining/greenhouse.jpg",
+      "img_alt": "Rows of green lettuce growing beneath a timber-framed greenhouse",
+      "img_style": "object-position:50% 62%",
+      "title": "Royal Project<br> <em>Produce</em>",
+      "text": "By supporting produce from the Royal Project, RatiLanna celebrates the agricultural heritage of Northern Thailand and the communities behind its ingredients."
+     },
+     {
+      "img": "dining/tea-pickers.jpg",
+      "img_alt": "Women in hill-community dress picking tea leaves, woven baskets on their backs",
+      "img_style": "object-position:50% 88%",
+      "title": "Local<br> <em>Tea</em>",
+      "text": "Organic tea collected by local Hmong communities introduces guests to the distinctive flavours and traditions of the northern highlands."
+     },
+     {
+      "img": "dining/basket.jpg",
+      "img_alt": "A basket of freshly picked green herbs and leaves",
+      "img_style": "object-position:50% 60%",
+      "title": "RatiLanna<br> <em>Garden</em>",
+      "text": "Local vegetables grown in the resort’s own garden offer a closer connection to the ingredients used in our hands-on cooking experiences."
+     }
+    ]
+   }
+  ]
+ },
+ "dntab": {
+  "title": "Dining: restaurants (from the posts)",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Restaurants and Bars"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "A Table for<br><em>Every Occasion</em>"
+   },
+   {
+    "k": "hours",
+    "t": "text",
+    "l": "Above the opening hours",
+    "d": "Opening Hours"
+   }
+  ]
+ },
+ "dnduo": {
+  "title": "Dining: places without a page (from the posts)",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Name of this part, for screen readers",
+    "d": "Pool Bar and In-Room Dining"
+   },
+   {
+    "k": "hours",
+    "t": "text",
+    "l": "Above the opening hours",
+    "d": "Opening Hours"
+   }
+  ]
+ },
+ "dnbey": {
+  "title": "Dining: beyond the table",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Culinary Experiences"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Beyond<br><em>the Table</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Some of the most memorable flavours of Chiang Mai are discovered away from the restaurant table. Learn the art of northern cooking alongside our chefs, spend an afternoon beside the Ping, or watch the evening unfold on a traditional river boat before an intimate dinner by the water. Each experience offers a distinct encounter with RatiLanna’s cultural hospitality."
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Explore Experiences",
+    "url": ""
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Experiences",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "line",
+      "t": "link",
+      "l": "Line under the name",
+      "d": "",
+      "url": ""
+     },
+     {
+      "k": "text",
+      "t": "area",
+      "l": "Text",
+      "d": ""
+     },
+     {
+      "k": "note",
+      "t": "area",
+      "l": "Small print",
+      "d": ""
+     },
+     {
+      "k": "btn",
+      "t": "link",
+      "l": "Button",
+      "d": "",
+      "url": ""
+     },
+     {
+      "k": "look",
+      "t": "sel",
+      "l": "Button: look",
+      "o": {
+       "link": "Text link",
+       "btn": "Button"
+      }
+     }
+    ],
+    "d": [
+     {
+      "title": "Evening Romance",
+      "img": "dining/boat-p.jpg",
+      "img_alt": "A table set for tea and drinks beneath the red canopy of the scorpion-tailed boat",
+      "img_style": "",
+      "line": "A Private Evening by the Ping River",
+      "line_url": "",
+      "text": "As the sun begins to set, board our traditional scorpion-tailed boat for an aperitif on the Ping. Return to shore for a romantic private riverside dinner, where candlelight and the beauty of the river create an evening reserved for two.",
+      "note": "Advance reservation required; boat experiences are subject to river conditions.",
+      "btn": "Enquire About Evening Romance",
+      "btn_url": "#table=Evening Romance",
+      "look": "link"
+     },
+     {
+      "title": "Afternoon Tea",
+      "img": "dining/malin-pavilion-family-afternoon-riverside-chiang-mai.jpg",
+      "img_alt": "A family enjoying afternoon tea in the shade of Malin Pavilion, trees and the Ping River beyond",
+      "img_style": "object-position:42% 60%",
+      "line": "Malin Pavilion",
+      "line_url": "",
+      "text": "Take your time over a selection of homemade pastries and tea or coffee in the shade of Malin Pavilion. An intimate afternoon ritual with the river as your backdrop.",
+      "note": "",
+      "btn": "Enquire About Afternoon Tea",
+      "btn_url": "#table=Afternoon Tea",
+      "look": "link"
+     },
+     {
+      "title": "Northern Thai Cooking Class",
+      "img": "dining/cooking-p.jpg",
+      "img_alt": "A RatiLanna chef guiding a young guest through a recipe",
+      "img_style": "",
+      "line": "The flavours of the North, made by hand",
+      "line_url": "",
+      "text": "Discover fragrant local ingredients and the techniques that shape Northern Thai cuisine. Guided by RatiLanna’s chefs, learn to prepare regional dishes and gain a deeper appreciation for the heritage behind each flavour.",
+      "note": "",
+      "btn": "Enquire About Cooking Class",
+      "btn_url": "#table=Northern Thai Cooking Class",
+      "look": "link"
+     },
+     {
+      "title": "Dinner by the River",
+      "img": "dining/mira-terrace-dusk.jpg",
+      "img_alt": "The river terrace set for dinner at dusk, roses and candles on the table and a rain tree against a pink sky",
+      "img_style": "object-position:62% 62%",
+      "line": "Mira Restaurant",
+      "line_url": "",
+      "text": "As evening light settles across the Ping River, savour a leisurely dinner on Mira’s open-air terrace. Share thoughtfully prepared dishes and conversation as the river becomes the backdrop for your evening.",
+      "note": "",
+      "btn": "Reserve a Table",
+      "btn_url": "#table=Dinner by the River",
+      "look": "btn"
+     }
+    ]
+   }
+  ]
+ },
+ "dnsea": {
+  "title": "Dining: seasons",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Offers and Occasions"
+   },
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Seasonal <em>Indulgences</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "Along the Ping River, each season brings its own occasions to gather around the table. From the glow of lanterns during Yi Peng to the warmth of festive gatherings and the celebrations that welcome the New Year, discover seasonal menus and occasions shaped by the spirit of Chiang Mai. Explore our latest dining offers for upcoming experiences."
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "View Seasonal Offers",
+    "url": ""
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Pictures",
+    "f": [
+     {
+      "k": "title",
+      "t": "text",
+      "l": "Name, for screen readers",
+      "d": ""
+     },
+     {
+      "k": "img",
+      "t": "img",
+      "l": "Picture"
+     },
+     {
+      "k": "pos",
+      "t": "text",
+      "l": "Part to show, computer, e.g. 50% 30%",
+      "d": ""
+     },
+     {
+      "k": "posm",
+      "t": "text",
+      "l": "Part to show, phone",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "title": "An evening feast on the lawn",
+      "img": "dining/sea-garden-feast.jpg",
+      "img_alt": "Guests at an evening buffet on the riverside lawn, beneath Lanna lanterns and red tiered umbrellas",
+      "img_style": "",
+      "pos": "50% 50%",
+      "posm": "55% 50%"
+     },
+     {
+      "title": "Lantern light on still water",
+      "img": "dining/sea-pond.jpg",
+      "img_alt": "Paper umbrellas, clay pots and lanterns reflected in still water at night, frangipani along the edge",
+      "img_style": "",
+      "pos": "50% 28%",
+      "posm": "58% 50%"
+     },
+     {
+      "title": "A Christmas table, folded by hand",
+      "img": "dining/sea-christmas.jpg",
+      "img_alt": "A green napkin folded into a Christmas tree with a red bow, beside silver cutlery on a gold table",
+      "img_style": "",
+      "pos": "50% 50%",
+      "posm": "78% 50%"
+     },
+     {
+      "title": "Long tables beneath the lights",
+      "img": "dining/sea-lights.jpg",
+      "img_alt": "Dinner tables with red flowers and candles beneath strings of lights, a glowing pavilion behind",
+      "img_style": "",
+      "pos": "50% 72%",
+      "posm": "50% 60%"
+     }
+    ]
+   }
+  ]
+ },
+ "dnrom": {
+  "title": "Dining: Evening Romance",
+  "c": [
+   {
+    "k": "title",
+    "t": "area",
+    "l": "Heading",
+    "d": "Evening Romance<br><em>by the Ping</em>"
+   },
+   {
+    "k": "text",
+    "t": "area",
+    "l": "Text",
+    "d": "For a more private celebration, discover RatiLanna’s Evening Romance experience: a journey on the traditional scorpion-tailed boat followed by a private dinner by the Ping River. Please enquire about the arrangements and availability."
+   },
+   {
+    "k": "link",
+    "t": "link",
+    "l": "Link",
+    "d": "Explore Experiences",
+    "url": ""
+   },
+   {
+    "k": "img",
+    "t": "img",
+    "l": "Picture",
+    "d": "dining/evening-romance-table.jpg",
+    "pos": ""
+   }
+  ]
+ },
+ "dnfaq": {
+  "title": "Dining: questions",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Frequently <em>Asked<br> Questions</em>"
+   },
+   {
+    "k": "items",
+    "t": "rep",
+    "l": "Questions",
+    "f": [
+     {
+      "k": "q",
+      "t": "text",
+      "l": "Question",
+      "d": ""
+     },
+     {
+      "k": "a",
+      "t": "area",
+      "l": "Answer",
+      "d": ""
+     }
+    ],
+    "d": [
+     {
+      "q": "What dining experiences are available at RatiLanna Riverside Spa Resort?",
+      "a": "Mira Restaurant serves an international breakfast buffet and all-day Northern Thai and international dining. Malin Pavilion offers riverside afternoon tea, cocktails and lounge dining, while Rio Restaurant &amp; Wine Bar offers Brazilian-inspired grill dining and wine. Private riverside dining and Northern Thai cooking classes are also available. Please enquire about current availability."
+     },
+     {
+      "q": "Is there outdoor riverside seating?",
+      "a": "Mira Restaurant offers an air-conditioned dining room and an open-air terrace overlooking the Ping River. Malin Pavilion is a spacious, open-air riverside lounge. Please request your preferred seating when reserving."
+     },
+     {
+      "q": "Can I dine at RatiLanna if I am not staying at the resort?",
+      "a": "For visits without a room reservation, please contact our dining team in advance to confirm availability and arrange your visit."
+     },
+     {
+      "q": "Do I need to reserve a table in advance?",
+      "a": "Advance reservation is recommended, especially for special occasions and private dining experiences. Please enquire in advance for Evening Romance and other boat experiences."
+     },
+     {
+      "q": "Can dietary requirements be accommodated?",
+      "a": "Please let us know about dietary preferences, allergies or restrictions at the time of reservation. Our dining team can advise on available menu options."
+     }
+    ]
+   }
+  ]
+ },
+ "ddhero": {
+  "title": "Restaurant: opening picture",
+  "c": [
+   {
+    "k": "back",
+    "t": "link",
+    "l": "Link above the name",
+    "d": "Dining",
+    "url": ""
+   },
+   {
+    "k": "menu",
+    "t": "text",
+    "l": "Menu link",
+    "d": "View Menu"
+   }
+  ]
+ },
+ "ddintro": {
+  "title": "Restaurant: introduction",
+  "c": []
+ },
+ "ddfacts": {
+  "title": "Restaurant: essential information",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Essential Information"
+   },
+   {
+    "k": "menu",
+    "t": "text",
+    "l": "Menu link",
+    "d": "View Menu"
+   }
+  ]
+ },
+ "ddcards": {
+  "title": "Restaurant: at the table",
+  "c": []
+ },
+ "ddmenu": {
+  "title": "Restaurant: the menu",
+  "c": []
+ },
+ "ddstory": {
+  "title": "Restaurant: its story",
+  "c": []
+ },
+ "ddeve": {
+  "title": "Restaurant: wide picture",
+  "c": []
+ },
+ "ddalso": {
+  "title": "Restaurant: more tables",
+  "c": [
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "More Tables <em>at RatiLanna</em>"
+   },
+   {
+    "k": "btn",
+    "t": "link",
+    "l": "Button",
+    "d": "Explore All Dining",
+    "url": ""
+   }
+  ]
+ },
+ "table": {
+  "title": "Table reservation panel",
+  "c": [
+   {
+    "k": "label",
+    "t": "text",
+    "l": "Small heading",
+    "d": "Dining"
+   },
+   {
+    "k": "title",
+    "t": "text",
+    "l": "Heading",
+    "d": "Reserve <em>a Table</em>"
+   },
+   {
+    "k": "note",
+    "t": "text",
+    "l": "Line at the bottom",
+    "d": "Prefer to speak with us? <a href=\"tel:+6653999333\">+66 53 999 333</a>"
+   }
+  ]
  }
 }

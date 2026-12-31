@@ -1,0 +1,485 @@
+{
+ "archive": {
+  "t": "Riverside Dining in Chiang Mai | RatiLanna",
+  "d": "Discover riverside dining in Chiang Mai at RatiLanna, from Northern Thai flavours to afternoon tea, sunset cocktails and romantic private dinners."
+ },
+ "files": {
+  "dining/hero-mira-table.jpg": {
+   "f": "ratilanna-hero-mira-table.webp",
+   "alt": "A host setting down a plate of prawn curry among Thai dishes on a dark table, seen from above",
+   "cap": ""
+  },
+  "dining/essence-khantoke.jpg": {
+   "f": "ratilanna-essence-khantoke.webp",
+   "alt": "Khantoke seen from above: a woven tray lined with banana leaf, with two chilli dips, sausage skewers, crisp pork rind, fresh vegetables and a woven palm-leaf parcel",
+   "cap": ""
+  },
+  "dining/local-herbs.jpg": {
+   "f": "ratilanna-local-herbs.webp",
+   "alt": "Lemongrass, ginger, turmeric, chillies, black rice, dried spice, mangoes and garden greens in clay bowls and woven trays, seen from above",
+   "cap": ""
+  },
+  "dining/greenhouse.jpg": {
+   "f": "ratilanna-greenhouse.webp",
+   "alt": "Rows of green lettuce growing beneath a timber-framed greenhouse",
+   "cap": ""
+  },
+  "dining/tea-pickers.jpg": {
+   "f": "ratilanna-tea-pickers.webp",
+   "alt": "Women in hill-community dress picking tea leaves, woven baskets on their backs",
+   "cap": ""
+  },
+  "dining/basket.jpg": {
+   "f": "ratilanna-basket.webp",
+   "alt": "A basket of freshly picked green herbs and leaves",
+   "cap": ""
+  },
+  "dining/boat-p.jpg": {
+   "f": "ratilanna-boat-p.webp",
+   "alt": "A table set for tea and drinks beneath the red canopy of the scorpion-tailed boat",
+   "cap": ""
+  },
+  "dining/malin-pavilion-family-afternoon-riverside-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-family-afternoon-riverside-chiang-mai.webp",
+   "alt": "A family enjoying afternoon tea in the shade of Malin Pavilion, trees and the Ping River beyond",
+   "cap": ""
+  },
+  "dining/cooking-p.jpg": {
+   "f": "ratilanna-cooking-p.webp",
+   "alt": "A RatiLanna chef guiding a young guest through a recipe",
+   "cap": ""
+  },
+  "dining/mira-terrace-dusk.jpg": {
+   "f": "ratilanna-mira-terrace-dusk.webp",
+   "alt": "The river terrace set for dinner at dusk, roses and candles on the table and a rain tree against a pink sky",
+   "cap": ""
+  },
+  "dining/sea-garden-feast.jpg": {
+   "f": "ratilanna-sea-garden-feast.webp",
+   "alt": "Guests at an evening buffet on the riverside lawn, beneath Lanna lanterns and red tiered umbrellas",
+   "cap": ""
+  },
+  "dining/sea-pond.jpg": {
+   "f": "ratilanna-sea-pond.webp",
+   "alt": "Paper umbrellas, clay pots and lanterns reflected in still water at night, frangipani along the edge",
+   "cap": ""
+  },
+  "dining/sea-christmas.jpg": {
+   "f": "ratilanna-sea-christmas.webp",
+   "alt": "A green napkin folded into a Christmas tree with a red bow, beside silver cutlery on a gold table",
+   "cap": ""
+  },
+  "dining/sea-lights.jpg": {
+   "f": "ratilanna-sea-lights.webp",
+   "alt": "Dinner tables with red flowers and candles beneath strings of lights, a glowing pavilion behind",
+   "cap": ""
+  },
+  "dining/evening-romance-table.jpg": {
+   "f": "ratilanna-evening-romance-table.webp",
+   "alt": "A table for two on the riverside lawn, dressed with pink roses, candles and white lanterns, the scorpion-tailed boat moored behind",
+   "cap": ""
+  },
+  "dining/rio-restaurant-wine-bar-interior-design-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-wine-bar-interior-design-chiang-mai.webp",
+   "alt": "Rio in the evening, tables laid with red glasses along a wall of mosaic glass panels",
+   "cap": ""
+  },
+  "dining/malin-pavilion-open-air-lounge-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-open-air-lounge-chiang-mai.webp",
+   "alt": "Malin Pavilion by day, woven armchairs on a polished timber floor beside a lily pond",
+   "cap": ""
+  },
+  "dining/mira-restaurant-lanna-interior-chiang-mai.jpg": {
+   "f": "ratilanna-mira-restaurant-lanna-interior-chiang-mai.webp",
+   "alt": "Mira Restaurant in the evening, rattan chairs on either side of a pale stone floor beneath a carved timber ceiling",
+   "cap": ""
+  },
+  "dining/mira-restaurant-riverside-dining-chiang-mai.jpg": {
+   "f": "ratilanna-mira-restaurant-riverside-dining-chiang-mai.webp",
+   "alt": "Tables beside tall windows at Mira, strings of light in the trees and the river beyond",
+   "cap": ""
+  },
+  "dining/riverside-breakfast-ping-river-chiang-mai.jpg": {
+   "f": "ratilanna-riverside-breakfast-ping-river-chiang-mai.webp",
+   "alt": "Breakfast for two on the terrace in early light, sheer curtains drawn back and the Ping River beyond",
+   "cap": ""
+  },
+  "dining/mira-restaurant-thai-cuisine-chiang-mai.jpg": {
+   "f": "ratilanna-mira-restaurant-thai-cuisine-chiang-mai.webp",
+   "alt": "Thai dishes in dark bowls on a table at Mira, with grilled skewers, prawns, spring rolls and fresh vegetables",
+   "cap": ""
+  },
+  "dining/mira-restaurant-lanna-dining-hospitality-chiang-mai.jpg": {
+   "f": "ratilanna-mira-restaurant-lanna-dining-hospitality-chiang-mai.webp",
+   "alt": "A host in a magenta jacket placing a dish on a table beside lit timber display cases",
+   "cap": ""
+  },
+  "dining/mira-restaurant-riverside-dining-terrace-chiang-mai.jpg": {
+   "f": "ratilanna-mira-restaurant-riverside-dining-terrace-chiang-mai.webp",
+   "alt": "The covered open-air terrace at Mira, tables in a line beneath ceiling fans with greenery beyond the railing",
+   "cap": ""
+  },
+  "dining/mira-table.jpg": {
+   "f": "ratilanna-mira-table.webp",
+   "alt": "A small silver vessel of jasmine buds and orchids on a dark table",
+   "cap": ""
+  },
+  "dining/rio-restaurant-wine-bar-elegant-dining-interior-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-wine-bar-elegant-dining-interior-chiang-mai.webp",
+   "alt": "Rio laid for dinner, red glasses and red flowers on round wooden tables along a wall of mosaic panels",
+   "cap": ""
+  },
+  "dining/rio-restaurant-wine-bar-garden-view-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-wine-bar-garden-view-chiang-mai.webp",
+   "alt": "A table for two before a wall of glass, with a lily pond and a moss-covered wall outside",
+   "cap": ""
+  },
+  "dining/rio-restaurant-brazilian-churrasco-grilled-meat-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-brazilian-churrasco-grilled-meat-chiang-mai.webp",
+   "alt": "Grilled meats glistening on steel skewers",
+   "cap": ""
+  },
+  "dining/rio-restaurant-brazilian-churrasco-grilling-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-brazilian-churrasco-grilling-chiang-mai.webp",
+   "alt": "A chef turning wooden-handled skewers on a tiered churrasco grill",
+   "cap": ""
+  },
+  "dining/rio-restaurant-wine-cellar-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-wine-cellar-chiang-mai.webp",
+   "alt": "Bottles resting in timber racks along the wine wall",
+   "cap": ""
+  },
+  "dining/rio-restaurant-group-dining-table-setting-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-group-dining-table-setting-chiang-mai.webp",
+   "alt": "A long table at Rio laid for a group, with red roses, wine glasses and a wall of gold leaf",
+   "cap": ""
+  },
+  "dining/rio-restaurant-brazilian-churrasco-tableside-service-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-brazilian-churrasco-tableside-service-chiang-mai.webp",
+   "alt": "Grilled meat being carved from a skewer at the table, a glass of red wine beside it",
+   "cap": ""
+  },
+  "dining/rio-restaurant-private-dining-room-chiang-mai.jpg": {
+   "f": "ratilanna-rio-restaurant-private-dining-room-chiang-mai.webp",
+   "alt": "A private dining room with a long table, a wall of gold leaf and a window onto a green garden",
+   "cap": ""
+  },
+  "dining/malin-pavilion-ping-river-evening-ambience-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-ping-river-evening-ambience-chiang-mai.webp",
+   "alt": "Woven chairs along a lily pond at dusk, lanterns lit and the Ping River beyond",
+   "cap": ""
+  },
+  "dining/malin-pavilion-lanna-style-lounge-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-lanna-style-lounge-chiang-mai.webp",
+   "alt": "Malin Pavilion beneath its stepped timber ceiling, a great copper vessel of dried grasses above striped armchairs",
+   "cap": ""
+  },
+  "dining/ratilanna-riverside-afternoon-tea-ping-river-chiang-mai.jpg": {
+   "f": "ratilanna-riverside-afternoon-tea-ping-river-chiang-mai.webp",
+   "alt": "A tiered afternoon tea stand, floral teapot and purple orchids on a poolside table, the garden and Ping River beyond",
+   "cap": ""
+  },
+  "dining/malin-pavilion-evening-cocktail-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-evening-cocktail-chiang-mai.webp",
+   "alt": "A red cocktail with a pale foam top on a wooden table in the evening, a candle glowing beside it",
+   "cap": ""
+  },
+  "dining/ratilanna-malin-pavilion-lanna-architecture-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-lanna-architecture-chiang-mai.webp",
+   "alt": "Malin Pavilion from the garden, its tall tiered roof of clay tiles above an open terrace",
+   "cap": ""
+  },
+  "dining/malin-pavilion-lanna-art-interior-detail-full.jpg": {
+   "f": "ratilanna-malin-pavilion-lanna-art-interior-detail-full.webp",
+   "alt": "A hammered copper vessel filled with dried rice stalks on a tall dark plinth with curved copper supports, beneath the timber ceiling",
+   "cap": ""
+  },
+  "dining/malin-pavilion-riverside-sunset-lounge-chiang-mai.jpg": {
+   "f": "ratilanna-malin-pavilion-riverside-sunset-lounge-chiang-mai.webp",
+   "alt": "The pavilion at sunset, lamps lit along the timber beams, armchairs between the river and the pool",
+   "cap": ""
+  },
+  "dining/pool-bar-infinity-pool-chiang-mai.jpg": {
+   "f": "ratilanna-pool-bar-infinity-pool-chiang-mai.webp",
+   "alt": "The Lanna-style pool bar beside the swimming pool, red umbrellas and loungers beneath frangipani trees",
+   "cap": ""
+  }
+ },
+ "posts": [
+  {
+   "slug": "mira-restaurant",
+   "title": "Mira Restaurant",
+   "excerpt": "Mira is the resort’s main restaurant for breakfast and all-day dining. Begin with an international breakfast buffet and a live cooking station, then savour Northern Thai dishes and international favourites in the air-conditioned dining room or on the open-air terrace overlooking the Ping River.",
+   "img": "dining/mira-restaurant-riverside-window-dining-chiang-mai.jpg",
+   "f": {
+    "rls_d_page": "1",
+    "rls_d_pos": "",
+    "rls_d_hours": "06:00 – 24:00",
+    "rls_d_hero": "dining/mira-restaurant-lanna-interior-chiang-mai.jpg",
+    "rls_d_hero_pos": "50% 50%",
+    "rls_d_res": "Reserve a Table",
+    "rls_d_look": "btn",
+    "rls_d_bar": "",
+    "rls_d_label": "Rooted in Lanna Culture",
+    "rls_d_title": "Northern Thai Flavours,<br><em>Beside the Ping River</em>",
+    "rls_d_text": "Mira is RatiLanna’s main restaurant for breakfast and all-day dining beside the Ping River. Begin the morning with an international breakfast buffet and a live cooking station, then explore fragrant Northern Thai curries, regional specialities and international favourites from the à la carte menu throughout the day. Enjoy the warmth of contemporary Lanna hospitality in the air-conditioned dining room or dine outdoors on the riverside terrace.",
+    "rls_d_fimg": "dining/mira-restaurant-riverside-dining-chiang-mai.jpg",
+    "rls_d_fpos": "92% 50%",
+    "rls_d_facts": "Cuisine | Northern Thai & International\nOpening Hours | Daily, 06:00 – 24:00\nBreakfast | 06:00 – 10:00 | International breakfast buffet with live cooking station\nSetting | Air-conditioned indoor dining room & open-air river terrace\nReservations | +66 53 999 333 | Advance reservations are recommended, particularly if you prefer a table on the river terrace.",
+    "rls_d_mlabel": "At the Table",
+    "rls_d_mtitle": "From Morning <em>to Evening</em>",
+    "rls_d_cards": [
+     {
+      "img": "dining/riverside-breakfast-ping-river-chiang-mai.jpg",
+      "pos": "42% 50%",
+      "title": "Breakfast by the River",
+      "text": "Begin the day with a daily international breakfast buffet and live cooking station. Enjoy the first light on the Ping from the riverside terrace, or settle into the comfort of the indoor dining room for an unhurried morning.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/mira-restaurant-thai-cuisine-chiang-mai.jpg",
+      "pos": "60% 50%",
+      "title": "The Flavours of Northern Thailand",
+      "text": "Discover the depth of northern flavours in richly aromatic curries, fragrant herbs and dishes that bring local culinary traditions to life. Alongside them, a selection of international favourites offers another way to enjoy the table.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/mira-restaurant-lanna-dining-hospitality-chiang-mai.jpg",
+      "pos": "36% 50%",
+      "title": "À la Carte, All Day",
+      "text": "Whether you are returning from a morning exploring Chiang Mai or gathering for dinner, discover thoughtfully prepared Northern Thai and international dishes that suit the occasion.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/mira-restaurant-riverside-dining-terrace-chiang-mai.jpg",
+      "pos": "",
+      "title": "The Open-Air River Terrace",
+      "text": "With the Ping River just beyond the railing, the covered outdoor terrace invites you to enjoy a breezy outdoor setting and take in the changing colours of the riverside throughout the day.",
+      "btn": "",
+      "url": ""
+     }
+    ],
+    "rls_d_menu_title": "A Taste <em>of Mira</em>",
+    "rls_d_menu_text": "Fragrant herbs, aromatic spices and the rich flavours of Northern Thai cooking inspire <br class=\"lc\">the culinary experience at Mira. Regional specialities sit alongside international favourites, <br class=\"lc\">offering a diverse selection of dishes to enjoy beside the Ping River.",
+    "rls_d_slabel": "The Room",
+    "rls_d_stitle": "Shaped by <em>Lanna Craft</em>",
+    "rls_d_stext": "Mira draws inspiration from the traditional riverside restaurants of Chiang Mai’s historic Wat Ket community. Inside, contemporary Lanna design is expressed through carved timber, warm lighting and thoughtfully detailed decorative elements, creating an inviting, air-conditioned setting. Beyond the dining room, the open-air terrace continues the story, where timber screens and riverside views bring guests closer to the setting that inspired the resort.",
+    "rls_d_simg": "dining/mira-restaurant-lanna-craft-interior-details-chiang-mai.jpg",
+    "rls_d_spos": "",
+    "rls_d_scap": "Woven ornaments suspended above rattan chairs.",
+    "rls_d_simg2": "dining/mira-table.jpg",
+    "rls_d_spos2": "",
+    "rls_d_scap2": "A floral arrangement in the style of Lanna ceremonies.",
+    "rls_d_snat": "0",
+    "rls_d_eimg": "dining/mira-terrace-dusk.jpg",
+    "rls_d_epos": "62% 62%",
+    "rls_d_etitle": "Evenings on <em>the Terrace</em>",
+    "rls_d_etext": "As daylight softens over the Ping, Mira’s riverside terrace offers a beautiful setting for a leisurely dinner. Savour regional and international flavours together while the silhouettes of trees and reflections on the river become the backdrop to your evening.",
+    "rls_d_ebtn": "Reserve a Table",
+    "rls_d_clabel": "Northern Thai and International",
+    "rls_d_cline": "International breakfast buffet and all-day Northern Thai and international dining, indoors or on the river terrace.",
+    "rls_d_cimg": "dining/mira-restaurant-lanna-interior-chiang-mai.jpg",
+    "rls_d_cpos": "50% 50%"
+   },
+   "seo": [
+    "Riverside Restaurant in Chiang Mai | Mira Restaurant",
+    "Dine at Mira Restaurant in Chiang Mai, with Northern Thai and international cuisine, breakfast by the Ping River and an open-air dining terrace."
+   ]
+  },
+  {
+   "slug": "rio-restaurant-wine-bar",
+   "title": "Rio Restaurant & Wine Bar",
+   "excerpt": "Discover a different expression of RatiLanna dining, inspired by Brazilian churrasco. Grilled meats and seafood meet the pleasures of a wine bar, creating an inviting setting for conversation and an evening shared around the table.",
+   "img": "dining/rio-restaurant-wine-bar-elegant-dining-interior-chiang-mai.jpg",
+   "f": {
+    "rls_d_page": "1",
+    "rls_d_pos": "",
+    "rls_d_hours": "",
+    "rls_d_hero": "dining/rio-restaurant-wine-bar-interior-design-chiang-mai.jpg",
+    "rls_d_hero_pos": "50% 60%",
+    "rls_d_res": "Enquire About Dining",
+    "rls_d_look": "link",
+    "rls_d_bar": "Rio",
+    "rls_d_label": "Brazilian Churrascaria",
+    "rls_d_title": "The Art of the Grill,<br><em>the Pleasure of Good Wine</em>",
+    "rls_d_text": "Rio brings the spirit of Brazilian churrasco to the riverside setting of RatiLanna. The rich aromas of grilled meats and seafood meet the convivial pleasure of sharing a table over wine, offering a distinctive contrast to the Northern Thai flavours of the resort’s other dining experiences. Discover a setting for lingering conversation, shared flavours and memorable evenings together.",
+    "rls_d_fimg": "dining/rio-restaurant-wine-bar-garden-view-chiang-mai.jpg",
+    "rls_d_fpos": "42% 60%",
+    "rls_d_facts": "Cuisine | Brazilian-inspired Churrasco, Grilled Meats & Seafood\nOpening Hours | Please enquire about current dining hours and availability.\nSetting | Restaurant & wine bar at RatiLanna Riverside Spa Resort\nPrivate Dining | Enquire about private dining arrangements.\nReservations | +66 53 999 333 | Please contact the resort for the latest menu, dining format and availability before planning your visit.",
+    "rls_d_mlabel": "At the Table",
+    "rls_d_mtitle": "Fire, Flavour <em>and Good Company</em>",
+    "rls_d_cards": [
+     {
+      "img": "dining/rio-restaurant-brazilian-churrasco-grilled-meat-chiang-mai.jpg",
+      "pos": "50% 50%",
+      "title": "The Churrasco Tradition",
+      "text": "Rooted in Brazilian culinary traditions, churrasco celebrates the unmistakable flavours of meat grilled over heat. The spirit of the experience is generous, sociable and centred on the enjoyment of food together.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/rio-restaurant-brazilian-churrasco-grilling-chiang-mai.jpg",
+      "pos": "28% 50%",
+      "title": "From the Grill",
+      "text": "Discover the distinctive character of grilled meats and seafood, where the essence of the ingredients comes through in the aromas and rich flavours of the grill. Please enquire for the current selection.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/rio-restaurant-wine-cellar-chiang-mai.jpg",
+      "pos": "50% 50%",
+      "title": "Wine at the Table",
+      "text": "A glass of wine brings another dimension to the flavours of the grill. Ask our team about the available wine selection to complement your meal.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/rio-restaurant-group-dining-table-setting-chiang-mai.jpg",
+      "pos": "50% 50%",
+      "title": "An Evening Shared",
+      "text": "Set aside time for a dinner with friends or family, where the conversation can take centre stage alongside the flavours of the grill. Enquire about arrangements for your group or special occasion.",
+      "btn": "",
+      "url": ""
+     }
+    ],
+    "rls_d_slabel": "The Dining Experience",
+    "rls_d_stitle": "The Spirit of <em>Brazilian Hospitality</em>",
+    "rls_d_stext": "At the heart of churrasco is the pleasure of gathering. The experience is less about rushing through a meal than about sharing its flavours and enjoying the company around your table. Rio brings that spirit to RatiLanna, offering a different culinary perspective within a resort shaped by the warmth of northern Thai hospitality.",
+    "rls_d_simg": "dining/rio-restaurant-brazilian-churrasco-tableside-service-chiang-mai.jpg",
+    "rls_d_spos": "50% 50%",
+    "rls_d_scap": "",
+    "rls_d_eimg": "dining/rio-restaurant-private-dining-room-chiang-mai.jpg",
+    "rls_d_epos": "50% 62%",
+    "rls_d_etitle": "Gather <em>at Rio</em>",
+    "rls_d_etext": "Whether you are planning an evening with friends, a family celebration or an intimate gathering, enquire about your wine and grill experience at Rio Restaurant & Wine Bar and discover how our team may help shape your occasion.",
+    "rls_d_ebtn": "Enquire for Evening Availability",
+    "rls_d_clabel": "Brazilian Churrascaria",
+    "rls_d_cline": "Brazilian-inspired grill dining and wine.",
+    "rls_d_cimg": "dining/rio-restaurant-wine-bar-interior-design-chiang-mai.jpg",
+    "rls_d_cpos": "50% 50%"
+   },
+   "seo": [
+    "Rio Restaurant & Wine Bar | RatiLanna Riverside Chiang Mai",
+    "Discover Rio Restaurant & Wine Bar at RatiLanna Riverside Chiang Mai, with Brazilian-inspired grilled meats, seafood and wine. Enquire for availability."
+   ]
+  },
+  {
+   "slug": "malin-pavilion",
+   "title": "Malin Pavilion",
+   "excerpt": "Beneath the graceful roof of an open-air Lanna pavilion, enjoy riverside afternoon tea with homemade pastries and a choice of tea or coffee. As the day gives way to evening, cocktails, wines and lounge dishes invite you to linger beside the Ping River.",
+   "img": "dining/malin-pavilion-ping-river-evening-ambience-chiang-mai.jpg",
+   "f": {
+    "rls_d_page": "1",
+    "rls_d_pos": "60% 50%",
+    "rls_d_hours": "10:00 – 24:00",
+    "rls_d_hero": "dining/malin-pavilion-lanna-style-lounge-chiang-mai.jpg",
+    "rls_d_hero_pos": "50% 62%",
+    "rls_d_res": "Reserve a Table",
+    "rls_d_look": "btn",
+    "rls_d_bar": "",
+    "rls_d_label": "An Open House by the River",
+    "rls_d_title": "Afternoon Tea and Evening Drinks<br><em>Beneath a Lanna Roof</em>",
+    "rls_d_text": "Beneath the soaring roof of a traditional Lanna-inspired pavilion, the hours unfold gently beside the Ping River. Malin Pavilion is an open-air riverside lounge, where afternoon tea is enjoyed in the shade, cocktails accompany the changing light, and wine and lounge dishes invite conversation into the evening. Inspired by the gathering places of old riverside communities, it offers the pleasure of being together in a setting that feels unmistakably Chiang Mai.",
+    "rls_d_fimg": "dining/malin-pavilion-riverside-afternoon-tea-chiang-mai.jpg",
+    "rls_d_fpos": "58% 60%",
+    "rls_d_facts": "Menu | Afternoon tea, lounge dishes, cocktails & wine\nOpening Hours | Daily, 10:00 – 24:00\nAfternoon Tea | Homemade baked treats served with tea or coffee | Enquire for current service times\nSetting | Spacious, open-air Lanna pavilion overlooking the Ping River\nReservations | +66 53 999 333 | Advance reservations are recommended for afternoon tea and evening drinks. Please enquire about live music and current programmes.",
+    "rls_d_mlabel": "At the Pavilion",
+    "rls_d_mtitle": "From Teatime <em>to Nightfall</em>",
+    "rls_d_cards": [
+     {
+      "img": "dining/ratilanna-riverside-afternoon-tea-ping-river-chiang-mai.jpg",
+      "pos": "78% 50%",
+      "title": "Riverside Afternoon Tea",
+      "text": "Take a seat beneath the pavilion’s expansive roof and indulge in beautifully presented homemade baked treats alongside tea or coffee. A leisurely afternoon beside the Ping is a delightful way to pause and reconnect after a day in Chiang Mai.",
+      "btn": "Enquire About Afternoon Tea",
+      "url": "#table=Afternoon Tea"
+     },
+     {
+      "img": "dining/malin-pavilion-family-afternoon-riverside-chiang-mai.jpg",
+      "pos": "42% 60%",
+      "title": "A Moment Over Tea",
+      "text": "Savour a cup of tea or freshly served coffee as daylight drifts across the water. The open-air setting makes the simple pleasure of an afternoon drink an occasion in itself.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/malin-pavilion-ping-river-evening-ambience-chiang-mai.jpg",
+      "pos": "50% 50%",
+      "title": "Lounge Dining by the River",
+      "text": "Settle into the spacious pavilion for a light meal and conversation. Thoughtfully selected lounge dishes accompany the pleasure of a breezy, shaded setting beside the river.",
+      "btn": "",
+      "url": ""
+     },
+     {
+      "img": "dining/malin-pavilion-evening-cocktail-chiang-mai.jpg",
+      "pos": "58% 50%",
+      "title": "Sunset Cocktails & Wine",
+      "text": "As the afternoon gives way to evening, share a cocktail or a glass of wine and watch the changing light over the Ping. Ask our team about the drinks list and evening live music programme.",
+      "btn": "",
+      "url": ""
+     }
+    ],
+    "rls_d_slabel": "The Pavilion",
+    "rls_d_stitle": "Sheltered by <em>a Lanna Roof</em>",
+    "rls_d_stext": "The generous roof of Malin Pavilion takes its inspiration from the traditional clay-tiled roofs of Lanna. Open sides, a soaring timber structure and the warmth of wooden flooring create a sense of spaciousness while keeping the gardens and riverside close. Conceived in the spirit of an old community market by the water, the pavilion celebrates the northern tradition of gathering in a shared place.",
+    "rls_d_simg": "dining/ratilanna-malin-pavilion-lanna-architecture-chiang-mai.jpg",
+    "rls_d_spos": "54% 50%",
+    "rls_d_scap": "A pavilion roof influenced by Lanna clay tiles.",
+    "rls_d_simg2": "dining/malin-pavilion-lanna-art-interior-detail-full.jpg",
+    "rls_d_spos2": "50% 50%",
+    "rls_d_scap2": "Pu-Ra-Na-Ka-Ta, a pot of prosperity, welcome and blessing.",
+    "rls_d_snat": "1",
+    "rls_d_eimg": "dining/malin-pavilion-riverside-sunset-lounge-chiang-mai.jpg",
+    "rls_d_epos": "40% 60%",
+    "rls_d_etitle": "A Riverside Evening <em>at Malin</em>",
+    "rls_d_etext": "As the light fades, the pavilion takes on a more intimate character. Sit back with a cocktail, a glass of wine or a selection of lounge dishes and enjoy the evening atmosphere beneath its distinctive Lanna roof.",
+    "rls_d_ebtn": "Reserve a Table",
+    "rls_d_clabel": "Lounge, Cocktails and Wine",
+    "rls_d_cline": "Riverside afternoon tea, cocktails and lounge dining.",
+    "rls_d_cimg": "dining/malin-pavilion-open-air-lounge-chiang-mai.jpg",
+    "rls_d_cpos": "50% 50%"
+   },
+   "seo": [
+    "Riverside Afternoon Tea in Chiang Mai | Malin Pavilion",
+    "Enjoy riverside afternoon tea in Chiang Mai at Malin Pavilion, an open-air Lanna lounge by the Ping River serving cocktails, wine and light dishes."
+   ]
+  },
+  {
+   "slug": "pool-bar",
+   "title": "Pool Bar",
+   "excerpt": "Take a refreshing pause between swims with drinks and light refreshments by the infinity pool, where the riverside setting invites you to enjoy the afternoon at your own pace.",
+   "img": "dining/pool-bar-infinity-pool-chiang-mai.jpg",
+   "seo": [
+    "",
+    ""
+   ],
+   "f": {
+    "rls_d_page": "0",
+    "rls_d_hours": "10:00 – 21:00",
+    "rls_d_lbtn": "Explore Facilities",
+    "rls_d_lurl": "#highlights",
+    "rls_d_llook": "btn"
+   }
+  },
+  {
+   "slug": "in-room-dining",
+   "title": "In-Room Dining",
+   "excerpt": "Enjoy a more personal dining moment in the comfort of your room or suite, with home-style dishes, snacks and daily specials. For a special start to the day, enquire about our private outdoor Champagne Breakfast for two.",
+   "img": "",
+   "seo": [
+    "",
+    ""
+   ],
+   "f": {
+    "rls_d_page": "0",
+    "rls_d_hours": "",
+    "rls_d_lbtn": "Enquire About In-Room Dining",
+    "rls_d_lurl": "#location",
+    "rls_d_llook": "link"
+   }
+  }
+ ]
+}

@@ -216,6 +216,9 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 		if ( 0 === strpos( static::SLUG, 'xp' ) ) {
 			return rls_xp_tokens( static::SLUG, $s );
 		}
+		if ( preg_match( '/^d[nd]/', static::SLUG ) ) {
+			return rls_dn_tokens( static::SLUG, $s );
+		}
 		return preg_match( '/^r[md]/', static::SLUG ) ? rls_room_tokens( static::SLUG, $s ) : array();
 	}
 
@@ -235,7 +238,7 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 			if ( ! $items ) {
 				$items = isset( $s[ $c['k'] ] ) && is_array( $s[ $c['k'] ] ) ? array_values( $s[ $c['k'] ] ) : array();
 			}
-			if ( 'faq' === $n ) {
+			if ( 'faq' === $n || 'dnfaq' === $n ) {
 				rls_faq_schema( $items );
 			}
 			if ( 'rooms' === $n ) {
@@ -286,7 +289,7 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 					$w['{{_icon}}'] = ! empty( $r['icon'] ) ? '<svg aria-hidden="true"><use href="#' . esc_attr( $r['icon'] ) . '"/></svg>' : '';
 				} elseif ( 'members' === $n || 'booking' === $n ) {
 					$w['{{_icon}}'] = isset( $ico[ $r['icon'] ] ) ? $ico[ $r['icon'] ] : '';
-				} elseif ( ! in_array( $n, array( 'intro', 'offers', 'rmheritage' ), true ) ) {
+				} elseif ( ! in_array( $n, array( 'intro', 'offers', 'rmheritage', 'dnland' ), true ) ) {
 					$w['{{_c}}'] = '';
 				}
 				$out .= self::fill( strtr( $one, $w ), $c['f'], $r );
@@ -325,6 +328,9 @@ abstract class RLS_Widget extends \Elementor\Widget_Base {
 function rls_href( $url, $name = '', $blank = false ) {
 	if ( '#' === $url || '' === $url ) {
 		return 'href="#" data-pending="' . esc_attr( wp_strip_all_tags( $name ) ) . '"';
+	}
+	if ( preg_match( '/^#table(?:=(.*))?$/', $url, $m ) ) { // opens the reservation panel, with this line chosen
+		return 'href="#table" data-table="' . esc_attr( isset( $m[1] ) ? rls_plain( rawurldecode( $m[1] ) ) : '' ) . '"';
 	}
 	if ( '#' === $url[0] && ! is_front_page() && '#book' !== $url && 0 !== strpos( $url, '#cg-' ) ) {
 		$url = home_url( '/' ) . $url;
@@ -514,6 +520,60 @@ class RLS_W_Xpseason extends RLS_Widget {
 class RLS_W_Xpplan extends RLS_Widget {
 	const SLUG = 'xpplan';
 }
+class RLS_W_Dnhero extends RLS_Widget {
+	const SLUG = 'dnhero';
+}
+class RLS_W_Dness extends RLS_Widget {
+	const SLUG = 'dness';
+}
+class RLS_W_Dnland extends RLS_Widget {
+	const SLUG = 'dnland';
+}
+class RLS_W_Dntab extends RLS_Widget {
+	const SLUG = 'dntab';
+}
+class RLS_W_Dnduo extends RLS_Widget {
+	const SLUG = 'dnduo';
+}
+class RLS_W_Dnbey extends RLS_Widget {
+	const SLUG = 'dnbey';
+}
+class RLS_W_Dnsea extends RLS_Widget {
+	const SLUG = 'dnsea';
+}
+class RLS_W_Dnrom extends RLS_Widget {
+	const SLUG = 'dnrom';
+}
+class RLS_W_Dnfaq extends RLS_Widget {
+	const SLUG = 'dnfaq';
+}
+class RLS_W_Ddhero extends RLS_Widget {
+	const SLUG = 'ddhero';
+}
+class RLS_W_Ddintro extends RLS_Widget {
+	const SLUG = 'ddintro';
+}
+class RLS_W_Ddfacts extends RLS_Widget {
+	const SLUG = 'ddfacts';
+}
+class RLS_W_Ddcards extends RLS_Widget {
+	const SLUG = 'ddcards';
+}
+class RLS_W_Ddmenu extends RLS_Widget {
+	const SLUG = 'ddmenu';
+}
+class RLS_W_Ddstory extends RLS_Widget {
+	const SLUG = 'ddstory';
+}
+class RLS_W_Ddeve extends RLS_Widget {
+	const SLUG = 'ddeve';
+}
+class RLS_W_Ddalso extends RLS_Widget {
+	const SLUG = 'ddalso';
+}
+class RLS_W_Table extends RLS_Widget {
+	const SLUG = 'table';
+}
 function rls_widget_classes() {
-	return array( 'RLS_W_Xphero', 'RLS_W_Xpintro', 'RLS_W_Xptabs', 'RLS_W_Xphotel', 'RLS_W_Xpboat', 'RLS_W_Xpcity', 'RLS_W_Xpseason', 'RLS_W_Xpplan', 'RLS_W_Rmhero', 'RLS_W_Rmintro', 'RLS_W_Rmlist', 'RLS_W_Rmheritage', 'RLS_W_Rmfinder', 'RLS_W_Rdhero', 'RLS_W_Rdover', 'RLS_W_Rdgal', 'RLS_W_Rddet', 'RLS_W_Rdhil', 'RLS_W_Rdalso', 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
+	return array( 'RLS_W_Dnhero', 'RLS_W_Dness', 'RLS_W_Dnland', 'RLS_W_Dntab', 'RLS_W_Dnduo', 'RLS_W_Dnbey', 'RLS_W_Dnsea', 'RLS_W_Dnrom', 'RLS_W_Dnfaq', 'RLS_W_Ddhero', 'RLS_W_Ddintro', 'RLS_W_Ddfacts', 'RLS_W_Ddcards', 'RLS_W_Ddmenu', 'RLS_W_Ddstory', 'RLS_W_Ddeve', 'RLS_W_Ddalso', 'RLS_W_Table', 'RLS_W_Xphero', 'RLS_W_Xpintro', 'RLS_W_Xptabs', 'RLS_W_Xphotel', 'RLS_W_Xpboat', 'RLS_W_Xpcity', 'RLS_W_Xpseason', 'RLS_W_Xpplan', 'RLS_W_Rmhero', 'RLS_W_Rmintro', 'RLS_W_Rmlist', 'RLS_W_Rmheritage', 'RLS_W_Rmfinder', 'RLS_W_Rdhero', 'RLS_W_Rdover', 'RLS_W_Rdgal', 'RLS_W_Rddet', 'RLS_W_Rdhil', 'RLS_W_Rdalso', 'RLS_W_Intro', 'RLS_W_Day', 'RLS_W_Rooms', 'RLS_W_Highlights', 'RLS_W_Reviews', 'RLS_W_Offers', 'RLS_W_Maphead', 'RLS_W_Mapfoot', 'RLS_W_Sechead', 'RLS_W_Faq', 'RLS_W_Herotext', 'RLS_W_Closing', 'RLS_W_Header', 'RLS_W_Footer', 'RLS_W_Members', 'RLS_W_Booking' );
 }
