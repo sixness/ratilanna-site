@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.3 — 2026-12-31
+
+- Dining: Seasonal Indulgences has the floating arrow of the Home hero.
+
 ## 1.9.2 — 2026-12-31
 
 - In-Room Dining can be booked in the reservation panel, with its own heading and a line for the room number.

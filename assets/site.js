@@ -379,11 +379,14 @@ $$('[data-car]').forEach(c=>{if(c.dataset.rlOn)return;c.dataset.rlOn=1;const tr=
   addEventListener('pointerup',()=>{if(sx===null)return;sx=null;setTimeout(()=>tr.classList.remove('drag'))});
   tr.addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync()});
 /* full pictures in turn: they change by themselves while on screen, and rest under the pointer or keyboard focus */
-part('[data-seasons]',s=>{const im=$$('.mask>img',s),dt=$$('[data-to]',s),HOLD=6000;if(im.length<2)return;let n=0,t=0,seen=false,rest=false,x0=null;
+part('[data-seasons]',s=>{const im=$$('.mask>img',s),dt=$$('[data-to]',s),HOLD=6000,fa=$$('[data-fa]',s);if(im.length<2){fa.forEach(b=>b.hidden=true);return}let n=0,t=0,seen=false,rest=false,x0=null;
   s.style.setProperty('--hold',HOLD+'ms');
   const wait=()=>{clearTimeout(t);s.classList.remove('play');if(!seen||rest||reduce.matches||document.hidden)return;void s.offsetWidth;s.classList.add('play');t=setTimeout(()=>to(n+1),HOLD)};
   const to=i=>{n=(i+im.length)%im.length;im.forEach((e,k)=>{e.classList.toggle('on',k===n);k===n?e.removeAttribute('aria-hidden'):e.setAttribute('aria-hidden','true')});dt.forEach((b,k)=>k===n?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));wait()};
   dt.forEach((b,k)=>b.addEventListener('click',()=>to(k)));
+  /* the arrow goes where the mouse is; reached with the keyboard it stands in the middle */
+  fa.forEach(b=>{b.addEventListener('click',()=>to(n+ +b.dataset.fa));b.addEventListener('keydown',()=>{b.style.removeProperty('--fx');b.style.removeProperty('--fy')})});
+  s.addEventListener('pointermove',e=>{if(e.pointerType!=='touch')fa.forEach(b=>{const r=b.getBoundingClientRect();b.style.setProperty('--fx',e.clientX-r.left+'px');b.style.setProperty('--fy',e.clientY-r.top+'px')})},{passive:true});
   s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();to(n+(e.key==='ArrowRight'?1:-1))}});
   const ctl=$$('.over,.bar',s),hold=v=>{if(rest!==v){rest=v;wait()}};
   ctl.forEach(c=>{c.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hold(true)});c.addEventListener('pointerleave',()=>{if(!$(':focus-visible',s))hold(false)})});

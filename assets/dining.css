@@ -1387,3 +1387,15 @@ html body .elementor :is(.hero,.mask,.pillars article)>img{height:100%}
 .ctr:focus-visible+.cbar .chev:not(:disabled){color:var(--gold)}
 .ctr.drag a{pointer-events:none}
 .sea>.mask>img{transform:none!important}
+/* Seasonal Indulgences: arrows on Float, as on the opening picture of Home. Each half of the picture is a button */
+.sea .fa{display:none}
+@media (hover:hover) and (pointer:fine){
+html body .sea .fa,html body .sea .fa:is(:hover,:focus,:active){position:absolute;z-index:1;top:0;bottom:0;display:block;width:50%;height:100%;padding:0;border:0;border-radius:0;background:none;color:#fff;overflow:hidden;cursor:none}
+html body .sea .fa[hidden]{display:none}
+.sea .fa-prev{left:0}.sea .fa-next{right:0}
+.sea .fa span{position:absolute;left:var(--fx,50%);top:var(--fy,50%);display:flex;opacity:0;transform:translate(-50%,-50%) scale(.7);pointer-events:none;transition:opacity .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
+.sea .fa:is(:hover,:focus-visible) span{opacity:1;transform:translate(-50%,-50%)}
+.sea .fa:active span{transform:translate(-50%,-50%) scale(.88)}
+.sea .fa .chev,.sea .fa .chev:hover{width:128px;height:128px;color:#fff;stroke:currentColor;stroke-width:.2}
+.sea .over{pointer-events:none}.sea .over a{pointer-events:auto}
+}
