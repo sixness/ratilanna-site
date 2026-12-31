@@ -8,6 +8,43 @@ const api={};
 const later=(()=>{let t;return m=>{const e=$('.toast');if(!e)return;e.textContent=m;e.classList.add('on');clearTimeout(t);t=setTimeout(()=>e.classList.remove('on'),3400)}})();
 /* each part starts once per element; in the editor it starts again when a widget is redrawn */
 const part=(sel,fn)=>{const el=$(sel);if(!el||el.dataset.rlOn)return;el.dataset.rlOn=1;try{fn(el)}catch(e){console.error('RatiLanna',sel,e)}};
+/*sw>*/
+/* ---------- one way to swipe, for every slider: finger, mouse drag and trackpad ---------- */
+/* swipe: pictures or texts that change in place. go(1) = next, go(-1) = back. how: t finger, m mouse, w trackpad */
+const swipe=(el,go,how='tmw',when=()=>true)=>{
+  let x=null,y=0,mute=false,sum=0,done=false,quiet;
+  const far=(dx,dy)=>Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2,skip=e=>!when(e)||e.target.closest('input,select,textarea,.rl-book');
+  if(how.includes('t')){let a=null,b=0;el.style.touchAction='pan-y';
+    el.addEventListener('touchstart',e=>{if(e.touches.length>1||skip(e)){a=null;return}a=e.touches[0].clientX;b=e.touches[0].clientY},{passive:true});
+    el.addEventListener('touchend',e=>{if(a===null)return;const t=e.changedTouches[0],dx=t.clientX-a,dy=t.clientY-b;a=null;if(far(dx,dy))go(dx<0?1:-1)},{passive:true});
+    el.addEventListener('touchcancel',()=>a=null,{passive:true})}
+  if(how.includes('m')){
+    el.addEventListener('dragstart',e=>e.preventDefault());
+    el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button||skip(e))return;x=e.clientX;y=e.clientY});
+    addEventListener('pointermove',e=>{if(x!==null&&far(e.clientX-x,e.clientY-y)){el.classList.add('drag');const s=getSelection();s&&s.removeAllRanges()}});
+    /* letting go after a drag is not a click */
+    addEventListener('pointerup',e=>{if(x===null)return;const dx=e.clientX-x,dy=e.clientY-y;x=null;el.classList.remove('drag');if(!far(dx,dy))return;mute=true;setTimeout(()=>{mute=false;go(dx<0?1:-1)},20)});
+    addEventListener('pointercancel',()=>{x=null;el.classList.remove('drag')});
+    el.addEventListener('click',e=>{if(mute){e.preventDefault();e.stopPropagation()}},true)}
+  if(how.includes('w'))el.addEventListener('wheel',e=>{if(e.ctrlKey||Math.abs(e.deltaX)<=Math.abs(e.deltaY)||skip(e))return;e.preventDefault();
+    /* one step for one push; the glide that follows does not count */
+    clearTimeout(quiet);quiet=setTimeout(()=>{sum=0;done=false},160);if(done)return;sum+=e.deltaX;if(Math.abs(sum)>40){done=true;go(sum>0?1:-1)}},{passive:false});
+};
+/* pull: a row that scrolls by itself under a finger or trackpad can also be dragged with the mouse */
+const pull=(tr,rest)=>{if(tr.dataset.rlPull)return;tr.dataset.rlPull=1;
+  let x=null,l=0,moved=false,t;const max=()=>tr.scrollWidth-tr.clientWidth;
+  tr.addEventListener('dragstart',e=>e.preventDefault());
+  tr.addEventListener('pointerdown',e=>{moved=false;if(e.pointerType!=='mouse'||e.button||max()<4)return;clearTimeout(t);x=e.clientX;l=tr.scrollLeft});
+  addEventListener('pointermove',e=>{if(x===null)return;const d=e.clientX-x;if(!moved&&Math.abs(d)<6)return;if(!moved){moved=true;tr.style.scrollSnapType='none';tr.style.scrollBehavior='auto';tr.style.userSelect='none'}tr.scrollLeft=l-d});
+  const up=e=>{if(x===null)return;const d=(e.clientX||x)-x;x=null;if(!moved)return;tr.style.scrollBehavior='';tr.style.userSelect='';
+    const s=[...tr.children].filter(c=>c.offsetWidth),at=s.map(c=>Math.min(max(),c.offsetLeft-s[0].offsetLeft)),now=tr.scrollLeft,w=s[0].offsetWidth*.15;
+    if(rest)rest(d<0?1:-1,now);
+    else{const to=d<0?at.find(p=>p>=now-w):at.filter(p=>p<=now+w).pop();tr.scrollTo({left:to??(d<0?max():0),behavior:smooth()})}
+    t=setTimeout(()=>tr.style.scrollSnapType='',600);setTimeout(()=>moved=false,30)};
+  addEventListener('pointerup',up);addEventListener('pointercancel',up);
+  tr.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation()}},true);
+};
+/*<sw*/
 let gal=[],li=0;
 
 /* ---------- overlays ---------- */
@@ -62,6 +99,8 @@ part('.rl-slider .wppmw-gc',root=>{
   /* the line fills while the pictures change by themselves; once a visitor takes over, it stays full */
   const stop=()=>root.classList.add('is-still');if(reduce.matches)stop();
   root.addEventListener('click',e=>{if(e.target.closest('.wppmw-gc__arrow,.wppmw-gc__thumb'))stop()});
+  const h=root.closest('.hero')||root,turn=d=>{const b=$('.wppmw-gc__arrow--'+(d<0?'prev':'next'),root);if(b)b.click()};
+  swipe(h,turn,'mw');swipe(h,turn,'t',e=>!e.target.closest('.wppmw-gc__viewport'));
   let x=null;root.addEventListener('pointerdown',e=>x=e.clientX);root.addEventListener('pointerup',e=>{if(x!==null&&Math.abs(e.clientX-x)>40)stop();x=null});
 });
 part('[data-rail="day"]',dayEl=>{
@@ -94,6 +133,7 @@ const dayShow=()=>$$('.mask',dayEl).forEach(m=>{m.classList.add('in');$('img',m)
 if('IntersectionObserver' in window)new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){dayShow();o.disconnect()}},{rootMargin:'0px 0px -10% 0px',threshold:.06}).observe(dayEl);else dayShow();
 dayEl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();dayMove(dayNow()+(e.key==='ArrowRight'?1:-1))}});
 api.day=d=>dayMove(dayNow()+d);railSync();
+pull(dayEl,(d,x)=>{const w=60,k=d>0?dayS.findIndex(p=>p>=x-w):dayS.length-1-[...dayS].reverse().findIndex(p=>p<=x+w);dayMove(k<0||k>dayE?(d>0?dayE:0):k)});
 });
 part('#rooms[data-rooms]',sec=>{
 const ROOMS=JSON.parse(sec.dataset.rooms||'[]');if(!ROOMS.length)return;
@@ -134,7 +174,7 @@ function roomText(){const d=$('[data-rtext]'),h=$('[data-rname]'),a=d.textConten
 roomText();addEventListener('resize',roomText);document.fonts&&document.fonts.ready.then(roomText);
 let sx=null;frame.addEventListener('pointerdown',e=>sx=e.clientX);frame.addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40)room(ri+(e.clientX<sx?1:-1));sx=null});
 frame.addEventListener('dragstart',e=>e.preventDefault());
-api.room=(d,abs)=>room(abs?d:ri+d);
+api.room=(d,abs)=>room(abs?d:ri+d);swipe(frame,d=>room(ri+d),'w');
 });
 part('.pillars',()=>{
 /* ---------- essence cards: a tap opens the text where there is no mouse ---------- */
@@ -155,7 +195,7 @@ document.addEventListener('visibilitychange',()=>quoteRun());reduce.addEventList
 /* keep room for the longest review at any width */
 function quoteRoom(){const q=$('[data-quotes]');q.style.minHeight='';const n=Math.max(...qs.map(b=>{const c=$('cite',b);return c.offsetTop+c.offsetHeight}))+24;if(n>q.offsetHeight)q.style.minHeight=n+'px'}
 quoteRoom();addEventListener('resize',quoteRoom);document.fonts&&document.fonts.ready.then(quoteRoom);
-api.quote=quote;
+api.quote=quote;swipe($('[data-quotes]'),d=>quote(qi+d,true));
 });
 part('.rl-nav',()=>{
 /* dropdowns: hover, click, touch and keyboard; only one is open at a time */
@@ -204,7 +244,7 @@ $$('[data-gal]').forEach(el=>{
   /* a swipe or drag turns the picture, a click opens the room */
   let sx=null;f.addEventListener('pointerdown',e=>sx=e.clientX);
   f.addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40)go(i+(d<0?1:-1));else if(Math.abs(d)<8&&!e.button){const a=$('.info h3 a',el.closest('.row'));if(a)a.click()}});
-  f.addEventListener('dragstart',e=>e.preventDefault());go(0);
+  f.addEventListener('dragstart',e=>e.preventDefault());swipe(f,d=>go(i+d),'w');go(0);
 });
 /* ---------- rooms page: find your room ---------- */
 part('[data-finder]',sec=>{
@@ -236,7 +276,7 @@ let now=0,aim=null,touch=false,rest,sx=null,sl=0,vx=0,lx=0;
 const sync=()=>{now=at()%n;const c=real[now].dataset.c;if(cap.textContent!==c)cap.textContent=c;bar.style.setProperty('--p',(now+1)/n)};
 const settle=()=>{if(touch||sx!==null||tr.classList.contains('drag'))return;aim=null;wrap();sync()};
 const go=d=>{const from=aim??at(),to=from+wrap()+d;if(to<1||to>2*n+3)return;aim=to;tr.scrollTo({left:pos(to),behavior:still.matches?'auto':'smooth'})};
-pv.onclick=()=>go(-1);nx.onclick=()=>go(1);
+pv.onclick=()=>go(-1);nx.onclick=()=>go(1);swipe(tr,go,'w');
 tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
 tr.addEventListener('scroll',()=>{sync();clearTimeout(rest);rest=setTimeout(settle,140)},{passive:true});
 tr.addEventListener('touchstart',()=>{touch=true;aim=null},{passive:true});
@@ -274,6 +314,8 @@ tr.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation()
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){$$('img',tr).forEach(i=>i.loading='eager');o.disconnect()}},{rootMargin:'600px 0px'}).observe(tr);
 addEventListener('resize',sync);addEventListener('load',sync);sync();
 });
+/* rows that slide only on narrow screens */
+$$('.pillars,.exps,.trio,.hil .wrap,.gtabs,.toc,.dl,.tabs nav').forEach(t=>pull(t));
 /*xp>*/
 /* ---------- Experiences: guide to the city ---------- */
 part('[data-mag]',mag=>{
@@ -307,6 +349,7 @@ part('[data-mag]',mag=>{
     const b=e.target.closest('[data-dest]');if(b&&+b.dataset.dest!==di)dest(+b.dataset.dest);
     const t=e.target.closest('[data-tog]');if(t){const d=t.closest('[data-det]');open(d,!d.classList.contains('open'))}});
   mag.addEventListener('keydown',e=>{const b=e.target.closest('[data-dest]'),d=dir(e);if(!b||!d)return;e.preventDefault();const bs=$$('[data-dest]',sps[ci]),k=(di+d+bs.length)%bs.length;dest(k);bs[k].focus()});
+  sps.forEach(sp=>$$('.fr',sp).forEach(f=>{const n=$$('[data-dest]',sp).length;if(n>1)swipe(f,d=>dest((di+d+n)%n))}));
   api.dest=b=>{const sp=b.closest('[data-sp]');chapter(sps.indexOf(sp),{now:true,k:+b.dataset.dest})};
 });
 /* ---------- Experiences: the seasons ---------- */
@@ -331,7 +374,7 @@ part('[data-panels]',pn=>{
   const season=(k,o={})=>{sk=k;pans.forEach((p,i)=>{p.setAttribute('aria-selected',i===k);p.tabIndex=i===k?0:-1});
     if(o.focus)pans[k].focus();clearTimeout(st);if(reduce.matches||o.now){fill(k);sg.classList.remove('swap');sb.classList.remove('swap');return}
     sg.classList.add('swap');sb.classList.add('swap');st=setTimeout(()=>{fill(k);sg.classList.remove('swap');setTimeout(()=>{place();sb.classList.remove('swap')},800)},320)};
-  const swipe=k=>{if(!small.matches)return;wrap.classList.add('open');const c=pans[k];pn.scrollTo({left:c.offsetLeft-(pn.clientWidth-c.offsetWidth)/2,behavior:smooth()})};
+  const centre=k=>{if(!small.matches)return;wrap.classList.add('open');const c=pans[k];pn.scrollTo({left:c.offsetLeft-(pn.clientWidth-c.offsetWidth)/2,behavior:smooth()})};
   const more=(li,o)=>{const t=$('[data-htog]',li);if(!t)return;li.classList.toggle('open',o);t.setAttribute('aria-expanded',o);$('span',t).textContent=o?t.dataset.l:t.dataset.m};
   sb.addEventListener('click',e=>{const li=e.target.closest('.hl2 li');if(!li)return;const t=e.target.closest('[data-htog]'),n=lis(sk).indexOf(li);
     if(t)more(li,!li.classList.contains('open'));
@@ -339,16 +382,13 @@ part('[data-panels]',pn=>{
   pans.forEach(p=>p.addEventListener('transitionend',e=>{if(e.target===p&&e.propertyName==='flex-grow'){place();sb.classList.remove('swap')}}));
   addEventListener('resize',place);
   /* drag or swipe sideways across the panels to move between seasons */
-  let x0=null,y0=0,dragged=false,wx=0,wl=0;const step=d=>Math.min(pans.length-1,Math.max(0,sk+d));
-  pn.addEventListener('pointerdown',e=>{if(e.button>0)return;x0=e.clientX;y0=e.clientY;dragged=false});
-  pn.addEventListener('pointermove',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>12&&Math.abs(e.clientX-x0)>Math.abs(e.clientY-y0))pn.classList.add('drag')});
-  pn.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;pn.classList.remove('drag');if(small.matches)return;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.2){dragged=true;const n=step(dx<0?1:-1);if(n!==sk)season(n)}});
-  for(const n of ['pointercancel','pointerleave'])pn.addEventListener(n,()=>{x0=null;pn.classList.remove('drag')});
-  pn.addEventListener('wheel',e=>{if(small.matches||Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();const now=Date.now();if(now-wl<900)return;wx+=e.deltaX;if(Math.abs(wx)>50){const n=step(wx>0?1:-1);wx=0;wl=now;if(n!==sk)season(n)}},{passive:false});
-  pans.forEach((p,i)=>{p.addEventListener('click',()=>{if(dragged){dragged=false;return}if(i!==sk)season(i);swipe(i)});
+  swipe(wrap,d=>{const k=clamp(sk+d,0,pans.length-1);if(k!==sk)season(k)},'mw',()=>!small.matches);
+  {let a=null,b=0;pn.addEventListener('touchstart',e=>{a=e.touches[0].clientX;b=e.touches[0].clientY},{passive:true});
+  pn.addEventListener('touchend',e=>{if(a===null)return;const dx=e.changedTouches[0].clientX-a,dy=e.changedTouches[0].clientY-b;a=null;if(small.matches||Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.2)return;const k=clamp(sk+(dx<0?1:-1),0,pans.length-1);if(k!==sk)season(k)},{passive:true})}
+  pans.forEach((p,i)=>{p.addEventListener('click',()=>{if(i!==sk)season(i);centre(i)});
     p.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(d){e.preventDefault();season((i+d+pans.length)%pans.length,{focus:true})}})});
   fill(0);
-  api.high=li=>{const k=$$('[data-season-box]',sb).indexOf(li.closest('[data-season-box]'));season(k,{now:true});swipe(k);setTimeout(()=>{place();showHl(k,lis(k).indexOf(li),1);more(li,true);if(!small.matches)sb.scrollTop=Math.max(0,li.offsetTop-40)},900)};
+  api.high=li=>{const k=$$('[data-season-box]',sb).indexOf(li.closest('[data-season-box]'));season(k,{now:true});centre(k);setTimeout(()=>{place();showHl(k,lis(k).indexOf(li),1);more(li,true);if(!small.matches)sb.scrollTop=Math.max(0,li.offsetTop-40)},900)};
 });
 /* ---------- Experiences: links to the parts, the boat and the lanterns ---------- */
 part('[data-tabs]',tabs=>{
@@ -386,6 +426,7 @@ part('[data-seasons]',s=>{const im=$$('.mask>img',s),dt=$$('[data-to]',s),HOLD=6
   dt.forEach((b,k)=>b.addEventListener('click',()=>to(k)));
   /* the arrow goes where the mouse is; reached with the keyboard it stands in the middle */
   fa.forEach(b=>{b.addEventListener('click',()=>to(n+ +b.dataset.fa));b.addEventListener('keydown',()=>{b.style.removeProperty('--fx');b.style.removeProperty('--fy')})});
+  swipe(s,d=>to(n+d),'mw');
   s.addEventListener('pointermove',e=>{if(e.pointerType!=='touch')fa.forEach(b=>{const r=b.getBoundingClientRect();b.style.setProperty('--fx',e.clientX-r.left+'px');b.style.setProperty('--fy',e.clientY-r.top+'px')})},{passive:true});
   s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();to(n+(e.key==='ArrowRight'?1:-1))}});
   const ctl=$$('.over,.bar',s),hold=v=>{if(rest!==v){rest=v;wait()}};

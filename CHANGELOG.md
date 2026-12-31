@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.4 — 2026-12-31
+
+- Every slider on every page can be swiped with a finger, dragged with the mouse and swiped on a trackpad: opening picture, rooms, day by the river, reviews, seasons, city guide and Seasonal Indulgences.
+
 ## 1.9.3 — 2026-12-31
 
 - Dining: Seasonal Indulgences has the floating arrow of the Home hero.

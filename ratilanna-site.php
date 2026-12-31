@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RatiLanna Site
  * Description: The RatiLanna Riverside design for Elementor: page sections as editable widgets, plus skins for WP Pro Media Widgets and the Travelanium booking form. Tools > RatiLanna Setup puts the Home page together.
- * Version: 1.9.3
+ * Version: 1.9.4
  * Author: WP Pro Design
  * Plugin URI: https://github.com/sixness/ratilanna-site
  * Update URI: https://github.com/sixness/ratilanna-site
@@ -12,7 +12,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'RLS_V', '1.9.3' );
+define( 'RLS_V', '1.9.4' );
 define( 'RLS_FILE', __FILE__ );
 define( 'RLS_REPO', 'sixness/ratilanna-site' );
 define( 'RLS_DIR', plugin_dir_path( __FILE__ ) );
